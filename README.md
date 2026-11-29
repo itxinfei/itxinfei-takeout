@@ -9,7 +9,7 @@
 <br>
 
 <img src="docs/badges/shield-01.svg" alt="JDK 25">
-<img src="docs/badges/shield-02.svg" alt="Spring Boot 4.1.3">
+<img src="docs/badges/shield-02.svg" alt="Spring Boot 4.0.10">
 <img src="docs/badges/shield-03.svg" alt="Spring MVC">
 <img src="docs/badges/shield-04.svg" alt="Spring AOP AspectJ">
 <img src="docs/badges/shield-05.svg" alt="MyBatis-Plus 3.5.17">
@@ -246,7 +246,7 @@ Session + HttpOnly Cookie 鉴权（HttpSession 落 Redis，多副本共享登录
 
 | 分类 | 技术选型 |
 |---|---|
-| 核心框架 | JDK 25 · Spring Boot 4.1.3 · Spring Framework 7 · Spring MVC · Spring AOP（AspectJ）· Jakarta EE 11 |
+| 核心框架 | JDK 25 · Spring Boot 4.0.10 · Spring Framework 7 · Spring MVC · Spring AOP（AspectJ）· Jakarta EE 11 |
 | 持久层 | MyBatis-Plus 3.5.17（spring-boot4-starter + jsqlparser）· MySQL Connector/J 9.7.0 · HikariCP 7.0.2 连接池 |
 | 缓存 & 锁 | Redis · Spring Data Redis · Spring Session Redis（HttpSession 落 Redis，多副本共享登录态）· Commons Pool2 · 分布式锁 · 滑动窗口限流 |
 | 数据迁移 | Flyway 12.4.0（spring-boot-flyway + flyway-mysql） |
