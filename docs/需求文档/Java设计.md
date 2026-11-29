@@ -8,7 +8,7 @@
 
 | 决策 | 内容 | 理由 / 教训 |
 |---|---|---|
-| 运行时 | JDK 25 LTS + Spring Boot 4.1.1（Spring 7.0.9 / Jakarta EE 11） | 2026-10-20 从 2.4.5 一步升级；同期删除 animal-sniffer / enforcer 门禁 |
+| 运行时 | JDK 25 LTS + Spring Boot 4.1.3（Spring 7.0.9 / Jakarta EE 11） | 2026-10-20 从 2.4.5 一步升级；同期删除 animal-sniffer / enforcer 门禁 |
 | ORM | MyBatis-Plus 3.5.17（`mybatis-plus-spring-boot4-starter` + `mybatis-plus-jsqlparser`） | boot3 starter 在 Boot 4 下 `@Mapper` 不注册，必须官方 boot4 线 |
 | 连接池 | HikariCP（Boot 原生） | **Druid 已移除且禁止切回**：其 boot3 starter 引用 Boot 4 已迁移的类，启动即失败 |
 | 迁移 | Flyway 12.4.0 + `spring-boot-flyway` + `flyway-mysql` | 只引 `flyway-core` 时迁移**静默不执行**（Boot 4 拆模块） |
