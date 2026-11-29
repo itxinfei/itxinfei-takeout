@@ -195,7 +195,7 @@
 ### 4.4 性能与并发
 
 - dev/prod 开启虚拟线程（覆盖 Tomcat 请求线程与 Boot taskScheduler；自建线程池仍为平台线程并承担背压限流）。
-- 技术栈口径：Spring Boot 4.1.3 / JDK 25 / MySQL / Redis（详见 AGENTS.md，需求侧仅约束「多租户单库 + Redis 缓存」架构不变）。
+- 技术栈口径：Spring Boot 4.0.10 / JDK 25 / MySQL / Redis（详见 AGENTS.md，需求侧仅约束「多租户单库 + Redis 缓存」架构不变）。
 - 高并发指标未在输入文档中给出量化承诺——**待确认**（如需量化，先补压测数据再写死，禁止拍脑袋）。
 
 ---

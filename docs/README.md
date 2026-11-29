@@ -32,7 +32,7 @@
 ## 项目速览
 
 - **性质**: 多租户餐饮全栈系统（开源自托管，面向商家自行部署与二开）
-- **后端**: Spring Boot 4.1.3 + MyBatis-Plus 3.5.17 + JDK 25（2026-10-20 从 Boot 2.4.5 / JDK 8 一步升级；详见 `AGENTS.md` 技术栈节）
+- **后端**: Spring Boot 4.0.10 + MyBatis-Plus 3.5.17 + JDK 25（2026-10-20 从 Boot 2.4.5 / JDK 8 一步升级；详见 `AGENTS.md` 技术栈节）
 - **前端**: 三端免构建静态资源 —— 管理后台 Vue3 + Element Plus、用户点餐端 Vue3 + Vant 4、骑手端 Vue3 + Vant 4（均为原生 JS，无编译步骤）；小程序端 `miniapp/` 为独立 uni-app pnpm 工程
 - **规模**: 41 个模块（40 个业务 + 1 个 JDK 25 演示 `concurrency`）/ 117 个 Controller / 901 个 API 端点 / 129 个持久化实体 / 136 张数据表（V1 基线 129，V8/V12~V16 新增 7）/ 后台 70 个页面（`backend/page/**/*.html`，不含 `_templates`）+ 1 个标准模板 `page/_templates/list-page.html` + 1 个壳层 `index.html` / 后台 API 封装 39 个 `backend/api/*.js`。前端技术栈以 `AGENTS.md` 与 [Element-Plus迁移计划.md](./Element-Plus迁移计划.md) 为准
 - **测试**: 157 个可执行测试类（另有 1 个抽象基类 `BaseControllerTest`）、1160 个 `@Test`（2026-11-04 静态统计；最近一次全量 `mvn test` 为 2026-10-20 的 1064 个用例、0 失败 0 跳过，含 JaCoCo 覆盖率报告）
