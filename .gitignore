@@ -77,8 +77,8 @@ scripts/*
 tools/
 tests/
 
-# ===== Wiki 草稿（用于批量导入 Gitee Wiki，不随主仓库发布，2026-10-06） =====
-wiki/
+# ===== Wiki 草稿（根目录 wiki/ 用于批量导入 Gitee Wiki，不随主仓库发布，2026-10-06） =====
+/wiki/
 
 # ===== 数据库备份产物（docker/backup.sh 及测试前手动备份输出，2026-10-06） =====
 backups/
