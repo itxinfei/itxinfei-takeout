@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>心飞外卖 · Xinfei Takeout — 覆盖堂食、外卖、进销存与配送的餐饮全栈系统</title>
+<meta name="description" content="心飞外卖 xfwm：管理后台、用户点餐 H5、骑手配送 H5 共用一套后端与数据库，打成一个 Jar。Spring Boot 4.0.10 + Vue 3，多租户隔离、资金链路、进销存成本与 AI 能力。BUSL-1.1。">
+<link rel="icon" href="banner.png">
+<link rel="stylesheet" href="./home.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <div class="nav-logo">心飞外卖 <span class="nav-logo-sub">XINFEI TAKEOUT</span></div>
+    <nav class="nav-links">
+      <a href="#ends">三端</a>
+      <a href="#chain">业务链路</a>
+      <a href="#adv">能力矩阵</a>
+      <a href="#stack">技术栈</a>
+      <a href="#status">现状</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary" href="https://gitee.com/itxinfei/xfwm">Gitee 仓库</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="badges">
+        <span class="tag">JDK 25</span>
+        <span class="tag">Spring Boot 4.0.10</span>
+        <span class="tag">Vue 3.5.44</span>
+        <span class="tag">MySQL 8.4.13</span>
+        <span class="tag">多租户隔离</span>
+        <span class="tag">BUSL-1.1</span>
+      </div>
+      <h1>覆盖堂食、外卖、进销存与配送的餐饮全栈系统</h1>
+      <p class="lead">同一套实例、一个 Jar，同时承载管理后台、用户点餐和骑手配送三个前端。业务覆盖堂食、外卖、进销存、会员营销、多渠道支付、票据打印和经营报表；数据层用 MyBatis-Plus 行级租户插件自动注入 <code>tenant_id</code>，拿不到租户上下文就拒绝查询，不降级放行。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://gitee.com/itxinfei/xfwm">查看源码</a>
+        <a class="btn btn-outline" href="#chain">业务链路</a>
+      </div>
+      <div class="stats">
+        <div><div class="num">41</div><div class="lab">业务模块</div></div>
+        <div><div class="num">136</div><div class="lab">数据表</div></div>
+        <div><div class="num">104</div><div class="lab">三端页面</div></div>
+        <div><div class="num">1160</div><div class="lab">@Test 用例</div></div>
+      </div>
+    </div>
+    <figure class="hero-shot">
+      <img src="banner.png" alt="心飞外卖 banner：覆盖堂食、外卖、进销存与配送的餐饮全栈系统">
+      <figcaption>管理后台 70 页 · 用户点餐 H5 26 页 · 骑手配送 H5 8 页，共用一套后端。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="ends">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">THREE ENDS</span>
+      <h2>三个前端，一套后端</h2>
+      <p>三端都是免构建的原生 JS 静态资源，由 Spring Boot 直接伺服，改完刷新就生效。四个外卖平台（美团 / 京东 / 饿了么 / 抖音）的对接骨架默认关闭，协议层按各平台官方文档补即可。</p>
+    </div>
+    <div class="card-grid three">
+      <div class="card">
+        <h3>管理后台</h3>
+        <p>Vue 3 + Element Plus，70 个页面。员工日常经营的主要操作都在这里：菜品、订单、收银、报表、员工与角色权限。</p>
+      </div>
+      <div class="card">
+        <h3>用户点餐 H5</h3>
+        <p>Vue 3 + Vant 4，26 个页面。扫码点餐、外卖到家、会员中心，C 端用户从这里进来。</p>
+      </div>
+      <div class="card">
+        <h3>骑手配送 H5</h3>
+        <p>Vue 3 + Vant 4，8 个页面。抢单派单与 GPS 实时追踪，配送不依赖第三方平台。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="chain">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">ORDER TO DELIVERY</span>
+      <h2>从下单到送达的一条链</h2>
+      <p>订单、支付、出餐、配送、评价串成一条；菜品卖出按 BOM 配方自动扣原料，退款再补回来。</p>
+    </div>
+    <ol class="flow six">
+      <li>下单，走订单状态机</li>
+      <li>支付回调对账，退款幂等</li>
+      <li>后厨出餐，KDS 与小票打印</li>
+      <li>骑手取餐送达，GPS 实时上报</li>
+      <li>用户评价，支持再来一单</li>
+      <li>BOM 扣料，成本核算回写台账</li>
+    </ol>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>分类</th><th>功能模块</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>交易主链路</td><td>菜品分类、菜品管理（多口味、多规格、图片、BOM 配方）、套餐组合、购物车、收货地址、下单、订单状态机、订单备注、催单、用户评价、再来一单</td></tr>
+          <tr><td>履约配送</td><td>配送围栏校验、阶梯 / 按距离配送费、自有骑手体系（抢单大厅、店长派单、GPS 实时追踪）、到店堂食、桌台开台、后厨出餐大屏 KDS、收银 / 后厨小票打印、自提核销</td></tr>
+          <tr><td>收银支付</td><td>微信支付 V3、支付宝、货到付款、多渠道后台配置、支付回调对账、全额 / 部分退款（幂等）、收银台、收银日结、线下收款凭证上传、发票抬头 / 开票记录、商家提现</td></tr>
+          <tr><td>进销存成本</td><td>原料档案、供应商管理、采购入库、库存盘点、库存流水台账、菜品 BOM 自动扣料、成本核算、退款自动回补库存</td></tr>
+          <tr><td>会员营销</td><td>会员等级、积分、余额储值、优惠券（满减 / 折扣 / 无门槛）、秒杀、满减、买赠、新客立减、拼团团购、推荐有礼、用户收藏、用户画像</td></tr>
+          <tr><td>经营管理</td><td>数据工作台、经营报表（营业额 / 订单 / 客单价 / 热销）、财务利润分析、多门店管理、员工考勤、排班、催单超时预警、Excel / PDF 数据导出</td></tr>
+          <tr><td>平台与系统</td><td>AI 智能引擎、多平台外卖对接骨架（美团 / 京东 / 饿了么 / 抖音）、消息通知（短信 / 站内 / SSE 推送）、RBAC 角色权限、操作日志审计、定时任务调度、行政区域、数据字典</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="adv">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">WHY IT HOLDS UP</span>
+      <h2>容易出问题的地方，按真实业务路径实现</h2>
+      <p>多租户隔离、资金安全、库存成本、履约配送、并发下单、幂等退款，都在同一条链路上。</p>
+    </div>
+    <div class="card-grid three">
+      <div class="card">
+        <h3>AI 能力</h3>
+        <p>接 DeepSeek、通义千问、OpenAI、智谱 GLM，SSE 流式输出，落在智能点餐推荐、菜品文案、经营分析与多轮对话上。多供应商故障转移 + 后台热切换；首个 Token 超时熔断，没配任何供应商时自动走 Mock。</p>
+      </div>
+      <div class="card">
+        <h3>多租户</h3>
+        <p>MyBatis-Plus 行级租户插件自动注入 <code>tenant_id</code>，租户信息存在 ThreadLocal，取不到就拒绝查询。一套系统服务多个品牌或多门店，可直接按 SaaS 方式交付。</p>
+      </div>
+      <div class="card">
+        <h3>骑手配送</h3>
+        <p>骑手可以抢单，店长可以手动派单，接单、取餐、送达的状态都能流转；位置走 GPS 实时上报，配送费按围栏和距离分档，完成后自动入账。</p>
+      </div>
+      <div class="card">
+        <h3>资金链路</h3>
+        <p>微信支付 V3、支付宝、货到付款三条通道，支付回调走状态机；退款做了幂等，全退自动回补库存，也支持部分退款。收银日结、线下收款凭证、商家提现和发票记在同一套账上。</p>
+      </div>
+      <div class="card">
+        <h3>进销存</h3>
+        <p>原料档案支持 BOM 配方，供应商、采购入库、盘点、库存流水和成本核算串成一条链。菜品卖出去按配方自动扣原料，退款再补回来；经营报表和财务利润分析读的是同一套库存成本数据。</p>
+      </div>
+      <div class="card">
+        <h3>安全与质量</h3>
+        <p>CSRF Token、Redis 滑动窗口限流（Redis 挂掉降级本地内存，仍拒绝不放行）、BCrypt 密码（兼容历史 MD5 并在登录时升级）、<code>#{}</code> 预编译、XSS 转义、日志脱敏、Jasypt 配置加密。1160 个 @Test 与 JaCoCo 覆盖率报告。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="stack">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">STACK</span>
+      <h2>技术栈与启动</h2>
+      <p>后端 JDK 25 + Spring Boot 4.0.10 单体；前端三端都是免构建的原生 JS，不需要 Node.js 就能跑起来。</p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>分类</th><th>技术选型</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>核心框架</td><td>JDK 25 · Spring Boot 4.0.10 · Spring Framework 7 · Spring MVC · Spring AOP · Jakarta EE 11</td></tr>
+          <tr><td>持久层</td><td>MyBatis-Plus 3.5.17 · MySQL Connector/J 9.7.0 · HikariCP 7.0.2</td></tr>
+          <tr><td>缓存与会话</td><td>Redis · Spring Data Redis · Spring Session Redis（HttpSession 落 Redis，多副本共享登录态）· 分布式锁 · 滑动窗口限流</td></tr>
+          <tr><td>数据迁移</td><td>Flyway 12.4.0，V1 全量表结构基线 + V2 最小种子，当前最新 V17</td></tr>
+          <tr><td>支付集成</td><td>微信支付 V3 · 支付宝 SDK · 货到付款</td></tr>
+          <tr><td>消息与导出</td><td>阿里云短信 SDK · SSE（SseEmitter）· WebSocket · SpringDoc OpenAPI 3.1.1 · Apache POI · iText · ZXing</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>端</th><th>技术选型</th><th>规模</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>管理后台</td><td>Vue 3.5.44 · Element Plus 2.14.7 · Axios · ECharts 5 · 原生 JS（免构建）</td><td>70 页</td></tr>
+          <tr><td>用户点餐 H5</td><td>Vue 3.5.44 · Vant 4.10.2 · Remix Icon · Axios · 原生 JS（免构建）</td><td>26 页</td></tr>
+          <tr><td>骑手配送 H5</td><td>Vue 3.5.44 · Vant 4.10.2 · Remix Icon · GPS 定位 · Axios</td><td>8 页</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>应用</th><th>地址</th><th>默认账号</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>管理后台</td><td><code>http://localhost:8080/backend/index.html</code></td><td><code>admin</code> / <code>123456</code></td></tr>
+          <tr><td>用户点餐</td><td><code>http://localhost:8080/front/index.html</code></td><td>手机号验证码登录，dev 模式验证码见日志</td></tr>
+          <tr><td>骑手端</td><td><code>http://localhost:8080/rider/login.html</code></td><td>自建库没有骑手数据，需管理员先在后台创建骑手</td></tr>
+          <tr><td>接口文档</td><td><code>http://localhost:8080/swagger-ui.html</code></td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="notice">
+      克隆下来建好库就能跑：建库指定 <code>utf8mb4</code>，dev 环境由 Flyway 自动建表并写入最小种子；也可以走 Docker 一键部署（默认 prod profile，短信和支付 mock 开着）。四个外卖平台对接目前只是占位骨架，<code>xinfei.platform.sync-enabled=false</code>，不往外发请求。
+    </div>
+  </div>
+</section>
+
+<section class="section" id="status">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">STATUS</span>
+      <h2>当前现状</h2>
+      <p>代码跑得起来、测试跑得起来；没验证的部分在 README 里写清楚了。</p>
+    </div>
+
+    <div class="status-cols">
+      <div class="card">
+        <h3>已经落地</h3>
+        <ul class="mark-list">
+          <li>41 个业务模块 + 136 张数据表，Flyway 迁移脚本 V1～V17 递增</li>
+          <li>157 个可执行测试类、1160 个 @Test 方法，含单元、Spring 集成与并发负载测试</li>
+          <li>JaCoCo 覆盖率报告，Surefire 复用 JVM 并把堆固定在 4096m</li>
+          <li>多租户行级隔离在上下文缺失时 fail-closed，不降级放行</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>边界写明</h3>
+        <ul class="mark-list">
+          <li>AI 不配供应商时走 Mock 模式，返回占位内容，属预期行为</li>
+          <li>短信、推送默认 <code>mock-mode=true</code>，只打印日志不真发</li>
+          <li>全量建库脚本与演示数据未随仓库发布（体积大且含本地定制）</li>
+          <li>Playwright E2E 套件放在本地 <code>tests/</code>，按 .gitignore 不随仓库发布</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="notice">
+      许可：BUSL-1.1。个人学习、毕设、自用免费；生产环境、商业运营、对外提供服务须先取得商业授权。
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div>仓库：<a href="https://gitee.com/itxinfei/xfwm">gitee.com/itxinfei/xfwm</a> · 作者：心飞为你飞（itxinfei）</div>
+    <div>基于 README 事实整理，brand 资产与使用说明见仓库 docs/brand/</div>
+  </div>
+</footer>
+
+</body>
+</html>
