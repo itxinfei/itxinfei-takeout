@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" width="1600" height="600" role="img" aria-label="心飞外卖 Xinfei Takeout">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0E14"/>
+      <stop offset="0.55" stop-color="#11151D"/>
+      <stop offset="1" stop-color="#171B24"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.82" cy="0.1" r="0.55">
+      <stop offset="0" stop-color="#FF7A45" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FF7A45" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.1" cy="0.95" r="0.5">
+      <stop offset="0" stop-color="#FFC200" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#FFC200" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF7A45" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FF7A45" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#262B35"/>
+      <stop offset="1" stop-color="#1A1E26"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="600" fill="url(#bg)"/>
+  <rect width="1600" height="600" fill="url(#grid)"/>
+  <rect width="1600" height="600" fill="url(#glow1)"/>
+  <rect width="1600" height="600" fill="url(#glow2)"/>
+
+  <!-- 左侧文案 -->
+  <g font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">
+    <text x="96" y="112" font-size="19" fill="#FF7A45" letter-spacing="3" font-weight="500">RESTAURANT FULL-STACK · 餐饮全栈</text>
+
+    <text x="96" y="218" font-size="96" fill="#FFFFFF" font-weight="700" letter-spacing="2">心飞外卖</text>
+
+    <text x="99" y="266" font-size="25" fill="#FFC200" letter-spacing="11" font-weight="600">XINFEI TAKEOUT</text>
+
+    <line x1="96" y1="304" x2="600" y2="304" stroke="url(#line)" stroke-width="2"/>
+
+    <text x="96" y="356" font-size="33" fill="#E9EBEF" font-weight="500" letter-spacing="1">堂食 · 外卖 · 进销存 · 智能配送</text>
+    <text x="96" y="398" font-size="21" fill="#8B929E" letter-spacing="0.5">管理后台 / 点餐 H5 / 骑手 H5 共用一套后端与数据库</text>
+    <text x="96" y="432" font-size="21" fill="#8B929E" letter-spacing="0.5">41 个业务模块一次编译，打成一个 Jar 即可部署</text>
+  </g>
+
+  <!-- 底部数据条 -->
+  <g font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">
+    <line x1="96" y1="470" x2="720" y2="470" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+
+    <text x="96" y="520" font-size="40" fill="#FFC200" font-weight="700">41</text>
+    <text x="96" y="548" font-size="16" fill="#79808C" letter-spacing="1">业务模块</text>
+
+    <line x1="196" y1="498" x2="196" y2="556" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+    <text x="228" y="520" font-size="40" fill="#FFC200" font-weight="700">136</text>
+    <text x="228" y="548" font-size="16" fill="#79808C" letter-spacing="1">数据表</text>
+
+    <line x1="328" y1="498" x2="328" y2="556" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+    <text x="360" y="520" font-size="40" fill="#FFC200" font-weight="700">1160</text>
+    <text x="360" y="548" font-size="16" fill="#79808C" letter-spacing="1">自动化测试</text>
+
+    <line x1="500" y1="498" x2="500" y2="556" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+    <text x="532" y="520" font-size="40" fill="#FFC200" font-weight="700">104</text>
+    <text x="532" y="548" font-size="16" fill="#79808C" letter-spacing="1">三端页面</text>
+  </g>
+
+  <!-- 右侧三端设备 -->
+  <g>
+    <!-- 左：管理后台（横屏） -->
+    <g transform="translate(940 168) rotate(-6)">
+      <rect x="0" y="0" width="300" height="196" rx="14" fill="url(#screen)" stroke="#FF7A45" stroke-opacity="0.35" stroke-width="1.5"/>
+      <rect x="14" y="14" width="272" height="168" rx="10" fill="#12161D" stroke="#FFFFFF" stroke-opacity="0.06"/>
+      <rect x="28" y="30" width="90" height="10" rx="5" fill="#FF7A45" fill-opacity="0.65"/>
+      <rect x="28" y="58" width="60" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.22"/>
+      <rect x="28" y="84" width="120" height="52" rx="8" fill="#1E242E"/>
+      <rect x="160" y="84" width="120" height="52" rx="8" fill="#1E242E"/>
+      <rect x="28" y="148" width="252" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.14"/>
+      <rect x="28" y="160" width="180" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.10"/>
+    </g>
+
+    <!-- 中：点餐 H5（竖屏） -->
+    <g transform="translate(1268 118)">
+      <rect x="0" y="0" width="164" height="316" rx="26" fill="url(#screen)" stroke="#FF7A45" stroke-opacity="0.55" stroke-width="1.5"/>
+      <rect x="12" y="12" width="140" height="292" rx="18" fill="#12161D" stroke="#FFFFFF" stroke-opacity="0.06"/>
+      <rect x="26" y="30" width="112" height="46" rx="10" fill="#FF7A45" fill-opacity="0.18"/>
+      <rect x="26" y="86" width="70" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.28"/>
+      <circle cx="44" cy="126" r="16" fill="#202632"/>
+      <rect x="70" y="116" width="66" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.30"/>
+      <rect x="70" y="130" width="44" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.16"/>
+      <rect x="26" y="164" width="112" height="60" rx="10" fill="#1B202A"/>
+      <rect x="26" y="240" width="56" height="34" rx="8" fill="#1E242E"/>
+      <rect x="82" y="240" width="56" height="34" rx="8" fill="#1E242E"/>
+      <rect x="26" y="282" width="112" height="6" rx="3" fill="#FFC200" fill-opacity="0.45"/>
+      <rect x="60" y="4" width="44" height="5" rx="2.5" fill="#000000" fill-opacity="0.5"/>
+    </g>
+
+    <!-- 右：骑手 H5（竖屏） -->
+    <g transform="translate(1448 152) rotate(7)">
+      <rect x="0" y="0" width="150" height="286" rx="24" fill="url(#screen)" stroke="#FFC200" stroke-opacity="0.5" stroke-width="1.5"/>
+      <rect x="11" y="11" width="128" height="264" rx="16" fill="#12161D" stroke="#FFFFFF" stroke-opacity="0.06"/>
+      <circle cx="75" cy="80" r="26" fill="#FFC200" fill-opacity="0.16"/>
+      <circle cx="75" cy="80" r="12" fill="#FFC200" fill-opacity="0.55"/>
+      <path d="M75 96 L75 122 M63 112 L75 122 L87 112" stroke="#FFC200" stroke-opacity="0.75" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <rect x="22" y="146" width="106" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.26"/>
+      <rect x="22" y="164" width="70" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.14"/>
+      <rect x="22" y="192" width="106" height="36" rx="10" fill="#FF7A45" fill-opacity="0.30"/>
+      <rect x="22" y="240" width="106" height="18" rx="9" fill="#242A35"/>
+    </g>
+  </g>
+</svg>

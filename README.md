@@ -1,73 +1,43 @@
+<p align="center">
+  <img src="docs/brand/banner.svg" alt="心飞外卖 · Xinfei Takeout" width="100%">
+</p>
+
 <div align="center">
 
-# 心飞外卖 · Xinfei Takeout
+<h3>覆盖堂食、外卖、进销存与配送的餐饮全栈系统，后端接了 AI 大模型</h3>
 
-### 覆盖堂食、外卖、进销存与配送的餐饮全栈管理系统，后端接了 AI 大模型
+管理后台、用户点餐 H5、骑手配送 H5，三个前端共用一套后端与数据库，打成一个 Jar 部署
 
-<b>管理后台、用户点餐 H5、骑手配送 H5，三个前端共用一套后端，打成一个 Jar 部署</b>
-
-<br>
-
-<img src="docs/badges/shield-01.svg" alt="JDK 25">
-<img src="docs/badges/shield-02.svg" alt="Spring Boot 4.0.10">
-<img src="docs/badges/shield-03.svg" alt="Spring MVC">
-<img src="docs/badges/shield-04.svg" alt="Spring AOP AspectJ">
-<img src="docs/badges/shield-05.svg" alt="MyBatis-Plus 3.5.17">
-<img src="docs/badges/shield-06.svg" alt="HikariCP 连接池">
-
-<br>
-
-<img src="docs/badges/shield-07.svg" alt="MySQL 8">
-<img src="docs/badges/shield-08.svg" alt="Redis">
-<img src="docs/badges/shield-09.svg" alt="Hutool">
-<img src="docs/badges/shield-10.svg" alt="Lombok">
-<img src="docs/badges/shield-11.svg" alt="Jakarta Validation">
-<img src="docs/badges/shield-12.svg" alt="Jasypt 配置加密">
-
-<br>
-
-<img src="docs/badges/shield-13.svg" alt="Vue 3.5">
-<img src="docs/badges/shield-14.svg" alt="Element Plus">
-<img src="docs/badges/shield-15.svg" alt="Vant 4">
-<img src="docs/badges/shield-16.svg" alt="Axios">
-<img src="docs/badges/shield-17.svg" alt="ECharts">
-<img src="docs/badges/shield-18.svg" alt="Remix Icon">
-
-<br>
-
-<img src="docs/badges/shield-19.svg" alt="微信支付">
-<img src="docs/badges/shield-20.svg" alt="支付宝">
-<img src="docs/badges/shield-21.svg" alt="阿里云短信">
-<img src="docs/badges/shield-22.svg" alt="SSE">
-<img src="docs/badges/shield-23.svg" alt="WebSocket">
-<img src="docs/badges/shield-24.svg" alt="OpenAPI 3">
-<img src="docs/badges/shield-26.svg" alt="Apache POI">
-
-<br>
-
-<img src="docs/badges/shield-25.svg" alt="ZXing 二维码">
-<img src="docs/badges/shield-27.svg" alt="iText PDF">
-<img src="docs/badges/shield-28.svg" alt="JUnit 5">
-<img src="docs/badges/shield-29.svg" alt="Mockito 5.23">
-<img src="docs/badges/shield-30.svg" alt="JaCoCo">
-<img src="docs/badges/shield-31.svg" alt="Maven">
+<p>
+<img src="docs/badges/shield-01.svg" alt="JDK 25">&nbsp;
+<img src="docs/badges/shield-02.svg" alt="Spring Boot 4.0.10">&nbsp;
+<img src="docs/badges/shield-13.svg" alt="Vue 3.5.44">&nbsp;
+<img src="docs/badges/shield-07.svg" alt="MySQL 8.4.13">&nbsp;
+<img src="docs/badges/shield-08.svg" alt="Redis 8.10.3">&nbsp;
 <img src="docs/badges/shield-32.svg" alt="BUSL-1.1">
+</p>
 
+<p>
+<img src="docs/badges/shield-34.svg" alt="41 个业务模块">&nbsp;
+<img src="docs/badges/shield-35.svg" alt="136 张数据表">&nbsp;
+<img src="docs/badges/shield-36.svg" alt="1160 个自动化测试">&nbsp;
+<img src="docs/badges/shield-37.svg" alt="104 个三端页面">
+</p>
+
+<p>
+<a href="https://itxinfei.github.io/xinfei/"><img src="docs/badges/shield-39.svg" alt="项目官网"></a>&nbsp;
+<a href="https://gitee.com/itxinfei/xfwm"><img src="docs/badges/shield-40.svg" alt="Gitee 仓库"></a>&nbsp;
+<a href="https://gitee.com/itxinfei/xfwm"><img src="docs/badges/shield-41.svg" alt="立即 Star"></a>&nbsp;
+<a href="https://github.com/itxinfei/xinfei"><img src="docs/badges/shield-github.svg" alt="GitHub 镜像"></a>
+</p>
+
+<sub>
+
+[项目介绍](#一项目介绍) · [核心优势](#二核心优势) · [界面预览](#三界面预览) · [功能清单](#四功能清单) · [技术栈](#六技术栈)
 <br>
+[快速开始](#七快速开始) · [AI 配置](#八ai-配置) · [测试](#九测试) · [项目结构](#十项目结构) · [常见问题](#十二常见问题)
 
-<img src="docs/badges/shield-33.svg" alt="多租户隔离">
-<img src="docs/badges/shield-34.svg" alt="41 个业务模块">
-<img src="docs/badges/shield-35.svg" alt="136 张表">
-<img src="docs/badges/shield-36.svg" alt="1160 个测试方法">
-<img src="docs/badges/shield-37.svg" alt="104 个页面">
-<img src="docs/badges/shield-38.svg" alt="954 个 Java 文件">
-
-<br>
-<br>
-
-<a href="https://itxinfei.github.io/xinfei/"><img src="docs/badges/shield-39.svg" alt="项目官网"></a>
-<a href="https://gitee.com/itxinfei/xfwm"><img src="docs/badges/shield-40.svg" alt="Gitee"></a>
-<a href="https://github.com/itxinfei/xinfei"><img src="https://img.shields.io/badge/GitHub-xinfei-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+</sub>
 
 </div>
 
@@ -98,10 +68,6 @@ QQ：<code>747011882</code> &nbsp;·&nbsp; 交流群：<code>661543188</code>
 > ### 规模
 >
 > **41 个模块（40 业务 + 1 演示）· 136 张数据表 · 1160 个 @Test · 954 个 Java 文件**。多租户隔离、资金安全、库存成本、履约配送、并发下单、幂等退款这些容易出问题的地方，都是按真实业务的路径实现的。克隆下来建好库就能跑，步骤见「快速开始」。
-
-### 内容导航
-
-[项目介绍](#一项目介绍) · [核心优势](#二核心优势) · [界面预览](#三界面预览) · [功能清单](#四功能清单) · [技术栈](#六技术栈) · [快速开始](#七快速开始) · [AI 配置](#八ai-配置) · [测试](#九测试) · [项目结构](#十项目结构) · [延伸文档](#十一延伸文档) · [常见问题](#十二常见问题) · [商业服务与联系](#十三商业服务与联系)
 
 ---
 
