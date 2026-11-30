@@ -255,7 +255,7 @@ Session + HttpOnly Cookie 鉴权（HttpSession 落 Redis，多副本共享登录
 |---|---|
 | JDK | **25**（pom 里 `java.version=25`，编译走 `release=25`；构建前确认 `JAVA_HOME` 指向 JDK 25，用 21 及以下会直接编译失败） |
 | MySQL | 8.0 |
-| Redis | 7（Docker 镜像 `redis:7-alpine`） |
+| Redis | 8.10.3（Docker 镜像 `redis:8.10.3-alpine`） |
 | Maven | 3.9+（Boot 4 最低 3.6.3，实测 3.9.16） |
 
 > 三端前端都是免构建的静态资源（Vue 3 全局引入 + 浏览器原生 JS），跑起来不需要 Node.js。只有执行 UI 规范 pre-commit 门禁（`scripts/lint-ui-conventions.js`）时才要装 Node。Playwright E2E 套件放在本地 `tests/` 目录，按 `.gitignore` 不随仓库发布。
