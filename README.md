@@ -25,7 +25,7 @@
 </p>
 
 <p>
-<a href="https://itxinfei.github.io/xinfei/"><img src="docs/badges/shield-39.svg" alt="项目官网"></a>&nbsp;
+<a href="https://xinfei-2kh.pages.dev"><img src="docs/badges/shield-39.svg" alt="项目官网"></a>&nbsp;
 <a href="https://gitee.com/itxinfei/xfwm"><img src="docs/badges/shield-40.svg" alt="Gitee 仓库"></a>&nbsp;
 <a href="https://gitee.com/itxinfei/xfwm"><img src="docs/badges/shield-41.svg" alt="立即 Star"></a>&nbsp;
 <a href="https://github.com/itxinfei/xinfei"><img src="docs/badges/shield-github.svg" alt="GitHub 镜像"></a>
