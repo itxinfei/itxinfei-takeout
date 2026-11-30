@@ -1,0 +1,69 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:0;width:1600px;height:600px;overflow:hidden}
+.b{position:relative;width:1600px;height:600px;
+   background:linear-gradient(135deg,#0B0E14 0%,#11151D 55%,#171B24 100%);
+   font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;}
+.grid{position:absolute;inset:0;
+   background-image:linear-gradient(90deg,rgba(255,255,255,.030) 1px,transparent 1px),
+                     linear-gradient(0deg,rgba(255,255,255,.030) 1px,transparent 1px);
+   background-size:48px 48px;}
+.g1{position:absolute;right:-140px;top:-320px;width:940px;height:860px;
+   background:radial-gradient(circle,rgba(255,122,69,.20) 0%,rgba(255,122,69,0) 62%);}
+.g2{position:absolute;left:-280px;bottom:-360px;width:1040px;height:820px;
+   background:radial-gradient(circle,rgba(255,194,0,.10) 0%,rgba(255,194,0,0) 62%);}
+.ring1{position:absolute;left:952px;top:72px;width:472px;height:472px;
+   border:1.5px dashed rgba(255,122,69,.09);border-radius:50%;}
+.ring2{position:absolute;left:1000px;top:120px;width:376px;height:376px;
+   border:1px solid rgba(255,122,69,.05);border-radius:50%;}
+.shadow{position:absolute;left:976px;top:480px;width:464px;height:40px;border-radius:50%;
+   background:radial-gradient(ellipse,rgba(0,0,0,.60) 0%,rgba(0,0,0,0) 70%);}
+.rider{position:absolute;left:938px;top:98px;width:474px;}
+.eyebrow{position:absolute;left:96px;top:94px;font-size:19px;letter-spacing:3px;
+   color:#FF7A45;font-weight:500;}
+.title{position:absolute;left:92px;top:118px;font-size:96px;line-height:1.06;
+   font-weight:700;letter-spacing:2px;color:#FFFFFF;}
+.en{position:absolute;left:99px;top:243px;font-size:24px;letter-spacing:11px;
+   font-weight:600;color:#FFC200;}
+.rule{position:absolute;left:96px;top:298px;width:504px;height:2px;
+   background:linear-gradient(90deg,rgba(255,122,69,.9),rgba(255,122,69,0));}
+.chain{position:absolute;left:96px;top:322px;font-size:32px;font-weight:500;
+   letter-spacing:1px;color:#E9EBEF;}
+.desc{position:absolute;left:96px;top:368px;font-size:23px;line-height:35px;
+   letter-spacing:.5px;color:#8B929E;}
+.stats{position:absolute;left:96px;top:469px;width:624px;height:1px;
+   background:rgba(255,255,255,.08);}
+.st{position:absolute;top:484px;}
+.st b{display:block;font-size:40px;line-height:46px;font-weight:700;color:#FFC200;}
+.st span{display:block;font-size:16px;line-height:20px;letter-spacing:1px;color:#79808C;margin-top:6px;}
+.vline{position:absolute;top:498px;width:1px;height:58px;background:rgba(255,255,255,.10);}
+</style></head><body>
+<div class="b">
+  <div class="grid"></div><div class="g1"></div><div class="g2"></div>
+  <div class="ring1"></div><div class="ring2"></div>
+  <div class="shadow"></div>
+  <img class="rider" src="rider.png">
+  <svg style="position:absolute;left:0;top:0;width:1600px;height:600px" width="1600" height="600">
+    <path d="M1388 484 C 1424 456, 1442 380, 1440 290" fill="none" stroke="#FFC200"
+          stroke-opacity="0.26" stroke-width="2" stroke-dasharray="7 9"/>
+    <path d="M1440 298 C 1424 280, 1420 272, 1420 260 A 18 18 0 1 1 1456 260 C 1456 272, 1452 280, 1440 298 Z"
+          fill="#FFC200" fill-opacity="0.10" stroke="#FFC200" stroke-opacity="0.55" stroke-width="1.8"/>
+    <circle cx="1438" cy="260" r="6" fill="#FFC200" fill-opacity="0.6"/>
+  </svg>
+  <div class="eyebrow">RESTAURANT FULL-STACK · 餐饮全栈</div>
+  <div class="title">心飞外卖</div>
+  <div class="en">XINFEI TAKEOUT</div>
+  <div class="rule"></div>
+  <div class="chain">扫码点餐 · 堂食开台 · 骑手送达 · 收银日结</div>
+  <div class="desc">管理后台 / 点餐 H5 / 骑手 H5 共用一套后端与数据库<br>41 个业务模块一次编译，打成一个 Jar 即可部署</div>
+  <div class="stats"></div>
+  <div class="st" style="left:96px"><b>41</b><span>业务模块</span></div>
+  <div class="vline" style="left:196px"></div>
+  <div class="st" style="left:228px"><b>136</b><span>数据表</span></div>
+  <div class="vline" style="left:328px"></div>
+  <div class="st" style="left:360px"><b>1160</b><span>自动化测试</span></div>
+  <div class="vline" style="left:500px"></div>
+  <div class="st" style="left:532px"><b>104</b><span>三端页面</span></div>
+</div></body></html>

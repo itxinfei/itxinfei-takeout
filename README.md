@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/brand/banner.svg" alt="心飞外卖 · Xinfei Takeout" width="100%">
+  <img src="docs/brand/banner.png" alt="心飞外卖 · Xinfei Takeout" width="100%">
 </p>
 
 <div align="center">
@@ -32,11 +32,9 @@
 </p>
 
 <sub>
-
-[项目介绍](#一项目介绍) · [核心优势](#二核心优势) · [界面预览](#三界面预览) · [功能清单](#四功能清单) · [技术栈](#六技术栈)
+<a href="#一项目介绍">项目介绍</a> · <a href="#二核心优势">核心优势</a> · <a href="#三界面预览">界面预览</a> · <a href="#四功能清单">功能清单</a> · <a href="#六技术栈">技术栈</a>
 <br>
-[快速开始](#七快速开始) · [AI 配置](#八ai-配置) · [测试](#九测试) · [项目结构](#十项目结构) · [常见问题](#十二常见问题)
-
+<a href="#七快速开始">快速开始</a> · <a href="#八ai-配置">AI 配置</a> · <a href="#九测试">测试</a> · <a href="#十项目结构">项目结构</a> · <a href="#十二常见问题">常见问题</a>
 </sub>
 
 </div>
