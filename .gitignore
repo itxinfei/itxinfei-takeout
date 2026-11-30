@@ -150,6 +150,11 @@ uploads/
 /docs/**/*.md
 !/docs/README.md
 !/docs/README.en.md
+# Wiki 上手文档对外发布（快速开始 / 部署运维 / 二次开发）
+!/docs/wiki/README.md
+!/docs/wiki/01-快速开始.md
+!/docs/wiki/02-部署与运维.md
+!/docs/wiki/03-二次开发.md
 /docs/benchmarks/
 /docs/evidence/
 /docs/**/*.sql
