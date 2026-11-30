@@ -32,9 +32,10 @@
 </p>
 
 <p>
-项目官网 <a href="https://xinfei-2kh.pages.dev"><b>xinfei-2kh.pages.dev</b></a>　·　<a href="https://xinfei-2kh.pages.dev/api.html">API 文档</a>　·　<a href="https://xinfei-2kh.pages.dev/doc.html">文档站</a>
+项目官网（两个站内容一致，按自己的网络选一个打得开的）<br>
+<a href="https://xinfei-2kh.pages.dev"><b>xinfei-2kh.pages.dev</b></a>（Cloudflare · 国内直连）　·　<a href="https://itxinfei.github.io/xinfei/"><b>itxinfei.github.io/xinfei</b></a>（GitHub Pages · 海外更稳）
 <br>
-<sub>站点部署在 Cloudflare Pages，不走 GitHub Pages——国内直连能打开，文档、接口清单、架构说明都在上面</sub>
+<sub>API 文档 <a href="https://xinfei-2kh.pages.dev/api.html">api.html</a>、文档站 <a href="https://xinfei-2kh.pages.dev/doc.html">doc.html</a> 两个站同路径都有</sub>
 </p>
 
 <sub>
@@ -579,9 +580,9 @@ mvn clean compile
 <br>
 
 仓库：[gitee.com/itxinfei/xfwm](https://gitee.com/itxinfei/xfwm)<br>
-官网：[xinfei-2kh.pages.dev](https://xinfei-2kh.pages.dev)（Cloudflare，国内快）<br>
-API 文档：[xinfei-2kh.pages.dev/api.html](https://xinfei-2kh.pages.dev/api.html)<br>
-GitHub 镜像：[github.com/itxinfei/xinfei](https://github.com/itxinfei/xinfei)　备用站：[itxinfei.github.io/xinfei](https://itxinfei.github.io/xinfei/)<br>
+官网（两站内容一致，任选一个）：[xinfei-2kh.pages.dev](https://xinfei-2kh.pages.dev)（Cloudflare · 国内快）　·　[itxinfei.github.io/xinfei](https://itxinfei.github.io/xinfei/)（GitHub Pages · 海外稳）<br>
+API 文档：[Cloudflare](https://xinfei-2kh.pages.dev/api.html)　·　[GitHub Pages](https://itxinfei.github.io/xinfei/api.html)<br>
+GitHub 镜像：[github.com/itxinfei/xinfei](https://github.com/itxinfei/xinfei)<br>
 QQ 交流群：**[661543188](https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0)**
 
 </td>

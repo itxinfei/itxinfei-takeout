@@ -21,14 +21,15 @@
 
 ## 线上入口
 
-站点托管在 Cloudflare Pages（直传，不依赖 GitHub 构建），国内可直接打开：
+同一个站点发布在两处，内容完全一致，按自己网络能打开的那个用：
 
-| 地址 | 说明 |
-|---|---|
-| https://xinfei-2kh.pages.dev | 项目官网首页 |
-| https://xinfei-2kh.pages.dev/api.html | API 文档，按模块分组的接口清单 |
-| https://xinfei-2kh.pages.dev/doc.html | 文档站，渲染本目录下的 Markdown |
-| https://itxinfei.github.io/xinfei/ | GitHub Pages 备用站（海外更稳，国内可能打不开） |
+| 入口 | Cloudflare Pages（国内快） | GitHub Pages（海外稳） |
+|---|---|---|
+| 官网首页 | https://xinfei-2kh.pages.dev | https://itxinfei.github.io/xinfei/ |
+| API 文档 | https://xinfei-2kh.pages.dev/api.html | https://itxinfei.github.io/xinfei/api.html |
+| 文档站 | https://xinfei-2kh.pages.dev/doc.html | https://itxinfei.github.io/xinfei/doc.html |
+
+文档站渲染的就是本目录下的 Markdown，两站读同一份源文件。
 
 ---
 
