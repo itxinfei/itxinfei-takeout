@@ -165,3 +165,8 @@ uploads/
 /docs/**/*.pdf
 /docs/**/*.txt
 /docs/**/*.log
+
+# 官网发布临时产物（docs/tools/publish-site.ps1）
+_site/
+_ghpages/
+.wrangler/
