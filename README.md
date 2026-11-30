@@ -31,6 +31,12 @@
 <a href="https://github.com/itxinfei/xinfei"><img src="docs/badges/shield-github.svg" alt="GitHub 镜像"></a>
 </p>
 
+<p>
+项目官网 <a href="https://xinfei-2kh.pages.dev"><b>xinfei-2kh.pages.dev</b></a>　·　<a href="https://xinfei-2kh.pages.dev/api.html">API 文档</a>　·　<a href="https://xinfei-2kh.pages.dev/doc.html">文档站</a>
+<br>
+<sub>站点部署在 Cloudflare Pages，不走 GitHub Pages——国内直连能打开，文档、接口清单、架构说明都在上面</sub>
+</p>
+
 <sub>
 <a href="#一项目介绍">项目介绍</a> · <a href="#二核心优势">核心优势</a> · <a href="#三界面预览">界面预览</a> · <a href="#四功能清单">功能清单</a> · <a href="#六技术栈">技术栈</a>
 <br>
@@ -573,7 +579,9 @@ mvn clean compile
 <br>
 
 仓库：[gitee.com/itxinfei/xfwm](https://gitee.com/itxinfei/xfwm)<br>
-官网：[itxinfei.github.io/xinfei](https://itxinfei.github.io/xinfei/)<br>
+官网：[xinfei-2kh.pages.dev](https://xinfei-2kh.pages.dev)（Cloudflare，国内快）<br>
+API 文档：[xinfei-2kh.pages.dev/api.html](https://xinfei-2kh.pages.dev/api.html)<br>
+GitHub 镜像：[github.com/itxinfei/xinfei](https://github.com/itxinfei/xinfei)　备用站：[itxinfei.github.io/xinfei](https://itxinfei.github.io/xinfei/)<br>
 QQ 交流群：**[661543188](https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0)**
 
 </td>

@@ -19,6 +19,19 @@
 
 ---
 
+## 线上入口
+
+站点托管在 Cloudflare Pages（直传，不依赖 GitHub 构建），国内可直接打开：
+
+| 地址 | 说明 |
+|---|---|
+| https://xinfei-2kh.pages.dev | 项目官网首页 |
+| https://xinfei-2kh.pages.dev/api.html | API 文档，按模块分组的接口清单 |
+| https://xinfei-2kh.pages.dev/doc.html | 文档站，渲染本目录下的 Markdown |
+| https://itxinfei.github.io/xinfei/ | GitHub Pages 备用站（海外更稳，国内可能打不开） |
+
+---
+
 ## 快速入口
 
 - **想快速了解"这个系统是干什么的"** → [项目总览.md](./项目总览.md)
