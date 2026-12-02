@@ -45,6 +45,17 @@
 <sub>两站内容一致，按自己的网络选一个打得开的；API 文档 <a href="https://itxinfei-xfwm.pages.dev/xfwm/api.html">api.html</a>、文档站 <a href="https://itxinfei-xfwm.pages.dev/xfwm/doc.html">doc.html</a> 同路径都有</sub>
 </p>
 
+<p>
+  <b>🖥 后台演示</b>
+  <a href="https://itxinfei.github.io/xfwm/demo/admin/">GitHub</a> · <a href="https://itxinfei-xfwm.pages.dev/demo/admin/">Cloudflare</a>
+  &nbsp;&nbsp;<b>📱 点餐端</b>
+  <a href="https://itxinfei.github.io/xfwm/demo/app/">GitHub</a> · <a href="https://itxinfei-xfwm.pages.dev/demo/app/">Cloudflare</a>
+</p>
+
+<p>
+<sub>演示为静态页面 + 本地假数据，不连后端；账号 admin / 123456，后台已预填；骑手端随后补</sub>
+</p>
+
 <sub>
 <a href="#一项目介绍">项目介绍</a> · <a href="#二核心优势">核心优势</a> · <a href="#三界面预览">界面预览</a> · <a href="#四功能清单">功能清单</a> · <a href="#六技术栈">技术栈</a>
 <br>

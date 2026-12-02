@@ -13,6 +13,7 @@
   .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
   a.card { display:block; padding:20px 22px; background:#fff; border:1px solid #e5e7eb; border-radius:10px; color:#1f2937; text-decoration:none; transition:border-color .15s, box-shadow .15s; }
   a.card:hover { border-color:#ffc200; box-shadow:0 4px 14px rgba(15,23,42,.06); }
+  .card.is-off { opacity:.55; cursor:default; }
   .kicker { display:block; font-size:12px; color:#9ca3af; letter-spacing:.04em; margin-bottom:6px; }
   .title { display:block; font-size:17px; font-weight:600; }
   .desc { display:block; margin-top:6px; font-size:13px; color:#6b7280; }
@@ -23,7 +24,7 @@
 <body>
 <div class="wrap">
   <h1>心飞外卖 · 在线演示</h1>
-  <p class="lead">三端共用一套后端，这里跑的是静态页面 + 本地假数据，不连服务器。演示账号 admin / 123456。</p>
+  <p class="lead">后台与点餐端已上线，跑的是静态页面 + 本地假数据，不连服务器；骑手端随后补。演示账号 admin / 123456。</p>
   <div class="grid">
     <a class="card" href="/xfwm/demo/admin/page/login/login.html">
       <span class="kicker">ADMIN</span>
@@ -35,11 +36,11 @@
       <span class="title">点餐端</span>
       <span class="desc">门店首页、扫码点餐、订单与我的</span>
     </a>
-    <a class="card" href="/xfwm/demo/rider/login.html">
-      <span class="kicker">H5</span>
+    <div class="card is-off">
+      <span class="kicker">H5 · 待补</span>
       <span class="title">骑手端</span>
-      <span class="desc">抢单大厅、配送、收入</span>
-    </a>
+      <span class="desc">抢单大厅、配送、收入（本轮未做）</span>
+    </div>
   </div>
   <footer>演示环境 · 心飞软件　数据全部虚构，与真实经营无关</footer>
 </div>
