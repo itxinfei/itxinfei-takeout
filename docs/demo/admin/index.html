@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
   <head>
+<script src="/xfwm/demo/overlay/mock-core.js"></script>
+<script src="/xfwm/demo/overlay/admin-mock.js"></script>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -218,8 +220,7 @@
     <script src="plugins/element-plus/locale.zh-cn.min.js"></script>
     <!-- 引入axios -->
     <script src="plugins/axios/axios.min.js"></script>
-<script src="/xfwm/demo/overlay/mock-core.js"></script>
-<script src="/xfwm/demo/overlay/admin-mock.js"></script>
+<script>window.DemoMock&&DemoMock.installGlobal(window.axios,'admin');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('admin');</script>
     <script src="js/request.js?v=20260930"></script>
     <script src="./api/login.js?v=20260926"></script>
     <script src="./api/sys.js?v=20260928"></script>
@@ -511,7 +512,7 @@
           const userInfo = window.localStorage.getItem('userInfo')
           if (!userInfo) {
             // 未登录立即跳转登录页，不提示不延迟（2026-09-26）
-            window.location.replace('/xfwm/demo/admin/page/login/login.html')
+            window.location.replace('page/login/login.html')
             return
           }
           try {
@@ -519,7 +520,7 @@
           } catch (e) {
             // 本地登录态损坏（脏缓存）：清除并回登录页，避免后续渲染异常
             window.localStorage.removeItem('userInfo')
-            window.location.replace('/xfwm/demo/admin/page/login/login.html')
+            window.location.replace('page/login/login.html')
             return
           }
           this.loadCurrentEmployee()
@@ -671,7 +672,7 @@
             logoutApi().then((res)=>{
               if(res.code === 1){
                 localStorage.removeItem('userInfo')
-                window.location.href = '/xfwm/demo/admin/page/login/login.html'
+                window.location.href = 'page/login/login.html'
               } else {
                 XinfeiUI.error((res && res.msg) || '退出失败，请稍后重试')
               }
@@ -691,7 +692,7 @@
               if (this.notLoginJumping) return  // 防重入：并发 401 只跳转一次
               this.notLoginJumping = true
               // 未登录立即跳转登录页，不提示不延迟（2026-09-26）
-              window.location.replace('/xfwm/demo/admin/page/login/login.html')
+              window.location.replace('page/login/login.html')
             }
           },
           goHome() {
