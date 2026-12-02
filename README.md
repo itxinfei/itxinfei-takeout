@@ -608,4 +608,20 @@ QQ 交流群：**[661543188](https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7
 
 <a href="https://gitee.com/itxinfei/xfwm"><img src="docs/badges/shield-41.svg" alt="Star"></a>
 
+<br>
+
+### 联系作者
+
+<p align="center">
+  <img src="docs/badges/contact-qq.svg" height="32" alt="QQ 747011882">　
+  <img src="docs/badges/contact-mail.svg" height="32" alt="邮箱 747011882@qq.com">　
+  <a href="https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0"><img src="docs/badges/contact-group.svg" height="32" alt="QQ 群 661543188"></a>
+</p>
+
+<p align="center">
+<code>QQ 747011882</code>　<code>邮箱 747011882@qq.com</code>　<code>Q群 661543188</code>
+</p>
+
+<p align="center"><sub>部署、二次开发、毕设答疑加 QQ 或发邮件；群内提问响应更快，商务合作直接加 QQ。</sub></p>
+
 </div>
