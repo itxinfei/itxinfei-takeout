@@ -33,6 +33,15 @@ Copy-Item (Join-Path $Src 'rider') (Join-Path $OutDir 'rider') -Recurse -Force
 Copy-Item (Join-Path $Src 'shared') (Join-Path $OutDir 'shared') -Recurse -Force
 Copy-Item $Overlay (Join-Path $OutDir 'overlay') -Recurse -Force
 
+# 演示素材（菜品图等）单独放 scripts/demo/assets，重建时合并到 docs/demo/assets。
+# 合并拷贝、不清空：docs/demo/assets 里还放着手工维护的 demo.css / demo.js。
+$Assets = Join-Path $PSScriptRoot 'demo\assets'
+if (Test-Path $Assets) {
+  $assetOut = Join-Path $OutDir 'assets'
+  New-Item -ItemType Directory -Force -Path $assetOut | Out-Null
+  Copy-Item (Join-Path $Assets '*') $assetOut -Recurse -Force
+}
+
 Remove-Item (Join-Path $OutDir 'admin\.playwright-cli') -Recurse -Force -ErrorAction SilentlyContinue
 
 # 前端页面统一引 /backend/plugins/vant/index.css，源仓库里没有这个文件（样式由前端自有 CSS 撑住）。

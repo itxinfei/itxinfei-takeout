@@ -12,6 +12,14 @@
   var page = M.page;
   var reg = M.register;
 
+  /* 菜品图与点餐端共用 docs/demo/assets/img，按站点前缀拼绝对路径（GH → /xfwm/demo，CF → /demo） */
+  var ASSET_BASE = (function () {
+    var p = (win.location && win.location.pathname) || '';
+    var i = p.indexOf('/demo/');
+    return i >= 0 ? p.slice(0, i + 5) : '/demo';
+  })();
+  function asset(name) { return ASSET_BASE + '/assets/img/' + name; }
+
   function pad(n) { return n < 10 ? '0' + n : '' + n; }
   function today(offset) {
     var d = new Date();
@@ -234,15 +242,19 @@
   ];
 
   var dishNames = ['招牌黄焖鸡', '酸菜鱼', '宫保鸡丁', '番茄炒蛋', '香辣鸡腿堡', '麻辣香锅', '干锅花菜', '蒜蓉西兰花', '冰镇酸梅汤', '红糖糍粑', '蛋炒饭', '手工水饺'];
+  var dishImgs = ['huangmenji.jpg', 'suancaiyu.jpg', 'gongbaojiding.jpg', 'fanqiechaodan.jpg', 'jituibao.jpg', 'malaxiangguo.jpg', 'guoguohuacai.jpg', 'xilanhua.jpg', 'suanmeitang.jpg', 'ciba.jpg', 'danchaofan.jpg', 'shuijiao.jpg'];
+  var dishPrices = [28, 48, 32, 18, 26, 58, 28, 22, 8, 14, 16, 20];
+  var dishCats = [1, 1, 1, 1, 3, 1, 1, 1, 4, 5, 3, 3];
   var dishRows = dishNames.map(function (n, idx) {
+    var cat = categories.filter(function (c) { return c.id === dishCats[idx]; })[0] || categories[0];
     return {
       id: 200 + idx,
       name: n,
       code: 'D' + pad(idx + 1),
-      categoryId: categories[idx % categories.length].id,
-      categoryName: categories[idx % categories.length].name,
-      price: 12 + (idx % 6) * 6,
-      image: '',
+      categoryId: cat.id,
+      categoryName: cat.name,
+      price: dishPrices[idx],
+      image: asset(dishImgs[idx]),
       status: idx % 7 === 0 ? 0 : 1,
       sort: idx + 1,
       stockQty: 30 + idx * 3,

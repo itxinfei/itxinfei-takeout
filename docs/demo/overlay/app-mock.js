@@ -37,6 +37,16 @@
 
   /* ================= 门店与菜品 ================= */
 
+  /* 演示菜品图放在 docs/demo/assets/img（由 scripts/demo/assets 同步）。
+     运行时按当前站点前缀拼绝对路径：GitHub Pages 得 /xfwm/demo，Cloudflare Pages 得 /demo，
+     两种部署都不用跳转即可命中静态图。 */
+  var ASSET_BASE = (function () {
+    var p = (win.location && win.location.pathname) || '';
+    var i = p.indexOf('/demo/');
+    return i >= 0 ? p.slice(0, i + 5) : '/demo';
+  })();
+  function asset(name) { return ASSET_BASE + '/assets/img/' + name; }
+
   reg('get', /^\/restaurant\/delivery-fee-preview$/, function () {
     return ok({ fee: 3, deliveryFee: 3, amount: 3, distance: 1.2, estimateMinutes: 35 });
   });
@@ -45,6 +55,14 @@
       id: 1,
       name: '心飞餐厅（演示店）',
       logo: '',
+      stars: 4.8,
+      monthlySales: 1286,
+      minOrder: 20,
+      coupons: [
+        { tag: '满减', text: '满30减5' },
+        { tag: '满减', text: '满60减12' },
+        { tag: '新客', text: '立减8元' }
+      ],
       businessHours: '09:00-22:00',
       address: '湖北省黄冈市黄州区演示路 1 号',
       phone: '0713-8888888',
@@ -57,24 +75,53 @@
 
   var categories = [
     { id: 1, name: '招牌热菜', sort: 1, type: 1, status: 1 },
-    { id: 2, name: '凉菜', sort: 2, type: 1, status: 1 },
+    { id: 2, name: '小吃甜点', sort: 2, type: 1, status: 1 },
     { id: 3, name: '主食', sort: 3, type: 1, status: 1 },
     { id: 4, name: '饮品', sort: 4, type: 1, status: 1 }
   ];
 
   var dishNames = ['招牌黄焖鸡', '酸菜鱼', '宫保鸡丁', '番茄炒蛋', '香辣鸡腿堡', '麻辣香锅', '干锅花菜', '冰镇酸梅汤', '蛋炒饭', '红糖糍粑', '蒜蓉西兰花', '手工水饺'];
+  var dishImages = ['huangmenji.jpg', 'suancaiyu.jpg', 'gongbaojiding.jpg', 'fanqiechaodan.jpg', 'jituibao.jpg', 'malaxiangguo.jpg', 'guoguohuacai.jpg', 'suanmeitang.jpg', 'danchaofan.jpg', 'ciba.jpg', 'xilanhua.jpg', 'shuijiao.jpg'];
+  var dishDescs = [
+    '鸡腿肉块与香菇、青椒小火慢焖，汤汁浓稠下饭',
+    '现杀黑鱼片配老坛酸菜，酸辣开胃，汤底奶白',
+    '鸡丁滑嫩、花生米酥脆，糊辣荔枝口',
+    '沙瓤番茄配土鸡蛋，家常口味，汤汁清甜',
+    '现炸鸡腿排配生菜与沙拉酱，外皮酥脆',
+    '虾、藕片、花菜现炒，麻辣干香',
+    '五花肉片与花菜干锅爆炒，锅气十足',
+    '乌梅与山楂慢熬，冰镇后酸甜解腻',
+    '隔夜米配土鸡蛋猛火快炒，粒粒分明',
+    '糯米糍粑现煎，淋红糖浆撒黄豆粉',
+    '西兰花焯水后蒜蓉快炒，清爽少油',
+    '手工擀皮现包，猪肉大葱馅，皮薄馅足'
+  ];
+  /* 菜品按真实品类归属，价格按门店常规定价，避免出现「凉菜里放酸菜鱼」「黄焖鸡 12 元」这类不可信组合 */
+  var dishCats = [1, 1, 1, 1, 3, 1, 1, 4, 3, 2, 1, 3];
+  var dishPrices = [28, 48, 32, 18, 26, 58, 28, 8, 16, 14, 22, 20];
   var dishRows = dishNames.map(function (n, idx) {
+    var cat = categories.filter(function (c) { return c.id === dishCats[idx]; })[0] || categories[0];
+    var price = dishPrices[idx];
     return {
       id: 200 + idx,
       name: n,
-      categoryId: categories[idx % categories.length].id,
-      categoryName: categories[idx % categories.length].name,
-      price: 12 + (idx % 6) * 6,
-      image: '',
+      categoryId: cat.id,
+      categoryName: cat.name,
+      price: price,
+      image: asset(dishImages[idx]),
       status: 1,
       sales: 30 + idx * 5,
-      description: n + '，演示菜品',
-      specs: [{ name: '标准份', price: 12 + (idx % 6) * 6 }]
+      saleNum: 30 + idx * 5,
+      description: dishDescs[idx],
+      evalStats: {
+        avgRating: [4.8, 4.7, 4.9, 4.6, 4.8, 4.7, 4.5, 4.9, 4.8, 4.7, 4.6, 4.9][idx],
+        totalCount: [126, 98, 87, 65, 143, 72, 54, 88, 110, 46, 39, 92][idx],
+        evalList: [
+          { id: idx * 10 + 1, userName: '周**', starRating: 5, content: '分量足，味道稳定，下次还点。', createTime: today(-1) },
+          { id: idx * 10 + 2, userName: '李**', starRating: 4, content: '出餐快，包装干净，口味偏淡一点点。', createTime: today(-3) }
+        ]
+      },
+      specs: [{ name: '标准份', price: price }]
     };
   });
 
@@ -143,9 +190,11 @@
   var orderRows = [];
   for (var o = 0; o < 8; o++) {
     var st = o < 1 ? 1 : (o < 2 ? 2 : (o < 4 ? 3 : (o < 7 ? 4 : 5)));
+    var i0 = o % dishNames.length, i1 = (o + 3) % dishNames.length;
+    var n0 = 1 + (o % 2), p0 = dishPrices[i0], p1 = dishPrices[i1];
     var det = [
-      { name: dishNames[o % dishNames.length], number: 1 + (o % 2), sumNum: 1 + (o % 2), price: 32, amount: 32 * (1 + (o % 2)), dishImage: '', image: '' },
-      { name: dishNames[(o + 3) % dishNames.length], number: 1, sumNum: 1, price: 18, amount: 18, dishImage: '', image: '' }
+      { name: dishNames[i0], number: n0, sumNum: n0, price: p0, amount: p0 * n0, dishImage: asset(dishImages[i0]), image: asset(dishImages[i0]) },
+      { name: dishNames[i1], number: 1, sumNum: 1, price: p1, amount: p1, dishImage: asset(dishImages[i1]), image: asset(dishImages[i1]) }
     ];
     var total = det.reduce(function (s, d) { return s + d.amount; }, 0);
     orderRows.push({

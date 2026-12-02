@@ -76,6 +76,7 @@ scripts/*
 !scripts/lint-ui-conventions.js
 # 演示站生成器：重建 docs/demo 需要它，随仓库发布
 !scripts/build-demo.ps1
+!scripts/demo/
 !scripts/demo/**
 tools/
 tests/
