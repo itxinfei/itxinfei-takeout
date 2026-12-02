@@ -25,7 +25,7 @@
 </p>
 
 <p>
-<a href="https://xinfei-2kh.pages.dev"><img src="docs/badges/shield-39.svg" alt="项目官网"></a>&nbsp;
+<a href="https://itxinfei-xfwm.pages.dev/xfwm/"><img src="docs/badges/shield-39.svg" alt="项目官网"></a>&nbsp;
 <a href="https://gitee.com/itxinfei/xfwm"><img src="docs/badges/shield-40.svg" alt="Gitee 仓库"></a>&nbsp;
 <a href="https://gitee.com/itxinfei/xfwm"><img src="docs/badges/shield-41.svg" alt="立即 Star"></a>&nbsp;
 <a href="https://github.com/itxinfei/xinfei"><img src="docs/badges/shield-github.svg" alt="GitHub 镜像"></a>
@@ -33,9 +33,9 @@
 
 <p>
 项目官网（两个站内容一致，按自己的网络选一个打得开的）<br>
-<a href="https://xinfei-2kh.pages.dev"><b>xinfei-2kh.pages.dev</b></a>（Cloudflare · 国内直连）　·　<a href="https://itxinfei.github.io/xinfei/"><b>itxinfei.github.io/xinfei</b></a>（GitHub Pages · 海外更稳）
+<a href="https://itxinfei-xfwm.pages.dev/xfwm/"><b>itxinfei-xfwm.pages.dev/xfwm</b></a>（Cloudflare · 国内直连）　·　<a href="https://itxinfei.github.io/xfwm/"><b>itxinfei.github.io/xfwm</b></a>（GitHub Pages · 海外更稳）
 <br>
-<sub>API 文档 <a href="https://xinfei-2kh.pages.dev/api.html">api.html</a>、文档站 <a href="https://xinfei-2kh.pages.dev/doc.html">doc.html</a> 两个站同路径都有</sub>
+<sub>API 文档 <a href="https://itxinfei-xfwm.pages.dev/xfwm/api.html">api.html</a>、文档站 <a href="https://itxinfei-xfwm.pages.dev/xfwm/doc.html">doc.html</a> 两个站同路径都有</sub>
 </p>
 
 <sub>
@@ -580,8 +580,8 @@ mvn clean compile
 <br>
 
 仓库：[gitee.com/itxinfei/xfwm](https://gitee.com/itxinfei/xfwm)<br>
-官网（两站内容一致，任选一个）：[xinfei-2kh.pages.dev](https://xinfei-2kh.pages.dev)（Cloudflare · 国内快）　·　[itxinfei.github.io/xinfei](https://itxinfei.github.io/xinfei/)（GitHub Pages · 海外稳）<br>
-API 文档：[Cloudflare](https://xinfei-2kh.pages.dev/api.html)　·　[GitHub Pages](https://itxinfei.github.io/xinfei/api.html)<br>
+官网（两站内容一致，任选一个）：[itxinfei-xfwm.pages.dev/xfwm](https://itxinfei-xfwm.pages.dev/xfwm/)（Cloudflare · 国内快）　·　[itxinfei.github.io/xfwm](https://itxinfei.github.io/xfwm/)（GitHub Pages · 海外稳）<br>
+API 文档：[Cloudflare](https://itxinfei-xfwm.pages.dev/xfwm/api.html)　·　[GitHub Pages](https://itxinfei.github.io/xfwm/api.html)<br>
 GitHub 镜像：[github.com/itxinfei/xinfei](https://github.com/itxinfei/xinfei)<br>
 QQ 交流群：**[661543188](https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0)**
 

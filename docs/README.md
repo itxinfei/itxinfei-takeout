@@ -25,9 +25,9 @@
 
 | 入口 | Cloudflare Pages（国内快） | GitHub Pages（海外稳） |
 |---|---|---|
-| 官网首页 | https://xinfei-2kh.pages.dev | https://itxinfei.github.io/xinfei/ |
-| API 文档 | https://xinfei-2kh.pages.dev/api.html | https://itxinfei.github.io/xinfei/api.html |
-| 文档站 | https://xinfei-2kh.pages.dev/doc.html | https://itxinfei.github.io/xinfei/doc.html |
+| 官网首页 | https://itxinfei-xfwm.pages.dev/xfwm/ | https://itxinfei.github.io/xfwm/ |
+| API 文档 | https://itxinfei-xfwm.pages.dev/xfwm/api.html | https://itxinfei.github.io/xfwm/api.html |
+| 文档站 | https://itxinfei-xfwm.pages.dev/xfwm/doc.html | https://itxinfei.github.io/xfwm/doc.html |
 
 文档站渲染的就是本目录下的 Markdown，两站读同一份源文件。
 
