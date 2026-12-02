@@ -563,6 +563,12 @@
   });
 
   /* 后厨 KDS 看板（页面调用 window.kdsApi，演示站用 overlay 补丁接这个接口） */
+  function kdsAgo(min) {
+    var t = new Date(Date.now() - min * 60000);
+    function p(n) { return (n < 10 ? '0' : '') + n; }
+    return t.getFullYear() + '-' + p(t.getMonth() + 1) + '-' + p(t.getDate()) + ' ' +
+      p(t.getHours()) + ':' + p(t.getMinutes()) + ':' + p(t.getSeconds());
+  }
   reg('get', /^\/kds\/board$/, function () {
     var tickets = [];
     for (var kd = 0; kd < 12; kd++) {
@@ -574,7 +580,9 @@
         source: kd < 8 ? 'EAT_IN' : 'DELIVERY',
         status: kd < 4 ? 'PENDING' : (kd < 8 ? 'COOKING' : 'READY'),
         urgent: kd % 5 === 0 ? 1 : 0,
-        createTime: dt(0, 11, (kd * 5) % 60),
+        createTime: kdsAgo(8 + kd * 2),
+        receiveTime: kdsAgo(4 + kd * 2),
+        waitSeconds: 210 + kd * 35,
         elapsedMinutes: 4 + kd * 2,
         dishes: [
           { name: '招牌黄焖鸡', quantity: 1, flavor: '微辣' },
