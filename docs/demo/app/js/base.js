@@ -97,8 +97,8 @@ document.write('<script src="/xfwm/demo/shared/js/img-path.js?v=20260924"><\/scr
 
     function applyBrand(info) {
         if (!info || !info.name || info.name === DEFAULT_BRAND) return;
-        // 1) 标题：各页 <title> 均含写死的"心飞外卖"，运行时替换，免逐页改文件
-        if (ORIGINAL_TITLE && ORIGINAL_TITLE.indexOf(DEFAULT_BRAND) !== -1) {
+        // 1) 标题：常规页面把写死的"心飞外卖"换成门店名；演示目录固定「项目 · 端 · 演示」，不参与替换
+        if (ORIGINAL_TITLE && ORIGINAL_TITLE.indexOf(DEFAULT_BRAND) !== -1 && win.location.pathname.indexOf('/demo/') === -1) {
             doc.title = ORIGINAL_TITLE.split(DEFAULT_BRAND).join(info.name);
         }
         // 2) 头部店名/Logo（元素存在才替换，防御式；首页主体由 Vue 读取 /restaurant/info 数据驱动）

@@ -8,7 +8,7 @@
     <!-- 上述3个meta标签*必须*放在最前面，任何其他内容都*必须*跟随其后！ -->
     <!-- 修改点：添加 viewport-fit=cover，适配 iPhone 灵动岛 / 刘海屏安全区 -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>心飞外卖 - 美味生活，即刻送达</title>
+    <title>心飞外卖 · 用户端演示</title>
     <link rel="icon" href="images/favico.ico">
     <!--不同屏幕尺寸根字体设置-->
     <script src="./js/base.js?v=20260930"></script>
@@ -71,9 +71,22 @@
         40%  { transform: scale(1.08); }
         100% { transform: scale(1); }
       }
+      /* 屏幕阅读器专用标题：视觉隐藏，保留 h1 语义 */
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
     </style>
   </head>
   <body>
+    <h1 class="sr-only">心飞外卖用户端</h1>
     <div id="main" class="app">
       <!-- ====== 美团：渐变色头部区域 ====== -->
       <!-- 修改点(2026-09-17)：可访问性——页面地标（landmark），便于屏幕阅读器快速跳转 -->
