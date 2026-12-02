@@ -1,21 +1,21 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<script src="../../overlay/mock-core.js"></script>
-<script src="../../overlay/app-mock.js"></script>
+<script src="/xfwm/demo/overlay/mock-core.js"></script>
+<script src="/xfwm/demo/overlay/app-mock.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>配送追踪 - 心飞外卖</title>
     <link rel="icon" href="./../images/favico.ico">
     <script src="./../js/base.js?v=20260930"></script>
-    <link rel="stylesheet" href="../../admin/plugins/vant/index.css?v=3001001">
+    <link rel="stylesheet" href="/xfwm/demo/admin/plugins/vant/index.css?v=3001001">
     <link rel="stylesheet" href="../styles/index.css?v=20260930b" />
     <link rel="stylesheet" href="../styles/skeleton.css?v=20260930" />
     <link rel="stylesheet" href="../styles/tracking.css?v=20260930" />
-    <link rel="stylesheet" href="../../admin/plugins/remixicon/remixicon.css" />
+    <link rel="stylesheet" href="/xfwm/demo/admin/plugins/remixicon/remixicon.css" />
     <script src="../js/icon-fallback.js?v=20260917"></script>
     <!-- 修改点(S0 三端状态机统一)：引入跨端状态字典，作为配送追踪文案单一真源 -->
-    <script src="/xfwm/demo../../shared/js/order-status.js?v=20260928"></script>
+    <script src="/xfwm/demo/shared/js/order-status.js?v=20260928"></script>
     <!-- 修改点(2026-10-19 百度地图改造 P2)：地图引擎配置不再内联写死 Key（原 window.DELIVERY_MAP_CONFIG 内联高德 Key），
          改由页面加载后向 /api/map/config 拉取（服务端单源，Key 走 gitignored 配置项）。
          未配置浏览器端 AK 时接口返回 enabled=false，页面自动降级为「ETA + 距离 + 位置新鲜度」文字版，
@@ -166,12 +166,12 @@
         </cend-shell>
     </div>
 
-    <script src="../../admin/plugins/vue3/vue.global.js"></script>
-    <script src="../../admin/plugins/vant/vant.min.js?v=3001001"></script>
-    <script src="../../app/js/app-v3-vant.js?v=3001001"></script>
+    <script src="/xfwm/demo/admin/plugins/vue3/vue.global.js"></script>
+    <script src="/xfwm/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
+    <script src="/xfwm/demo/app/js/app-v3-vant.js?v=3001001"></script>
     <!-- C 端跨页面复用组件（必须在 vant 之后、new Vue 之前加载） -->
     <script src="./../js/components-cend-v3.js?v=3001001"></script>
-    <script src="../../admin/plugins/axios/axios.min.js"></script>
+    <script src="/xfwm/demo/admin/plugins/axios/axios.min.js"></script>
 <script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
     <script src="./../js/request.js?v=20260930"></script>
     <script src="./../js/common.js?v=20260930b"></script>
@@ -530,12 +530,12 @@
                 goToOrders() {
                     sessionStorage.setItem('orderFromTracking', '1');
                     window.requestAnimationFrame(() => {
-                        window.location.href = '../../app/page/order.html';
+                        window.location.href = '/xfwm/demo/app/page/order.html';
                     });
                 },
                 // 联系商家/客服：后端追踪数据无商家电话字段，统一进在线客服页（带上订单号便于核对）
                 contactService() {
-                    var url = '../../app/page/customer-service.html';
+                    var url = '/xfwm/demo/app/page/customer-service.html';
                     if (this.orderId) { url += '?orderId=' + encodeURIComponent(this.orderId); }
                     window.requestAnimationFrame(() => {
                         window.location.href = url;
@@ -544,6 +544,6 @@
             }
         });
     </script>
-<script src="../../overlay/watermark.js"></script>
+<script src="/xfwm/demo/overlay/watermark.js"></script>
 </body>
 </html>

@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<script src="../../../overlay/mock-core.js"></script>
-<script src="../../../overlay/admin-mock.js"></script>
+<script src="/xfwm/demo/overlay/mock-core.js"></script>
+<script src="/xfwm/demo/overlay/admin-mock.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI 经营分析助手 - 心飞外卖管理端</title>
@@ -406,7 +406,7 @@
             if (window.self !== window.top) {
                 try { window.parent.postMessage({ type: 'XINFEI_NOTLOGIN' }, '*'); } catch (e) { /* noop */ }
             } else {
-                window.location.href = '../../../admin/page/login/login.html';
+                window.location.href = '/xfwm/demo/admin/page/login/login.html';
             }
         }
 
@@ -565,7 +565,7 @@
 
                 /** 打开供应商配置弹窗（iframe 加载独立配置页） */
                 openProviderDialog: function() {
-                    this.providerFrameUrl = '../../../admin/page/ai/provider-config.html?embedded=1'
+                    this.providerFrameUrl = '/xfwm/demo/admin/page/ai/provider-config.html?embedded=1'
                     this.providerDialogVisible = true
                 },
 
@@ -1365,6 +1365,6 @@
         });
     })();
     </script>
-<script src="../../../overlay/watermark.js"></script>
+<script src="/xfwm/demo/overlay/watermark.js"></script>
 </body>
 </html>

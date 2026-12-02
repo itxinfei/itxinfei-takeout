@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<script src="../../../overlay/mock-core.js"></script>
-<script src="../../../overlay/admin-mock.js"></script>
+<script src="/xfwm/demo/overlay/mock-core.js"></script>
+<script src="/xfwm/demo/overlay/admin-mock.js"></script>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -186,7 +186,7 @@
                 // 修改点：使用后端返回的role字段判断权限，避免硬编码admin字符串
                 const safeUserInfo = { id: res.data.id, username: res.data.username, name: res.data.name, role: res.data.role }
                 localStorage.setItem('userInfo', JSON.stringify(safeUserInfo))
-                window.location.href = '../../../admin/index.html'
+                window.location.href = '/xfwm/demo/admin/index.html'
               } else {
                 XinfeiUI.error(res.msg || '登录失败')
                 self.loading = false
@@ -200,8 +200,8 @@
       }
     })
   </script>
-<script src="../../../overlay/admin-login-fill.js"></script>
-<script src="../../../overlay/watermark.js"></script>
+<script src="/xfwm/demo/overlay/admin-login-fill.js"></script>
+<script src="/xfwm/demo/overlay/watermark.js"></script>
 </body>
 </html>
 

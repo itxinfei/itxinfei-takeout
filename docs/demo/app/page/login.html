@@ -1,20 +1,20 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
     <head>
-<script src="../../overlay/mock-core.js"></script>
-<script src="../../overlay/app-mock.js"></script>
+<script src="/xfwm/demo/overlay/mock-core.js"></script>
+<script src="/xfwm/demo/overlay/app-mock.js"></script>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
         <title>登录 - 心飞外卖</title>
         <link rel="icon" href="./../images/favico.ico">
         <script src="./../js/base.js?v=20260930"></script>
-        <link rel="stylesheet" href="../../admin/plugins/vant/index.css?v=3001001">
+        <link rel="stylesheet" href="/xfwm/demo/admin/plugins/vant/index.css?v=3001001">
         <!-- 修改点：本地图标替代CDN remixicon，零外部依赖 -->
         <!-- 修改点：加载 RemixIcon 真字体（emoji 兜底改由 js/icon-fallback.js 按需注入） -->
-        <link rel="stylesheet" href="../../admin/plugins/remixicon/remixicon.css" />
+        <link rel="stylesheet" href="/xfwm/demo/admin/plugins/remixicon/remixicon.css" />
         <script src="../js/icon-fallback.js?v=20260917"></script>
-        <link rel="stylesheet" href="/xfwm/demo../../shared/styles/tokens.css?v=20261019a" />
+        <link rel="stylesheet" href="/xfwm/demo/shared/styles/tokens.css?v=20261019a" />
         <link rel="stylesheet" href="../styles/index.css?v=20260930b" />
         <link rel="stylesheet" href="../styles/skeleton.css?v=20260930" />
         <link rel="stylesheet" href="./../styles/login.css?v=20260930" />
@@ -244,10 +244,10 @@
             </div>
         </div>
 
-        <script src="../../admin/plugins/vue3/vue.global.js"></script>
-        <script src="../../admin/plugins/vant/vant.min.js?v=3001001"></script>
-        <script src="../../app/js/app-v3-vant.js?v=3001001"></script>
-        <script src="../../admin/plugins/axios/axios.min.js"></script>
+        <script src="/xfwm/demo/admin/plugins/vue3/vue.global.js"></script>
+        <script src="/xfwm/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
+        <script src="/xfwm/demo/app/js/app-v3-vant.js?v=3001001"></script>
+        <script src="/xfwm/demo/admin/plugins/axios/axios.min.js"></script>
 <script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
         <script src="./../js/request.js?v=20260930"></script>
         <script src="./../api/login.js?v=20260917"></script>
@@ -425,7 +425,7 @@
                                 if (target.charAt(0) === '/' && target.charAt(1) !== '/' && target.indexOf('\\') === -1) {
                                     window.location.href = target
                                 } else {
-                                    window.location.href = '../../app/index.html'
+                                    window.location.href = '/xfwm/demo/app/index.html'
                                 }
                             })
                         }else{
@@ -451,6 +451,6 @@
             }
         })
     </script>
-<script src="../../overlay/watermark.js"></script>
+<script src="/xfwm/demo/overlay/watermark.js"></script>
 </body>
 </html>

@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
     <head>
-<script src="../../overlay/mock-core.js"></script>
-<script src="../../overlay/app-mock.js"></script>
+<script src="/xfwm/demo/overlay/mock-core.js"></script>
+<script src="/xfwm/demo/overlay/app-mock.js"></script>
         <meta charset="UTF-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -11,13 +11,13 @@
         <!--不同屏幕尺寸根字体设置-->
         <script src="./../js/base.js?v=20260930"></script>
         <!--引入vant样式-->
-        <link rel="stylesheet" href="../../admin/plugins/vant/index.css?v=3001001">
+        <link rel="stylesheet" href="/xfwm/demo/admin/plugins/vant/index.css?v=3001001">
         <!-- 引入样式  -->
         <link rel="stylesheet" href="../styles/index.css?v=20260930b" />
         <link rel="stylesheet" href="../styles/skeleton.css?v=20260930" />
         <!--本页面内容的样式-->
         <!-- 修改点：加载 RemixIcon 真字体（emoji 兜底改由 js/icon-fallback.js 按需注入） -->
-        <link rel="stylesheet" href="../../admin/plugins/remixicon/remixicon.css" />
+        <link rel="stylesheet" href="/xfwm/demo/admin/plugins/remixicon/remixicon.css" />
         <script src="../js/icon-fallback.js?v=20260917"></script>
         <link rel="stylesheet" href="./../styles/add-order.css?v=20260930b" />
         <link rel="stylesheet" href="./../styles/add-order-pay.css?v=20260930b" />
@@ -335,14 +335,14 @@
         </div>
             </cend-shell>
         <!-- 开发环境版本，包含了有帮助的命令行警告 -->
-        <script src="../../admin/plugins/vue3/vue.global.js"></script>
+        <script src="/xfwm/demo/admin/plugins/vue3/vue.global.js"></script>
         <!-- 引入vant -->
-        <script src="../../admin/plugins/vant/vant.min.js?v=3001001"></script>
-        <script src="../../app/js/app-v3-vant.js?v=3001001"></script>
+        <script src="/xfwm/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
+        <script src="/xfwm/demo/app/js/app-v3-vant.js?v=3001001"></script>
         <script src="./../js/components-cend-v3.js?v=3001001"></script>      
         <script src="./../api/address.js?v=20260917"></script>
         <!-- 引入axios -->
-        <script src="../../admin/plugins/axios/axios.min.js"></script>
+        <script src="/xfwm/demo/admin/plugins/axios/axios.min.js"></script>
 <script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
         <script src="./../js/request.js?v=20260930"></script>
         <script src="./../js/common.js?v=20260930b"></script>
@@ -768,7 +768,7 @@
                         // 修改点：设置sessionStorage标志位，替代不可靠的document.referrer
                         sessionStorage.setItem('addressFromCheckout', '1')
                         window.requestAnimationFrame(()=>{
-                            window.location.href = '../../app/page/address.html'
+                            window.location.href = '/xfwm/demo/app/page/address.html'
                         })
                     },
                     // 地址 + 购物车就绪后触发同源结算预览；签名（地址|券|总件数）不变则跳过
@@ -921,7 +921,7 @@
                     },
                     // 修改点：跳转到会员中心领券
                     goMemberCenter(){
-                        window.location.href = '../../app/page/member-center.html'
+                        window.location.href = '/xfwm/demo/app/page/member-center.html'
                     },
                     // 选择送达时间
                     selectTime(idx){
@@ -1014,7 +1014,7 @@
                                     }
                                 }else{
                                     // 货到付款的待付款订单不应走到这里，兜底跳转
-                                    window.location.replace('../../app/page/pay-success.html?reorderId=' + this.reorderId)
+                                    window.location.replace('/xfwm/demo/app/page/pay-success.html?reorderId=' + this.reorderId)
                                 }
                             }catch(e){
                                 console.error('支付发起失败:', e)
@@ -1078,7 +1078,7 @@
                                             message: failMsg + '，请调整后重新下单',
                                             confirmButtonText: '去购物车'
                                         }).then(function(){
-                                            window.location.href = '../../app/index.html'
+                                            window.location.href = '/xfwm/demo/app/index.html'
                                         }).catch(function(){})
                                     }else{
                                         vant.showFailToast(failMsg)
@@ -1096,7 +1096,7 @@
                             // 货到付款(6)：下单即完成，直接跳下单成功页
                             if(this.payMethod !== 2 && this.payMethod !== 3){
                                 window.requestAnimationFrame(()=>{
-                                    window.location.replace('../../app/page/pay-success.html')
+                                    window.location.replace('/xfwm/demo/app/page/pay-success.html')
                                 })
                                 return
                             }
@@ -1131,11 +1131,11 @@
                             var d = payRes.data
                             if(d.tradeNo){
                                 var channel = this.payMethod === 2 ? 'WECHAT' : 'ALIPAY'
-                                window.location.replace('../../app/page/pay-cashier.html?orderId=' + orderId
+                                window.location.replace('/xfwm/demo/app/page/pay-cashier.html?orderId=' + orderId
                                     + '&channel=' + channel + '&tradeNo=' + encodeURIComponent(d.tradeNo))
                                 return true
                             }else{
-                                window.location.replace('../../app/page/pay-success.html?reorderId=' + orderId)
+                                window.location.replace('/xfwm/demo/app/page/pay-success.html?reorderId=' + orderId)
                                 return true
                             }
                         }
@@ -1147,14 +1147,14 @@
                             title: '支付未完成',
                             message: '订单已提交成功，您可稍后在订单列表中找到该订单继续支付。'
                         }).then(()=>{
-                            window.location.replace('../../app/page/order.html')
+                            window.location.replace('/xfwm/demo/app/page/order.html')
                         }).catch(()=>{
-                            window.location.replace('../../app/page/order.html')
+                            window.location.replace('/xfwm/demo/app/page/order.html')
                         })
                     },
                 }
             })
             </script>
-        <script src="../../overlay/watermark.js"></script>
+        <script src="/xfwm/demo/overlay/watermark.js"></script>
 </body>
     </html>

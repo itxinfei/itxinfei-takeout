@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>骑手工作台</title>
-  <link rel="stylesheet" href="../admin/plugins/vant/index.css?v=3001001">
-  <link rel="stylesheet" href="../shared/styles/tokens.css?v=20260930b">
-  <link rel="stylesheet" href="../admin/plugins/remixicon/remixicon.css">
-  <link rel="stylesheet" href="../rider/css/rider.css?v=20260930e">
+  <link rel="stylesheet" href="/xfwm/demo/admin/plugins/vant/index.css?v=3001001">
+  <link rel="stylesheet" href="/xfwm/demo/shared/styles/tokens.css?v=20260930b">
+  <link rel="stylesheet" href="/xfwm/demo/admin/plugins/remixicon/remixicon.css">
+  <link rel="stylesheet" href="/xfwm/demo/rider/css/rider.css?v=20260930e">
 </head>
 <body>
   <div id="app">
@@ -80,14 +80,14 @@
   </main>
   </div>
 
-  <script src="../admin/plugins/vue3/vue.global.js"></script>
-  <script src="../admin/plugins/axios/axios.min.js"></script>
-  <script src="../admin/plugins/vant/vant.min.js?v=3001001"></script>
-  <script src="../app/js/app-v3-vant.js?v=3001001"></script>
-  <script src="../rider/js/request.js?v=20260930"></script>
-  <script src="../rider/js/api.js"></script>
-  <script src="../rider/js/util.js?v=20260930"></script>
-  <script src="../rider/js/location.js"></script>
+  <script src="/xfwm/demo/admin/plugins/vue3/vue.global.js"></script>
+  <script src="/xfwm/demo/admin/plugins/axios/axios.min.js"></script>
+  <script src="/xfwm/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
+  <script src="/xfwm/demo/app/js/app-v3-vant.js?v=3001001"></script>
+  <script src="/xfwm/demo/rider/js/request.js?v=20260930"></script>
+  <script src="/xfwm/demo/rider/js/api.js"></script>
+  <script src="/xfwm/demo/rider/js/util.js?v=20260930"></script>
+  <script src="/xfwm/demo/rider/js/location.js"></script>
   <script>RiderLocation.start();</script>
   <script>
     createVantApp({
@@ -161,7 +161,7 @@
           this.loadList();
         },
         openDetail: function (t) {
-          window.location.href = '/rider/detail.html?id=' + t.id;
+          window.location.href = '/xfwm/demo/rider/detail.html?id=' + t.id;
         },
         onAccept: function (t) {
           var vm = this;
@@ -212,24 +212,24 @@
           vant.showConfirmDialog({ title: '提示', message: '确定退出登录吗？' }).then(function () {
             RiderApi.logout().catch(function () { /* 忽略 */ }).then(function () {
               try { sessionStorage.clear(); } catch (e) { /* 忽略 */ }
-              window.location.href = '/rider/login.html';
+              window.location.href = '/xfwm/demo/rider/login.html';
             });
           }).catch(function () { /* 取消 */ });
         },
         goHall: function () {
-          window.location.href = '/rider/hall.html';
+          window.location.href = '/xfwm/demo/rider/hall.html';
         },
         goIncome: function () {
-          window.location.href = '/rider/income.html';
+          window.location.href = '/xfwm/demo/rider/income.html';
         },
         goEvaluation: function () {
-          window.location.href = '/rider/evaluation.html';
+          window.location.href = '/xfwm/demo/rider/evaluation.html';
         },
         goException: function () {
-          window.location.href = '/rider/exception.html';
+          window.location.href = '/xfwm/demo/rider/exception.html';
         },
         goMessage: function () {
-          window.location.href = '/rider/message.html';
+          window.location.href = '/xfwm/demo/rider/message.html';
         },
         // 修改点(P0-4)：未读消息数（失败静默，不影响工作台）
         loadUnread: function () {

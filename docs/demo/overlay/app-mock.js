@@ -104,10 +104,14 @@
     nickname: '演示用户',
     phone: '13800008888',
     avatar: '',
+    isMember: true,
+    memberId: 1,
+    levelId: 3,
     levelName: '金卡会员',
     points: 1280,
     balance: 66.5,
-    couponCount: 4
+    couponCount: 4,
+    growth: 1280
   };
 
   reg('get', /^\/api\/member\/member\/my-info$/, function () { return ok(me); });
@@ -139,22 +143,31 @@
   var orderRows = [];
   for (var o = 0; o < 8; o++) {
     var st = o < 1 ? 1 : (o < 2 ? 2 : (o < 4 ? 3 : (o < 7 ? 4 : 5)));
+    var det = [
+      { name: dishNames[o % dishNames.length], number: 1 + (o % 2), sumNum: 1 + (o % 2), price: 32, amount: 32 * (1 + (o % 2)), dishImage: '', image: '' },
+      { name: dishNames[(o + 3) % dishNames.length], number: 1, sumNum: 1, price: 18, amount: 18, dishImage: '', image: '' }
+    ];
+    var total = det.reduce(function (s, d) { return s + d.amount; }, 0);
     orderRows.push({
       id: 900 + o,
+      number: 'WM' + today(0).replace(/-/g, '') + String(900 + o),
       orderNo: 'WM' + today(0).replace(/-/g, '') + String(900 + o),
       status: st,
       statusText: ORDER_STATUS[st],
-      totalAmount: 38 + o * 9,
-      amount: 38 + o * 9,
+      totalAmount: total,
+      amount: total,
+      sumNum: det.reduce(function (s, d) { return s + d.number; }, 0),
       payStatus: st === 0 ? 0 : 1,
+      source: o % 3 === 0 ? 'EAT_IN' : 'TAKEOUT',
       orderType: o % 3 === 0 ? 2 : 1,
       orderTypeText: o % 3 === 0 ? '堂食' : '外卖',
       pickupCode: 'A' + (100 + o),
+      orderTime: today(-o) + ' 12:' + pad(o * 5) + ':00',
       createTime: today(-o) + ' 12:' + pad(o * 5) + ':00',
-      items: [
-        { name: dishNames[o % dishNames.length], quantity: 1 + (o % 2), price: 32, image: '' },
-        { name: dishNames[(o + 3) % dishNames.length], quantity: 1, price: 18, image: '' }
-      ]
+      tableId: o % 3 === 0 ? 3 : null,
+      addressBookId: 1,
+      orderDetails: det,
+      items: det
     });
   }
 
@@ -217,4 +230,5 @@
   if (win.axios) { M.installGlobal(win.axios, 'app'); }
   if (win.$axios) { M.install(win.$axios, 'app'); }
   if (M.installFetch) { M.installFetch('app'); }
+  if (M.installXhr) { M.installXhr('app'); }
 })(window);
