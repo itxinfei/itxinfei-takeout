@@ -50,10 +50,12 @@
   <a href="https://itxinfei.github.io/xfwm/demo/admin/">GitHub</a> · <a href="https://itxinfei-xfwm.pages.dev/demo/admin/">Cloudflare</a>
   &nbsp;&nbsp;<b>📱 点餐端</b>
   <a href="https://itxinfei.github.io/xfwm/demo/app/">GitHub</a> · <a href="https://itxinfei-xfwm.pages.dev/demo/app/">Cloudflare</a>
+  &nbsp;&nbsp;<b>🛵 骑手端</b>
+  <a href="https://itxinfei.github.io/xfwm/demo/rider/login.html">GitHub</a> · <a href="https://itxinfei-xfwm.pages.dev/demo/rider/login">Cloudflare</a>
 </p>
 
 <p>
-<sub>演示为静态页面 + 本地假数据，不连后端；账号 admin / 123456，后台已预填；骑手端随后补</sub>
+<sub>演示为静态页面 + 本地假数据，不连后端；后台账号 admin / 123456，骑手端 13800000000 / 123456，两个登录页都已预填，点餐端扫码即用</sub>
 </p>
 
 <sub>
