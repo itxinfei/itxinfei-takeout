@@ -81,7 +81,7 @@
   ];
 
   var dishNames = ['招牌黄焖鸡', '酸菜鱼', '宫保鸡丁', '番茄炒蛋', '香辣鸡腿堡', '麻辣香锅', '干锅花菜', '冰镇酸梅汤', '蛋炒饭', '红糖糍粑', '蒜蓉西兰花', '手工水饺'];
-  var dishImages = ['huangmenji.jpg', 'suancaiyu.jpg', 'gongbaojiding.jpg', 'fanqiechaodan.jpg', 'jituibao.jpg', 'malaxiangguo.jpg', 'guoguohuacai.jpg', 'suanmeitang.jpg', 'danchaofan.jpg', 'ciba.jpg', 'xilanhua.jpg', 'shuijiao.jpg'];
+  var dishImages = ['huangmenji.webp', 'suancaiyu.webp', 'gongbaojiding.webp', 'fanqiechaodan.webp', 'jituibao.webp', 'malaxiangguo.webp', 'guoguohuacai.webp', 'suanmeitang.webp', 'danchaofan.webp', 'ciba.webp', 'xilanhua.webp', 'shuijiao.webp'];
   var dishDescs = [
     '鸡腿肉块与香菇、青椒小火慢焖，汤汁浓稠下饭',
     '现杀黑鱼片配老坛酸菜，酸辣开胃，汤底奶白',

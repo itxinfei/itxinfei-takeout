@@ -242,7 +242,7 @@
   ];
 
   var dishNames = ['招牌黄焖鸡', '酸菜鱼', '宫保鸡丁', '番茄炒蛋', '香辣鸡腿堡', '麻辣香锅', '干锅花菜', '蒜蓉西兰花', '冰镇酸梅汤', '红糖糍粑', '蛋炒饭', '手工水饺'];
-  var dishImgs = ['huangmenji.jpg', 'suancaiyu.jpg', 'gongbaojiding.jpg', 'fanqiechaodan.jpg', 'jituibao.jpg', 'malaxiangguo.jpg', 'guoguohuacai.jpg', 'xilanhua.jpg', 'suanmeitang.jpg', 'ciba.jpg', 'danchaofan.jpg', 'shuijiao.jpg'];
+  var dishImgs = ['huangmenji.webp', 'suancaiyu.webp', 'gongbaojiding.webp', 'fanqiechaodan.webp', 'jituibao.webp', 'malaxiangguo.webp', 'guoguohuacai.webp', 'xilanhua.webp', 'suanmeitang.webp', 'ciba.webp', 'danchaofan.webp', 'shuijiao.webp'];
   var dishPrices = [28, 48, 32, 18, 26, 58, 28, 22, 8, 14, 16, 20];
   var dishCats = [1, 1, 1, 1, 3, 1, 1, 1, 4, 5, 3, 3];
   var dishRows = dishNames.map(function (n, idx) {

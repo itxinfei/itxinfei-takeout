@@ -90,6 +90,8 @@ Get-ChildItem $OutDir -Recurse -File | Where-Object { $textExts -contains $_.Ext
   foreach ($m in $relativeMaps) { $c = [regex]::Replace($c, $m[0], $m[1]) }
   foreach ($m in $absoluteMaps) { $c = $c.Replace($m[0], $m[1]) }
   $c = Restore-Api $c
+  # 演示站改用 Vue 生产构建：588KB → 167KB，解析与执行都更快，功能一致（仅少开发期警告）
+  $c = $c.Replace("$BasePath/demo/admin/plugins/vue3/vue.global.js", "$BasePath/demo/admin/plugins/vue3/vue.global.prod.js")
   # 兜底：历史写法可能残留 /xfwm/demo../../shared/ 这类拼接坏路径，统一压平
   $badRel = [regex]::Escape("$BasePath/demo") + '\.\./\.\./'
   $c = [regex]::Replace($c, $badRel, "$BasePath/demo")
