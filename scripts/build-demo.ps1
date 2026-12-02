@@ -53,6 +53,14 @@ if ((Test-Path $IconDir) -and (Test-Path $IconOut)) {
   Remove-Item (Join-Path $IconOut 'remixicon.woff') -Force -ErrorAction SilentlyContinue
 }
 
+# ECharts 精简构建：官方的全量包 1010KB 含所有图表类型；后台只用 line/bar/pie/heatmap，
+# 按需注册后 598KB（gzip 330→200KB）。替换的是演示站产物，产品源码不动。
+$VendorEcharts = Join-Path $PSScriptRoot 'demo\assets\vendor\echarts.min.js'
+$EchartsOut = Join-Path $OutDir 'admin\plugins\echarts\echarts.min.js'
+if ((Test-Path $VendorEcharts) -and (Test-Path $EchartsOut)) {
+  Copy-Item $VendorEcharts $EchartsOut -Force
+}
+
 Remove-Item (Join-Path $OutDir 'admin\.playwright-cli') -Recurse -Force -ErrorAction SilentlyContinue
 
 # 前端页面统一引 /backend/plugins/vant/index.css，源仓库里没有这个文件（样式由前端自有 CSS 撑住）。
