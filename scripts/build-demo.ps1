@@ -42,6 +42,17 @@ if (Test-Path $Assets) {
   Copy-Item (Join-Path $Assets '*') $assetOut -Recurse -Force
 }
 
+# 图标字体子集：官方包 3058 个图标、woff2 172KB；页面实际用到 271 个，子集化后 19KB。
+# 同时删掉 ttf/woff 两份冗余（新 CSS 只引用 woff2），单页少下 0.8MB。
+$IconDir = Join-Path $PSScriptRoot 'demo\assets\remixicon'
+$IconOut = Join-Path $OutDir 'admin\plugins\remixicon'
+if ((Test-Path $IconDir) -and (Test-Path $IconOut)) {
+  Copy-Item (Join-Path $IconDir 'remixicon.css') $IconOut -Force
+  Copy-Item (Join-Path $IconDir 'remixicon.woff2') $IconOut -Force
+  Remove-Item (Join-Path $IconOut 'remixicon.ttf') -Force -ErrorAction SilentlyContinue
+  Remove-Item (Join-Path $IconOut 'remixicon.woff') -Force -ErrorAction SilentlyContinue
+}
+
 Remove-Item (Join-Path $OutDir 'admin\.playwright-cli') -Recurse -Force -ErrorAction SilentlyContinue
 
 # 前端页面统一引 /backend/plugins/vant/index.css，源仓库里没有这个文件（样式由前端自有 CSS 撑住）。
