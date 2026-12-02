@@ -41,4 +41,4 @@ assert.strictEqual(D.isFinal('rejected'), true);
 assert.strictEqual(D.isFinal('pending'), false);
 assert.strictEqual(D.isFinal('processing'), false);
 
-console.log('refund-status.test.js: all assertions 
+console.log('refund-status.test.js: all assertions passed');

@@ -250,4 +250,7 @@ function goBack() {
     if (history.length > 1) {
         history.go(-1);
     } else {
-        window.location.href = '/xf
+        window.location.href = '/xfwm/demo/app/index.html';
+    }
+}
+

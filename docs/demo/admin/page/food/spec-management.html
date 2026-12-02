@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+<script src="../overlay/mock-core.js"></script>
+<script src="../overlay/admin-mock.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>规格管理 - 心飞外卖</title>
@@ -552,6 +554,7 @@
   <!-- 修改点：补引 axios —— request.js 首行即使用全局 axios，缺失会抛错导致
        $axios 永不挂载，本页所有接口请求全部失效 -->
   <script src="../../plugins/axios/axios.min.js"></script>
+<script>window.DemoMock&&DemoMock.installGlobal(window.axios,'admin');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('admin');</script>
   <script src="../../js/request.js?v=20260930"></script>
   <script src="../../js/components-v3.js?v=3001002"></script>
   <script src="../../js/app-v3.js?v=3001003"></script>
@@ -904,5 +907,6 @@
       }
     })
   </script>
+<script src="../overlay/watermark.js"></script>
 </body>
 </html>

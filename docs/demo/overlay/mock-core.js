@@ -128,7 +128,7 @@
             config: config,
             request: {}
           });
-        }, M.delay);
+        }, (M.delayFor && M.delayFor(path)) || M.delay);
       });
     };
   };
@@ -149,6 +149,54 @@
     if (win.console) {
       win.console.info('[demo-mock][' + (label || 'demo') + '] 实例接管 ' + M.routes.length + ' 条接口');
     }
+  };
+
+  /**
+   * 接管 window.fetch：demo 页里仍有少量 fetch 直连（如 base.js 拉 /restaurant/info 换店名），
+   * 不拦会打到真实后端 404。静态资源（含扩展名或 demo 前缀）一律放行，走真网络。
+   */
+  M.installFetch = function (label) {
+    if (!win.fetch || win.fetch.__demoFetch) { return; }
+    var orig = win.fetch;
+    var staticRe = /\.(png|jpg|jpeg|gif|webp|svg|css|js|json|ico|woff2?|ttf|mp3|mp4)(\?|$)/i;
+
+    var wrapped = function (input, init) {
+      var url = typeof input === 'string' ? input : ((input && input.url) || '');
+      var path = normalize(url);
+      if (path.indexOf('/xfwm/demo/') === 0 || path.indexOf('/demo/') === 0 || staticRe.test(path) || path.indexOf('./') === 0 || path.indexOf('../') === 0) {
+        return orig.apply(win, arguments);
+      }
+      var method = String((init && init.method) || (input && input.method) || 'get').toLowerCase();
+      var route = find(method, path);
+      var payload;
+      if (route) {
+        try {
+          payload = route.handler({ path: path, method: method, query: {}, body: {}, config: {} });
+        } catch (e) {
+          if (win.console) { win.console.error('[demo-mock] fetch 处理器异常', path, e); }
+          payload = M.fail('演示数据异常');
+        }
+      } else {
+        var key = method.toUpperCase() + ' ' + path;
+        M.unmatched[key] = (M.unmatched[key] || 0) + 1;
+        if (win.console && win.console.warn) {
+          win.console.warn('[demo-mock][' + (label || 'demo') + '] 未覆盖接口(fetch):', key);
+        }
+        payload = M.fallback(method, path, {});
+      }
+      var json = JSON.stringify(payload);
+      return new Promise(function (resolve) {
+        win.setTimeout(function () {
+          if (win.Response) {
+            resolve(new win.Response(json, { status: 200, headers: { 'Content-Type': 'application/json;charset=utf-8' } }));
+          } else {
+            resolve({ ok: true, status: 200, json: function () { return Promise.resolve(JSON.parse(json)); }, text: function () { return Promise.resolve(json); } });
+          }
+        }, 60);
+      });
+    };
+    wrapped.__demoFetch = true;
+    win.fetch = wrapped;
   };
 
   /* 演示站不连实时通道：把 EventSource 换成空实现，避免 SSE 404 与无限重连 */

@@ -1,16 +1,18 @@
 <!DOCTYPE html>
 <html lang="zh-CN" data-rem-flat>
 <head>
+<script src="../overlay/mock-core.js"></script>
+<script src="../overlay/app-mock.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>AI智能点餐助手</title>
     <!-- 修改点：base.js 前置，确保 rem 基准正确计算 -->
     <script src="../js/base.js?v=20260930"></script>
-    <link rel="stylesheet" href="/backend/plugins/vant/index.css?v=3001001">
+    <link rel="stylesheet" href="../admin/plugins/vant/index.css?v=3001001">
     <link rel="stylesheet" href="../styles/index.css?v=20260930b">
     <link rel="stylesheet" href="../styles/skeleton.css?v=20260930" />
     <!-- 修改点：补充加载完整 remixicon.css（此前仅加载 fallback，ri-moon-line/ri-menu-line/ri-close-line 等 header 图标不渲染） -->
-    <link rel="stylesheet" href="../../backend/plugins/remixicon/remixicon.css">
+    <link rel="stylesheet" href="../admin/plugins/remixicon/remixicon.css">
     <script src="../js/icon-fallback.js?v=20260917"></script>
     <link rel="stylesheet" href="../styles/ai-assistant.css?v=20260930">
 
@@ -169,7 +171,7 @@
                         <!-- 推荐菜品卡片 -->
                         <div class="dish-recommendations" v-if="msg.dishes && msg.dishes.length > 0">
                             <div class="dish-card" v-for="dish in msg.dishes" :key="dish.dishId || dish.name" @click="addToCart(dish)">
-                                <img :src="dish.image ? imgPath(dish.image) : '/front/images/noImg.png'" loading="lazy" width="56" height="56" :alt="dish.name" @error="imgError">
+                                <img :src="dish.image ? imgPath(dish.image) : '../app/images/noImg.png'" loading="lazy" width="56" height="56" :alt="dish.name" @error="imgError">
                                 <div class="dish-info">
                                     <div class="dish-name">{{ dish.name }}</div>
                                     <div class="dish-reason" v-if="dish.reason">{{ dish.reason }}</div>
@@ -293,14 +295,15 @@
 
     <!-- Scripts -->
     <!-- 修改点：改为相对路径，与其他C端页面（order/user）保持一致。
-         绝对路径 /backend/... 在子路径部署时会失效，且在 file:// 下无法解析。 -->
-    <script src="../../backend/plugins/vue3/vue.global.js"></script>
-    <script src="../../backend/plugins/axios/axios.min.js"></script>
-    <script src="/backend/plugins/vant/vant.min.js?v=3001001"></script>
-    <script src="/front/js/app-v3-vant.js?v=3001001"></script>
+         绝对路径 ../admin/... 在子路径部署时会失效，且在 file:// 下无法解析。 -->
+    <script src="../admin/plugins/vue3/vue.global.js"></script>
+    <script src="../admin/plugins/axios/axios.min.js"></script>
+<script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
+    <script src="../admin/plugins/vant/vant.min.js?v=3001001"></script>
+    <script src="../app/js/app-v3-vant.js?v=3001001"></script>
     <script src="../js/request.js?v=20260930"></script>
     <!-- 公共聊天内核：POST+SSE 客户端 / 安全 Markdown / 消息工厂（与管理后台同一份） -->
-    <script src="../../backend/js/ai/ai-chat-core.js?v=20260930"></script>
+    <script src="../admin/js/ai/ai-chat-core.js?v=20260930"></script>
     <script src="../api/ai.js?v=20260930"></script>
     <!-- 修复(2026-09-23 P2-3/P2-4)：引入 common.js 提供 goLogin()/imgPath()；
          须在 vue.js 之后、new Vue 之前，installXinfeiVueHelpers 才能把 imgPath 注入实例 -->
@@ -329,7 +332,7 @@
             if (notLoginHandled) { return; }
             notLoginHandled = true;
             var back = window.location.pathname + window.location.search;
-            window.location.replace('/front/page/login.html?redirect=' + encodeURIComponent(back));
+            window.location.replace('../app/page/login.html?redirect=' + encodeURIComponent(back));
         }
 
         // ==================== Vue App ====================
@@ -1641,7 +1644,7 @@
                                     duration: 2500,
                                     onClick: function() {
                                         cartNotify.close();
-                                        window.location.href = '/front/page/add-order.html';
+                                        window.location.href = '../app/page/add-order.html';
                                     }
                                 });
                             } else {
@@ -1744,16 +1747,17 @@
                     });
                 },
                 imgError: function(e) {
-                    if (e.target.src.indexOf('/front/images/noImg.png') >= 0) return;
-                    e.target.src = '/front/images/noImg.png';
+                    if (e.target.src.indexOf('../app/images/noImg.png') >= 0) return;
+                    e.target.src = '../app/images/noImg.png';
                 },
                 close: function() {
                     this.saveConversations();
-                    window.location.replace('/front/index.html');
+                    window.location.replace('../app/index.html');
                 }
             }
         });
     })();
     </script>
+<script src="../overlay/watermark.js"></script>
 </body>
 </html>

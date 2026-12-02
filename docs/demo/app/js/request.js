@@ -268,4 +268,6 @@ document.write('<script src="/xfwm/demo/shared/js/request-core.js?v=20260930"><\
   win.addEventListener('pagehide', function (e) {
     if (e.persisted) { return; }
     if (win.__csUnreadTimer) { clearInterval(win.__csUnreadTimer); win.__csUnreadTimer = null; }
-    if (win.__xinfeiSSE) { try { win.__xinfeiSS
+    if (win.__xinfeiSSE) { try { win.__xinfeiSSE.close(); } catch (e) {} win.__xinfeiSSE = null; }
+  });
+})(window);

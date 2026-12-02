@@ -28,7 +28,7 @@ function setmealListApi(data) {
 function cartListApi(data) {
     return $axios({
         'url': '/shopping-cart/list',
-        //'url': '/front/cartData.json',
+        //'url': '/xfwm/demo/app/cartData.json',
         'method': 'get',
         params:{...data}
     })

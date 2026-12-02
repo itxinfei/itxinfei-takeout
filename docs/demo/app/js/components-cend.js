@@ -133,4 +133,9 @@
         onAction: function () {
           this.$emit('action');
         }
-      
+      }
+    });
+
+  } // initComponents
+
+})();

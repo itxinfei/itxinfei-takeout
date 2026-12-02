@@ -22,4 +22,4 @@
 
   global.imgPath = imgPath;
   global.imgPathPlaceholder = imgPathPlaceholder;
-})(typeof
+})(typeof window !== 'undefined' ? window : this);

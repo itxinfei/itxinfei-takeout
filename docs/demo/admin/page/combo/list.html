@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+<script src="../overlay/mock-core.js"></script>
+<script src="../overlay/admin-mock.js"></script>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -460,6 +462,7 @@
 <script src="../../plugins/element-plus/icons.global.iife.min.js"></script>
 <script src="../../plugins/element-plus/locale.zh-cn.min.js"></script>
 <script src="../../plugins/axios/axios.min.js"></script>
+<script>window.DemoMock&&DemoMock.installGlobal(window.axios,'admin');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('admin');</script>
 <script src="../../js/request.js?v=20260930"></script>
 <script src="../../js/accessibility-utils.js?v=20260927"></script>
 <script src="../../js/performance-utils.js?v=20260926"></script>
@@ -965,7 +968,7 @@ createXinfeiApp({
         if (response && response.msg === 'NOTLOGIN') {
           // 修正：iframe 内 window.top 会被 sandbox 拦截，改用 postMessage 通知顶层跳登录
           if (window.self !== window.top) { try { window.parent.postMessage({ type: 'XINFEI_NOTLOGIN' }, '*'); } catch(e) {} }
-          else { window.location.href = '/xfwm/demo/admin/page/login/login.html' }
+          else { window.location.href = '../admin/page/login/login.html' }
         } else {
           XinfeiUI.error((response && response.msg) || '图片上传失败，请重试')
         }
@@ -980,7 +983,7 @@ createXinfeiApp({
       var msg = (err && err.message) || '图片上传失败，请重试'
       if (status === 401 || msg.indexOf('status code 401') >= 0) {
         if (window.self !== window.top) { try { window.parent.postMessage({ type: 'XINFEI_NOTLOGIN' }, '*'); } catch(e) {} }
-        else { window.location.href = '/xfwm/demo/admin/page/login/login.html' }
+        else { window.location.href = '../admin/page/login/login.html' }
         XinfeiUI.error('登录已过期，请重新登录')
         return
       }
@@ -1160,6 +1163,7 @@ createXinfeiApp({
   }
 })
 </script>
+<script src="../overlay/watermark.js"></script>
 </body>
 </html>
 

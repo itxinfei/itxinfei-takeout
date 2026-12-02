@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+<script src="../overlay/mock-core.js"></script>
+<script src="../overlay/admin-mock.js"></script>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -331,7 +333,7 @@
         </div>
         <div class="qrcode-tip">顾客扫码即可自助点餐、下单结算</div>
         <div style="font-size:12px;color:var(--text-muted);word-break:break-all;padding:0 12px;">
-          二维码内容：{{ qrcodeDialog.siteUrl }}/xfwm/demo/app/page/qrcode-order.html?tableId={{ qrcodeDialog.tableId }}
+          二维码内容：{{ qrcodeDialog.siteUrl }}../app/page/qrcode-order.html?tableId={{ qrcodeDialog.tableId }}
         </div>
         <div class="qrcode-actions">
           <el-button type="primary" size="small" @click="downloadQrcode" :disabled="!qrcodeDialog.imageUrl">
@@ -417,6 +419,7 @@
   <script src="../../plugins/element-plus/icons.global.iife.min.js"></script>
   <script src="../../plugins/element-plus/locale.zh-cn.min.js"></script>
   <script src="../../plugins/axios/axios.min.js"></script>
+<script>window.DemoMock&&DemoMock.installGlobal(window.axios,'admin');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('admin');</script>
   <script src="../../js/request.js?v=20260930"></script>
   <script src="../../js/accessibility-utils.js?v=20260927"></script>
   <script src="../../js/performance-utils.js?v=20260926"></script>
@@ -674,7 +677,7 @@
         },
         // 弹窗承载二维码打印中心：iframe 内打印只作用于该 frame，不影响后台主页
         openPosterDialog: function() {
-          this.posterFrameUrl = '/xfwm/demo/admin/page/printer/qrcode-center.html?embedded=1'
+          this.posterFrameUrl = '../admin/page/printer/qrcode-center.html?embedded=1'
           this.posterDialogVisible = true
         },
         addHandle: function() {
@@ -883,7 +886,7 @@
           const self = this
           tableInfo(row.id).then(function(res) {
             if (res.code === 1 && res.data && res.data.currentOrderId) {
-              window.open('/xfwm/demo/app/page/qrcode-order.html?tableId=' + row.id, '_blank')
+              window.open('../app/page/qrcode-order.html?tableId=' + row.id, '_blank')
             } else {
               self.askNoOrder(row)
             }
@@ -895,7 +898,7 @@
           tableInfo(row.id).then(function(res) {
             if (res.code === 1 && res.data && res.data.currentOrderId) {
               // 修改点(2026-09-16)：改为页内弹窗（iframe 嵌入收银台），不再打开新窗口
-              self.cashierFrameUrl = '/xfwm/demo/admin/page/cashier/index.html?orderId=' + res.data.currentOrderId
+              self.cashierFrameUrl = '../admin/page/cashier/index.html?orderId=' + res.data.currentOrderId
               self.checkoutDialogVisible = true
             } else {
               self.askNoOrder(row)
@@ -912,7 +915,7 @@
             '该桌台未绑定订单',
             { confirmButtonText: '代客点餐补单', cancelButtonText: '释放为空闲', distinguishCancelAndClose: true, type: 'warning' }
           ).then(function() {
-            window.open('/xfwm/demo/app/page/qrcode-order.html?tableId=' + row.id, '_blank')
+            window.open('../app/page/qrcode-order.html?tableId=' + row.id, '_blank')
           }).catch(function(action) {
             // action=cancel：点了「释放为空闲」；close：点 X/遮罩，不做处理
             if (action === 'cancel') { self.quickChangeStatus(row, 'FREE') }
@@ -929,6 +932,7 @@
       }
     })
   </script>
+<script src="../overlay/watermark.js"></script>
 </body>
 </html>
 

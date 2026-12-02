@@ -141,4 +141,5 @@ document.write('<script src="/xfwm/demo/shared/js/img-path.js?v=20260924"><\/scr
                 if (cached) { applyBrand(cached); }
             }, false);
         }
-  
+    }
+})(document, window);

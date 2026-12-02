@@ -1,17 +1,19 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+<script src="../overlay/mock-core.js"></script>
+<script src="../overlay/app-mock.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>编辑地址 - 心飞外卖</title>
     <link rel="icon" href="./../images/favico.ico">
     <script src="./../js/base.js?v=20260930"></script>
-    <link rel="stylesheet" href="/backend/plugins/vant/index.css?v=3001001">
+    <link rel="stylesheet" href="../admin/plugins/vant/index.css?v=3001001">
     <link rel="stylesheet" href="../styles/index.css?v=20260930b"/>
     <link rel="stylesheet" href="../styles/skeleton.css?v=20260930" />
     <link rel="stylesheet" href="./../styles/address-edit.css?v=20260930"/>
     <!-- 修改点：加载 remixicon 图标库（复用 backend 真实字体，front/styles 下 404 占位已删） -->
-    <link rel="stylesheet" href="../../backend/plugins/remixicon/remixicon.css" />
+    <link rel="stylesheet" href="../admin/plugins/remixicon/remixicon.css" />
     <script src="./../js/icon-fallback.js?v=20260917"></script>
 </head>
 <body class="scrollable-page">
@@ -211,13 +213,14 @@
     </div>
 
     <!-- JS 依赖：Vue必须在Vant之前加载 -->
-    <script src="../../backend/plugins/vue3/vue.global.js"></script>
-    <script src="/backend/plugins/vant/vant.min.js?v=3001001"></script>
-    <script src="/front/js/app-v3-vant.js?v=3001001"></script>
+    <script src="../admin/plugins/vue3/vue.global.js"></script>
+    <script src="../admin/plugins/vant/vant.min.js?v=3001001"></script>
+    <script src="../app/js/app-v3-vant.js?v=3001001"></script>
     <!-- 跨页复用组件（cend-shell/cend-empty），须在 vant 之后、new Vue 之前 -->
     <script src="../js/components-cend-v3.js?v=3001001"></script>
     <script src="./../js/common.js?v=20260930b"></script>
-    <script src="../../backend/plugins/axios/axios.min.js"></script>
+    <script src="../admin/plugins/axios/axios.min.js"></script>
+<script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
     <script src="./../js/request.js?v=20260930"></script>
     <script src="./../api/address.js?v=20260917"></script>
     <script src="./../api/region.js?v=20260917"></script>
@@ -263,7 +266,7 @@
             var self = this;
             restoreUserSession().then(function (ok) {
                 if (!ok) {
-                    window.location.href = '/front/page/login.html?redirect='
+                    window.location.href = '../app/page/login.html?redirect='
                         + encodeURIComponent(window.location.pathname + window.location.search);
                     return;
                 }
@@ -547,9 +550,9 @@
                             // 修改点：从结算页跳转来时（addressFromCheckout=1），
                             // 保存成功后直接跳回结算页，不再卡在地址列表。
                             if (backToCheckout) {
-                                window.location.replace('/front/page/add-order.html')
+                                window.location.replace('../app/page/add-order.html')
                             } else {
-                                window.location.replace('/front/page/address.html')
+                                window.location.replace('../app/page/address.html')
                             }
                         }, 500)
                     } else {
@@ -586,7 +589,7 @@
                     if (res.code === 1) {
                         vant.showSuccessToast && vant.showSuccessToast('已删除')
                         setTimeout(function () {
-                            window.location.replace('/front/page/address.html')
+                            window.location.replace('../app/page/address.html')
                         }, 500)
                     } else {
                         this.deleting = false
@@ -600,5 +603,6 @@
         }
     })
     </script>
+<script src="../overlay/watermark.js"></script>
 </body>
 </html>

@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+<script src="../overlay/mock-core.js"></script>
+<script src="../overlay/app-mock.js"></script>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>消息中心 - 心飞外卖</title>
     <link rel="icon" href="./../images/favico.ico">
     <script src="./../js/base.js?v=20260930"></script>
-    <link rel="stylesheet" href="/backend/plugins/vant/index.css?v=3001001">
+    <link rel="stylesheet" href="../admin/plugins/vant/index.css?v=3001001">
     <link rel="stylesheet" href="../styles/index.css?v=20260930b" />
     <link rel="stylesheet" href="../styles/skeleton.css?v=20260930" />
     <!-- 修改点：提取内联样式到独立CSS文件 -->
     <link rel="stylesheet" href="./../styles/message.css?v=20260930" />
     <!-- 修改点：加载 remixicon 图标库（复用 backend 真实字体，front/styles 下 404 占位已删） -->
-    <link rel="stylesheet" href="../../backend/plugins/remixicon/remixicon.css" />
+    <link rel="stylesheet" href="../admin/plugins/remixicon/remixicon.css" />
     <script src="./../js/icon-fallback.js?v=20260917"></script>
 </head>
 <body>
@@ -94,10 +96,10 @@
                 <div class="detail-time">{{ formatTime(detail.createTime) }}</div>
                 <!-- 后续操作出口：消除详情"死胡同"。优惠券消息引导去点餐用券，其余通用 -->
                 <div class="detail-actions">
-                    <button class="detail-btn detail-btn-primary" @click="goFromDetail('/front/index.html')">
+                    <button class="detail-btn detail-btn-primary" @click="goFromDetail('../app/index.html')">
                         {{ detail.pushType === 4 ? '去点餐使用' : '去点餐' }}
                     </button>
-                    <button class="detail-btn detail-btn-plain" @click="goFromDetail('/front/page/order.html')">查看订单</button>
+                    <button class="detail-btn detail-btn-plain" @click="goFromDetail('../app/page/order.html')">查看订单</button>
                 </div>
                 <button class="detail-close" @click="closeDetail()">关闭</button>
             </div>
@@ -105,10 +107,11 @@
       </cend-shell>
     </div>
 
-    <script src="../../backend/plugins/vue3/vue.global.js"></script>
-    <script src="/backend/plugins/vant/vant.min.js?v=3001001"></script>
-    <script src="/front/js/app-v3-vant.js?v=3001001"></script>
-    <script src="../../backend/plugins/axios/axios.min.js"></script>
+    <script src="../admin/plugins/vue3/vue.global.js"></script>
+    <script src="../admin/plugins/vant/vant.min.js?v=3001001"></script>
+    <script src="../app/js/app-v3-vant.js?v=3001001"></script>
+    <script src="../admin/plugins/axios/axios.min.js"></script>
+<script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
     <script src="./../js/request.js?v=20260930"></script>
     <script src="./../api/recommend.js?v=20260917"></script>
     <script src="./../api/cs.js?v=20260929"></script>
@@ -174,7 +177,7 @@
                     if (history.length > 1) {
                         history.back();
                     } else {
-                        window.location.replace('/front/index.html');
+                        window.location.replace('../app/index.html');
                     }
                 },
                 // 修改点：下拉刷新
@@ -303,7 +306,7 @@
                 },
 
                 goCsSession: function() {
-                    window.location.href = '/front/page/customer-service.html';
+                    window.location.href = '../app/page/customer-service.html';
                 },
 
                 markAllRead: function() {
@@ -374,5 +377,6 @@
             }
         });
     </script>
+<script src="../overlay/watermark.js"></script>
 </body>
 </html>

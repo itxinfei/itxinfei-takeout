@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
     <head>
+<script src="../overlay/mock-core.js"></script>
+<script src="../overlay/app-mock.js"></script>
         <meta charset="UTF-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -9,7 +11,7 @@
         <!--不同屏幕尺寸根字体设置-->
         <script src="./../js/base.js?v=20260930"></script>
         <!--引入vant样式-->
-        <link rel="stylesheet" href="/backend/plugins/vant/index.css?v=3001001">
+        <link rel="stylesheet" href="../admin/plugins/vant/index.css?v=3001001">
         <!-- 引入样式  -->
         <link rel="stylesheet" href="../styles/index.css?v=20260930b" />
         <link rel="stylesheet" href="../styles/skeleton.css?v=20260930" />
@@ -18,10 +20,10 @@
         <!-- 全局底部 Tab 导航（点餐/订单/我的） -->
         <link rel="stylesheet" href="../styles/tabbar.css?v=20260930" />
         <!-- 修改点：加载 remixicon 图标库（复用 backend 真实字体，front/styles 下 404 占位已删） -->
-        <link rel="stylesheet" href="../../backend/plugins/remixicon/remixicon.css" />
+        <link rel="stylesheet" href="../admin/plugins/remixicon/remixicon.css" />
         <script src="./../js/icon-fallback.js?v=20260917"></script>
         <!-- 修改点(S0 三端状态机统一)：引入跨端状态字典，使 getStatus 走同一真源 -->
-        <script src="/shared/js/order-status.js?v=20260928"></script>
+        <script src="../shared/js/order-status.js?v=20260928"></script>
     </head>
     <body>
         <div id="order" class="app">
@@ -173,12 +175,13 @@
             </cend-shell>
         </div>
         <!-- 开发环境版本，包含了有帮助的命令行警告 -->
-        <script src="../../backend/plugins/vue3/vue.global.js"></script>
+        <script src="../admin/plugins/vue3/vue.global.js"></script>
         <!-- 引入vant组件 -->
-        <script src="/backend/plugins/vant/vant.min.js?v=3001001"></script>
-        <script src="/front/js/app-v3-vant.js?v=3001001"></script>    
+        <script src="../admin/plugins/vant/vant.min.js?v=3001001"></script>
+        <script src="../app/js/app-v3-vant.js?v=3001001"></script>    
         <!-- 引入axios -->
-        <script src="../../backend/plugins/axios/axios.min.js"></script>
+        <script src="../admin/plugins/axios/axios.min.js"></script>
+<script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
         <script src="./../js/request.js?v=20260930"></script>
         <script src="./../api/main.js?v=20260917"></script>
         <script src="./../js/common.js?v=20260930b"></script>
@@ -286,7 +289,7 @@
                 // 修改点(2026-09-22)：goBack 已统一由 cend-shell 组件处理，页面不再重复定义
                 goHome(){
                     window.requestAnimationFrame(()=>{
-                        window.location.href = '/front/index.html'
+                        window.location.href = '../app/index.html'
                     })
                 },
                 // 修改点(2026-09-22)：底部 Tab 切换已统一由 cend-shell 组件处理，页面不再重复定义
@@ -432,7 +435,7 @@
                             // 修改点：先刷新购物车数据，确保首页立即显示正确数量
                             await cartListApi({})
                             window.requestAnimationFrame(()=>{
-                                window.location.href = '/front/index.html'
+                                window.location.href = '../app/index.html'
                             })
                         }else{
                             vant.showFailToast(res.msg || '再来一单失败');
@@ -449,7 +452,7 @@
                     const shareData = {
                         title: '我在心飞外卖的订单',
                         text: '我在心飞外卖点了一单，你也来试试吧！',
-                        url: window.location.origin + '/front/index.html'
+                        url: window.location.origin + '../app/index.html'
                     }
                     if(navigator.share){
                         navigator.share(shareData).catch((e) => { console.warn('[order.html] 分享订单失败:', e) })
@@ -500,7 +503,7 @@
                 openDetail(order){
                     if(order && order.id){
                         window.requestAnimationFrame(()=>{
-                            window.location.href = '/front/page/order-detail.html?id=' + order.id
+                            window.location.href = '../app/page/order-detail.html?id=' + order.id
                         })
                     }
                 },
@@ -508,7 +511,7 @@
                 evaluateOrder(order){
                     if(order && order.id){
                         window.requestAnimationFrame(()=>{
-                            window.location.href = '/front/page/my-evaluations.html?orderId=' + order.id
+                            window.location.href = '../app/page/my-evaluations.html?orderId=' + order.id
                         })
                     }
                 },
@@ -524,7 +527,7 @@
                     var trackingId = order && (order.platformOrderId || order.id);
                     if(trackingId){
                         window.requestAnimationFrame(()=>{
-                            window.location.href = '/front/page/tracking.html?orderId=' + encodeURIComponent(trackingId)
+                            window.location.href = '../app/page/tracking.html?orderId=' + encodeURIComponent(trackingId)
                         })
                     } else {
                         vant.showFailToast('该订单暂无配送追踪信息');
@@ -557,7 +560,7 @@
                 goToPay(order){
                     if(!order || !order.id) return
                     window.requestAnimationFrame(()=>{
-                        window.location.href = '/front/page/add-order.html?reorderId=' + order.id
+                        window.location.href = '../app/page/add-order.html?reorderId=' + order.id
                     })
                 },
                 // 修改点：取消订单
@@ -662,5 +665,6 @@
             }
         })
         </script>
-    </body>
+    <script src="../overlay/watermark.js"></script>
+</body>
 </html>

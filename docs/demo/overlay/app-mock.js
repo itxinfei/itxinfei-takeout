@@ -20,6 +20,9 @@
 
   /* ================= 门店与菜品 ================= */
 
+  reg('get', /^\/restaurant\/delivery-fee-preview$/, function () {
+    return ok({ fee: 3, deliveryFee: 3, amount: 3, distance: 1.2, estimateMinutes: 35 });
+  });
   reg('get', /^\/restaurant\/info$/, function () {
     return ok({
       id: 1,
@@ -58,6 +61,17 @@
     };
   });
 
+  reg('get', /^\/dish\/list$/, function (ctx) {
+    var q = ctx.query || {};
+    var list = dishRows.slice();
+    if (q.categoryId !== undefined && q.categoryId !== '') {
+      list = list.filter(function (d) { return String(d.categoryId) === String(q.categoryId); });
+    }
+    if (q.status !== undefined && q.status !== '') {
+      list = list.filter(function (d) { return String(d.status) === String(q.status); });
+    }
+    return ok(list);
+  });
   reg('get', /^\/dish\/page$/, function (ctx) { return ok(page(dishRows, ctx.query)); });
   reg('get', /^\/dish\/\d+$/, function (ctx) {
     var id = Number(ctx.path.split('/').pop());
@@ -142,7 +156,43 @@
       { id: 2, name: '演示用户', phone: '138****8888', detail: '黄冈市黄州区示例大道 8 号', isDefault: 0 }
     ]);
   });
+  reg('get', /^\/address-book\/default$/, function () {
+    return ok({
+      id: 1, contact: '演示用户', name: '演示用户', phone: '13800008888',
+      detail: '演示市演示区演示路 8 号 1 栋 101', address: '演示市演示区演示路 8 号 1 栋 101', isDefault: 1
+    });
+  });
+
+  /* ================= 首页周边轻接口（缺省会拖垮首屏渲染） ================= */
+
+  reg('get', /^\/shopping-cart\/list$/, function () { return ok([]); });
+  reg('post', /^\/shopping-cart\//, function () { return ok(true); });
+  reg('get', /^\/setmeal\/list$/, function () { return ok([]); });
+  reg('get', /^\/api\/favorite\/ids$/, function () { return ok([]); });
+  reg('get', /^\/favorite\/(check|status)$/, function () { return ok({ favorited: false }); });
+  reg('post', /^\/favorite\//, function () { return ok(true); });
+  reg('get', /^\/recommend\/messages\/unread-count$/, function () { return ok(0); });
+  reg('get', /^\/recommend\/messages\/page$/, function (ctx) { return ok(page([], ctx.query)); });
+  reg('get', /^\/cs\/portal\/session\/list$/, function () { return ok([]); });
+  reg('get', /^\/api\/dish-evaluation\/user\/my$/, function (ctx) { return ok(page([], ctx.query)); });
+  reg('get', /^\/order\/userPage$/, function (ctx) { return ok(page(orderRows, ctx.query)); });
+  reg('get', /^\/coupon\/(my|available)$/, function () { return ok([]); });
+  reg('get', /^\/front\/coupon\/(my|available)$/, function () { return ok([]); });
+  reg('get', /^\/coupon-template\/(page|list)$/, function (ctx) { return ok(page([], ctx.query)); });
+  reg('get', /^\/api\/meta\/enums$/, function () {
+    return ok({
+      orderStatus: [
+        { code: 1, label: '待付款' }, { code: 2, label: '待接单' }, { code: 3, label: '配送中' },
+        { code: 4, label: '已完成' }, { code: 5, label: '已取消' }, { code: 6, label: '已退款' }
+      ],
+      payMethod: [{ code: 1, label: '现金' }, { code: 2, label: '微信支付' }, { code: 3, label: '支付宝' }],
+      orderSource: [{ code: 'TAKEOUT', label: '外卖配送' }, { code: 'EAT_IN', label: '堂食扫码' }, { code: 'SELF_PICKUP', label: '到店自提' }]
+    });
+  });
+
+  /* 演示端顾客侧：会话静默探测 /user/info 已在上面注册，phone 必须为完整 11 位 */
 
   if (win.axios) { M.installGlobal(win.axios, 'app'); }
   if (win.$axios) { M.install(win.$axios, 'app'); }
+  if (M.installFetch) { M.installFetch('app'); }
 })(window);

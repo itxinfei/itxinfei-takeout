@@ -152,3 +152,6 @@
 
   window.XinfeiComponentsCendV3 = {
     'cend-shell': CendShell,
+    'cend-empty': CendEmpty
+  };
+})();

@@ -1,17 +1,19 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+<script src="../overlay/mock-core.js"></script>
+<script src="../overlay/app-mock.js"></script>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>个人中心 - 心飞外卖</title>
     <link rel="icon" href="./../images/favico.ico">
     <script src="./../js/base.js?v=20260930"></script>
-    <link rel="stylesheet" href="/backend/plugins/vant/index.css?v=3001001">
+    <link rel="stylesheet" href="../admin/plugins/vant/index.css?v=3001001">
     <link rel="stylesheet" href="../styles/index.css?v=20260930b" />
     <link rel="stylesheet" href="../styles/skeleton.css?v=20260930" />
     <!-- 修改点：加载 remixicon 图标库，菜单位图 png → ri-* 矢量图标 -->
-    <link rel="stylesheet" href="../../backend/plugins/remixicon/remixicon.css" />
+    <link rel="stylesheet" href="../admin/plugins/remixicon/remixicon.css" />
     <script src="../js/icon-fallback.js?v=20260917"></script>
     <link rel="stylesheet" href="./../styles/user.css?v=20260930" />
     <!-- 全局底部 Tab 导航（点餐/订单/我的） -->
@@ -59,7 +61,7 @@
                  @dragover.prevent="onAvatarDragOver"
                  @dragleave.prevent="onAvatarDragLeave"
                  @drop.prevent="onAvatarDrop">
-                <img class="avatar-img" :src="userAvatar ? imgPath(userAvatar) : '/front/images/headPage.png'" alt="用户头像"/>
+                <img class="avatar-img" :src="userAvatar ? imgPath(userAvatar) : '../app/images/headPage.png'" alt="用户头像"/>
                 <div v-if="avatarUploading" class="avatar-mask">
                     <i class="ri-loader-4-line rotating"></i>
                 </div>
@@ -328,10 +330,11 @@
         </van-tabbar>
       </cend-shell>
     </div>
-    <script src="../../backend/plugins/vue3/vue.global.js"></script>
-    <script src="/backend/plugins/vant/vant.min.js?v=3001001"></script>
-    <script src="/front/js/app-v3-vant.js?v=3001001"></script>
-    <script src="../../backend/plugins/axios/axios.min.js"></script>
+    <script src="../admin/plugins/vue3/vue.global.js"></script>
+    <script src="../admin/plugins/vant/vant.min.js?v=3001001"></script>
+    <script src="../app/js/app-v3-vant.js?v=3001001"></script>
+    <script src="../admin/plugins/axios/axios.min.js"></script>
+<script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
     <script src="./../js/request.js?v=20260930"></script>
     <script src="./../api/main.js?v=20260917"></script>
     <script src="./../js/common.js?v=20260930b"></script>
@@ -367,7 +370,7 @@
                 // 用户头像：有头像走 imgPath 鉴权地址，无头像用默认头像
                 // 修改点(2026-09-26)：与首页 user-btn 统一同一头像源，原直接绑定相对路径导致真实头像显示不出
                 avatarSrc: function(){
-                    return this.userAvatar ? imgPath(this.userAvatar) : '/front/images/headPage.png';
+                    return this.userAvatar ? imgPath(this.userAvatar) : '../app/images/headPage.png';
                 },
                 maskedPhone: function(){
                     var phone = this.userPhone
@@ -383,7 +386,7 @@
                 // 头像加载失败兜底默认头像（保持「人头」语义，不用 noImg 占位图）
                 onAvatarError: function(e){
                     if (e.target.src.indexOf('headPage.png') >= 0) return
-                    e.target.src = '/front/images/headPage.png'
+                    e.target.src = '../app/images/headPage.png'
                 },
                 // 修改点：下拉刷新
                 onRefresh(){
@@ -456,7 +459,7 @@
                         // 已在个人中心：仅保持选中态，不重复跳转
                         return
                     }
-                    var urlMap = { 0: '/front/index.html', 1: '/front/page/order.html' }
+                    var urlMap = { 0: '../app/index.html', 1: '../app/page/order.html' }
                     var url = urlMap[active]
                     if(!url) return
                     window.requestAnimationFrame(function(){ window.location.href = url })
@@ -468,7 +471,7 @@
                     return map[status] || ''
                 },
                 toOrderPageWithStatus: function(status){
-                    window.requestAnimationFrame(function(){ window.location.href = '/front/page/order.html?status=' + status })
+                    window.requestAnimationFrame(function(){ window.location.href = '../app/page/order.html?status=' + status })
                 },
                 // 修改点：图片加载失败兜底占位图
                 imgError: function(e){
@@ -484,47 +487,47 @@
                     this.previewShow = true
                 },
                 goMemberCenter: function(){
-                    window.requestAnimationFrame(function(){ window.location.href = '/front/page/member-center.html' })
+                    window.requestAnimationFrame(function(){ window.location.href = '../app/page/member-center.html' })
                 },
                 toAddressPage: function(){
-                    window.requestAnimationFrame(function(){ window.location.href = '/front/page/address.html' })
+                    window.requestAnimationFrame(function(){ window.location.href = '../app/page/address.html' })
                 },
                 toOrderPage: function(){
-                    window.requestAnimationFrame(function(){ window.location.href = '/front/page/order.html' })
+                    window.requestAnimationFrame(function(){ window.location.href = '../app/page/order.html' })
                 },
                 toFrequentPage: function(){
-                    window.requestAnimationFrame(function(){ window.location.href = '/front/page/frequent-orders.html' })
+                    window.requestAnimationFrame(function(){ window.location.href = '../app/page/frequent-orders.html' })
                 },
                 toQueuePage: function(){
-                    window.requestAnimationFrame(function(){ window.location.href = '/front/page/queue.html' })
+                    window.requestAnimationFrame(function(){ window.location.href = '../app/page/queue.html' })
                 },
                 toReservationPage: function(){
-                    window.requestAnimationFrame(function(){ window.location.href = '/front/page/reservation.html' })
+                    window.requestAnimationFrame(function(){ window.location.href = '../app/page/reservation.html' })
                 },
                 toFavoritePage: function(){
-                    window.requestAnimationFrame(function(){ window.location.href = '/front/page/my-favorites.html' })
+                    window.requestAnimationFrame(function(){ window.location.href = '../app/page/my-favorites.html' })
                 },
                 toCouponCenterPage: function(){
-                    window.requestAnimationFrame(function(){ window.location.href = '/front/page/coupon-center.html' })
+                    window.requestAnimationFrame(function(){ window.location.href = '../app/page/coupon-center.html' })
                 },
                 toBrowseHistoryPage: function(){
-                    window.requestAnimationFrame(function(){ window.location.href = '/front/page/browse-history.html' })
+                    window.requestAnimationFrame(function(){ window.location.href = '../app/page/browse-history.html' })
                 },
                 toEvaluationPage: function(){
-                    window.requestAnimationFrame(function(){ window.location.href = '/front/page/my-evaluations.html' })
+                    window.requestAnimationFrame(function(){ window.location.href = '../app/page/my-evaluations.html' })
                 },
                 toInvoicePage: function(){
-                    window.requestAnimationFrame(function(){ window.location.href = '/front/page/my-invoice.html' })
+                    window.requestAnimationFrame(function(){ window.location.href = '../app/page/my-invoice.html' })
                 },
                 // 联系客服（拨打电话或显示联系方式）
                 contactService: function(){
                     // C 端在线客服 / 投诉：进入客服会话页（仅需登录态，未登录由该页跳登录）
                     window.requestAnimationFrame(function(){
-                        window.location.href = '/front/page/customer-service.html'
+                        window.location.href = '../app/page/customer-service.html'
                     })
                 },
                 toMessagePage: function(){
-                    window.requestAnimationFrame(function(){ window.location.href = '/front/page/message.html' })
+                    window.requestAnimationFrame(function(){ window.location.href = '../app/page/message.html' })
                 },
                 async getLatestOrder(){
                     try {
@@ -552,7 +555,7 @@
                         var res = await orderAgainApi({id:this.order[0].id})
                         if(res.code === 1){
                             await cartListApi({})
-                            window.requestAnimationFrame(function(){ window.location.href = '/front/index.html' })
+                            window.requestAnimationFrame(function(){ window.location.href = '../app/index.html' })
                         }else{
                             vant.showFailToast(res.msg || '再来一单失败');
                             this.addOrderLoading = false
@@ -712,5 +715,6 @@
             }
         })
     </script>
+<script src="../overlay/watermark.js"></script>
 </body>
 </html>

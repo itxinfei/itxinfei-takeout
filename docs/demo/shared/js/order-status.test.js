@@ -47,4 +47,4 @@ assert.strictEqual(D.deliveryClass('PICKING'), 'status-accepted');
 assert.strictEqual(D.deliveryClass('DELIVERING'), 'status-shipped');
 assert.strictEqual(D.deliveryClass('DELIVERED'), 'status-completed');
 
-console.log('order-status.test.js: all p
+console.log('order-status.test.js: all passed');

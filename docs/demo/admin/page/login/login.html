@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+<script src="../overlay/mock-core.js"></script>
+<script src="../overlay/admin-mock.js"></script>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -96,6 +98,7 @@
   <script src="../../plugins/element-plus/icons.global.iife.min.js"></script>
   <script src="../../plugins/element-plus/locale.zh-cn.min.js"></script>
   <script src="../../plugins/axios/axios.min.js"></script>
+<script>window.DemoMock&&DemoMock.installGlobal(window.axios,'admin');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('admin');</script>
   <script src="../../js/request.js?v=20260930"></script>
   <script src="../../js/accessibility-utils.js?v=20260927"></script>
   <script src="../../js/performance-utils.js?v=20260926"></script>
@@ -183,7 +186,7 @@
                 // 修改点：使用后端返回的role字段判断权限，避免硬编码admin字符串
                 const safeUserInfo = { id: res.data.id, username: res.data.username, name: res.data.name, role: res.data.role }
                 localStorage.setItem('userInfo', JSON.stringify(safeUserInfo))
-                window.location.href = '/xfwm/demo/admin/index.html'
+                window.location.href = '../admin/index.html'
               } else {
                 XinfeiUI.error(res.msg || '登录失败')
                 self.loading = false
@@ -197,6 +200,8 @@
       }
     })
   </script>
+<script src="../overlay/admin-login-fill.js"></script>
+<script src="../overlay/watermark.js"></script>
 </body>
 </html>
 

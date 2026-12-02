@@ -42,3 +42,6 @@ assert.strictEqual(
 assert.strictEqual(
   imgPath('images/dishes/中 文.jpg'),
   '/common/download?name=' + encodeURIComponent('images/dishes/中 文.jpg')
+);
+
+console.log('img-path.test.js: all passed');

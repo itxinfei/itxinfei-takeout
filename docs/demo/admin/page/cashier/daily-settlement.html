@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+<script src="../overlay/mock-core.js"></script>
+<script src="../overlay/admin-mock.js"></script>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -165,6 +167,7 @@
   <script src="../../plugins/element-plus/icons.global.iife.min.js"></script>
   <script src="../../plugins/element-plus/locale.zh-cn.min.js"></script>
   <script src="../../plugins/axios/axios.min.js"></script>
+<script>window.DemoMock&&DemoMock.installGlobal(window.axios,'admin');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('admin');</script>
   <script src="../../js/request.js?v=20260930"></script>
   <script src="../../js/components-v3.js?v=3001002"></script>
   <script src="../../js/app-v3.js?v=3001003"></script>
@@ -406,6 +409,7 @@
       }
     })
   </script>
+<script src="../overlay/watermark.js"></script>
 </body>
 </html>
 

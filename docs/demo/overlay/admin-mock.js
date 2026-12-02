@@ -253,6 +253,10 @@
   });
 
   reg('get', /^\/dish\/page$/, function (ctx) { return ok(page(dishRows, ctx.query)); });
+  reg('get', /^\/dish\/stats$/, function () {
+    var active = dishRows.filter(function (r) { return Number(r.status) === 1; }).length;
+    return ok({ total: dishRows.length, activeDishes: active, inactiveDishes: dishRows.length - active, deleted: 3 });
+  });
   reg('get', /^\/dish\/\d+$/, function (ctx) { return ok(dishRows[0]); });
   reg('get', /^\/category\/list$/, function () { return ok(categories); });
   reg('get', /^\/category\/page$/, function (ctx) { return ok(page(categories, ctx.query)); });
@@ -276,6 +280,22 @@
   });
 
   reg('get', /^\/api\/inventory\/material\/page$/, function (ctx) { return ok(page(materialRows, ctx.query)); });
+  reg('get', /^\/api\/inventory\/material\/list$/, function () { return ok(materialRows); });
+  reg('get', /^\/api\/inventory\/material\/warning$/, function () {
+    return ok(materialRows.filter(function (r) { return r.stockQty < r.minStock; }));
+  });
+  reg('get', /^\/api\/inventory\/material-category\/list$/, function () {
+    return ok([
+      { id: 1, name: '主料' }, { id: 2, name: '辅料' }, { id: 3, name: '包材' }
+    ]);
+  });
+  reg('get', /^\/api\/inventory\/supplier\/list$/, function () {
+    return ok([
+      { id: 1, name: '演示供应商 A', contact: '张经理', phone: '13800001111' },
+      { id: 2, name: '演示供应商 B', contact: '李经理', phone: '13800002222' },
+      { id: 3, name: '演示供应商 C', contact: '王经理', phone: '13800003333' }
+    ]);
+  });
   reg('get', /^\/api\/inventory\/material\/warning\/page$/, function (ctx) {
     return ok(page(materialRows.filter(function (r) { return r.stockQty < r.minStock; }), ctx.query));
   });
@@ -285,23 +305,133 @@
 
   /* ================= 会员 ================= */
 
+  var memberLevels = [
+    { id: 1, name: '普通会员', minPoints: 0, discount: 1 },
+    { id: 2, name: '银卡会员', minPoints: 500, discount: 0.95 },
+    { id: 3, name: '金卡会员', minPoints: 2000, discount: 0.9 }
+  ];
+
   var memberRows = [];
   for (var m = 0; m < 15; m++) {
+    var pts = 100 + m * 260;
+    var lv = memberLevels.filter(function (l) { return pts >= l.minPoints; }).pop() || memberLevels[0];
     memberRows.push({
       id: 400 + m,
       name: '会员' + (m + 1),
-      phone: '139' + String(10000000 + m * 137).slice(-8),
-      levelName: ['普通会员', '银卡', '金卡'][m % 3],
-      points: 100 + m * 23,
-      balance: 0,
-      amount: 200 + m * 66,
-      giftAmount: 10 + m * 2,
-      createTime: today(-30 + m)
+      phone: '1390000' + String(1000 + m * 137).slice(-4),
+      levelId: lv.id,
+      levelName: lv.name,
+      points: pts,
+      balance: 50 + m * 20,
+      totalConsumption: 200 + m * 66,
+      status: 1,
+      createTime: today(-30 + m),
+      createdTime: today(-30 + m)
     });
   }
 
   reg('get', /^\/member\/page$/, function (ctx) { return ok(page(memberRows, ctx.query)); });
   reg('get', /^\/api\/member\/member\/page$/, function (ctx) { return ok(page(memberRows, ctx.query)); });
+  reg('get', /^\/api\/member\/member\/stats$/, function () {
+    var map = { 1: 0, 2: 0, 3: 0 };
+    memberRows.forEach(function (r) { map[r.levelId] = (map[r.levelId] || 0) + 1; });
+    return ok({ totalMembers: memberRows.length, levelCountMap: map, noLevelCount: 0 });
+  });
+  reg('get', /^\/api\/member\/level\/page$/, function (ctx) {
+    return ok(page(memberLevels, ctx.query));
+  });
+  reg('get', /^\/api\/member\/level\/list$/, function () { return ok(memberLevels); });
+
+  /* ================= 日结与报表 ================= */
+
+  var settleRows = [];
+  for (var s = 0; s < 7; s++) {
+    var rev = 3200 + s * 210;
+    var cost = Math.round(rev * 0.42 * 100) / 100;
+    settleRows.push({
+      id: 700 + s,
+      settlementDate: today(-s),
+      totalRevenue: rev,
+      orderCount: 60 + s * 6,
+      refundAmount: s % 3 === 0 ? 36 : 0,
+      netIncome: rev - (s % 3 === 0 ? 36 : 0),
+      totalCost: cost,
+      grossProfit: Math.round((rev - cost) * 100) / 100,
+      status: s === 0 ? 2 : 1
+    });
+  }
+
+  reg('get', /^\/cashier\/settlement\/list$/, function () { return ok(settleRows); });
+  reg('get', /^\/cashier\/settlement\/summary$/, function () {
+    var sum = { totalRevenue: 0, totalNetIncome: 0, totalCost: 0, totalGrossProfit: 0 };
+    settleRows.forEach(function (r) {
+      sum.totalRevenue += r.totalRevenue;
+      sum.totalNetIncome += r.netIncome;
+      sum.totalCost += r.totalCost;
+      sum.totalGrossProfit += r.grossProfit;
+    });
+    return ok(sum);
+  });
+  reg('get', /^\/cashier\/settlement\/\d+$/, function () { return ok(settleRows[0]); });
+
+  /* 报表：日报卡片 / 趋势（labels+revenues+orders）/ 分类销售（[{name,count}]） */
+  reg('get', /^\/api\/report\/daily$/, function () {
+    var rev = 4680.5;
+    return ok({
+      totalOrders: 132,
+      totalAmount: rev,
+      avgAmount: 34.55,
+      completedOrders: 121,
+      cancelledOrders: 11
+    });
+  });
+  reg('get', /^\/report\/enhanced\/sales\/trend$/, function () {
+    var labels = [], revenues = [], orders = [];
+    for (var i = 6; i >= 0; i--) {
+      labels.push(today(-i));
+      revenues.push(3800 + (6 - i) * 320);
+      orders.push(98 + (6 - i) * 8);
+    }
+    return ok({ labels: labels, revenues: revenues, orders: orders });
+  });
+  reg('get', /^\/api\/report\/category-sales$/, function () {
+    return ok([
+      { name: '招牌热菜', count: 286 },
+      { name: '凉菜', count: 142 },
+      { name: '主食', count: 198 },
+      { name: '饮品', count: 165 },
+      { name: '甜品', count: 88 }
+    ]);
+  });
+
+  /* 未接单监控：stats + thresholds + list（按等待分钟数分级 NORMAL/WARNING/ALARM/MISSED） */
+  reg('get', /^\/api\/urgency\/unaccepted$/, function () {
+    var waits = [3, 6, 8, 12, 15, 18, 22, 27];
+    var levels = ['NORMAL', 'NORMAL', 'NORMAL', 'WARNING', 'WARNING', 'WARNING', 'ALARM', 'MISSED'];
+    var names = ['顾客甲', '顾客乙', '顾客丙', '顾客丁', '顾客戊', '顾客己', '顾客庚', '顾客辛'];
+    var list = waits.map(function (w, i) {
+      return {
+        id: 9000 + i,
+        orderNo: 'WM' + today(0).replace(/-/g, '') + String(9000 + i),
+        waitMinutes: w,
+        level: levels[i],
+        customerName: names[i],
+        phone: '138000090' + i,
+        amount: 38 + i * 9,
+        source: i % 2 === 0 ? 'TAKEOUT' : 'EAT_IN',
+        tableNo: i % 2 === 0 ? '--' : 'B' + (i + 1) + ' 号桌',
+        dishNames: (i % 2 === 0 ? '招牌黄焖鸡、米饭' : '酸菜鱼、凉菜拼盘')
+      };
+    });
+    return ok({
+      stats: { total: list.length, warning: 3, alarm: 1, missed: 1 },
+      thresholds: { goldenMinutes: 10, alarmMinutes: 20 },
+      list: list
+    });
+  });
+  reg('post', /^\/api\/urgency\/.*\/accept$/, function () { return ok(true); });
+  reg('post', /^\/order\/confirm$/, function () { return ok(true); });
+  reg('post', /^\/order\/reject$/, function () { return ok(true); });
 
   /* ================= 员工 ================= */
 
@@ -324,6 +454,14 @@
     }
   } catch (e) { /* 隐私模式忽略 */ }
 
+  /* 时序：会员分页统计依赖等级列表，让字典先到、统计稍后，避免 KPI 分级计数为 0 */
+  M.delayFor = function (path) {
+    if (/^\/api\/member\/level/.test(path)) { return 20; }
+    if (/^\/api\/member\/member\/stats$/.test(path)) { return 220; }
+    return 0;
+  };
+
   if (win.axios) { M.installGlobal(win.axios, 'admin'); }
   if (win.$axios) { M.install(win.$axios, 'admin'); }
+  if (M.installFetch) { M.installFetch('admin'); }
 })(window);
