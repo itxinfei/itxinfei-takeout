@@ -5,12 +5,12 @@
   var RiderApi = {
     // ---- 鉴权 ----
     login: function (phone, password, rememberMe) {
-      return $axios.post('/api/xfwm/demo/rider/login', {
+      return $axios.post('/api/rider/login', {
         phone: phone, password: password, rememberMe: !!rememberMe
       });
     },
     logout: function () {
-      return $axios.post('/api/xfwm/demo/rider/logout');
+      return $axios.post('/api/rider/logout');
     },
     // 发送短信验证码（复用 C 端统一发码接口，验证码存 HttpSession）
     sendSmsCode: function (phone) {
@@ -18,60 +18,60 @@
     },
     // 自助重置密码
     forgotPassword: function (phone, code, newPassword) {
-      return $axios.post('/api/xfwm/demo/rider/forgot-password', {
+      return $axios.post('/api/rider/forgot-password', {
         phone: phone, code: code, newPassword: newPassword
       });
     },
     me: function () {
-      return $axios.get('/api/xfwm/demo/rider/me');
+      return $axios.get('/api/rider/me');
     },
     setOnline: function (online) {
-      return $axios.post(online ? '/api/xfwm/demo/rider/online' : '/api/xfwm/demo/rider/offline');
+      return $axios.post(online ? '/api/rider/online' : '/api/rider/offline');
     },
 
     // ---- 任务 ----
     myTasks: function (scope) {
-      return $axios.get('/api/xfwm/demo/rider/tasks/mine', { params: { scope: scope } });
+      return $axios.get('/api/rider/tasks/mine', { params: { scope: scope } });
     },
     hall: function () {
-      return $axios.get('/api/xfwm/demo/rider/tasks/hall');
+      return $axios.get('/api/rider/tasks/hall');
     },
     detail: function (id) {
-      return $axios.get('/api/xfwm/demo/rider/tasks/' + id);
+      return $axios.get('/api/rider/tasks/' + id);
     },
     grab: function (id) {
-      return $axios.post('/api/xfwm/demo/rider/tasks/' + id + '/grab');
+      return $axios.post('/api/rider/tasks/' + id + '/grab');
     },
     accept: function (id) {
-      return $axios.post('/api/xfwm/demo/rider/tasks/' + id + '/accept');
+      return $axios.post('/api/rider/tasks/' + id + '/accept');
     },
     // 修改点(P0-6)：取餐需核销门店取餐码
     pickup: function (id, pickupCode) {
-      return $axios.post('/api/xfwm/demo/rider/tasks/' + id + '/pickup', {}, { params: { pickupCode: pickupCode } });
+      return $axios.post('/api/rider/tasks/' + id + '/pickup', {}, { params: { pickupCode: pickupCode } });
     },
     deliver: function (id) {
-      return $axios.post('/api/xfwm/demo/rider/tasks/' + id + '/deliver');
+      return $axios.post('/api/rider/tasks/' + id + '/deliver');
     },
 
     // ---- 我的收入（修改点 P0-1）----
     incomeSummary: function () {
-      return $axios.get('/api/xfwm/demo/rider/income/summary');
+      return $axios.get('/api/rider/income/summary');
     },
     incomeRecords: function (range, page, size) {
-      return $axios.get('/api/xfwm/demo/rider/income/records', {
+      return $axios.get('/api/rider/income/records', {
         params: { range: range, page: page, size: size }
       });
     },
 
     // ---- 骑手结算与提现（修改点 P0-1 增量2）----
     incomeBalance: function () {
-      return $axios.get('/api/xfwm/demo/rider/settlement/balance');
+      return $axios.get('/api/rider/settlement/balance');
     },
     incomeWithdrawals: function () {
-      return $axios.get('/api/xfwm/demo/rider/settlement/withdrawals');
+      return $axios.get('/api/rider/settlement/withdrawals');
     },
     applyWithdraw: function (amount) {
-      return $axios.post('/api/xfwm/demo/rider/settlement/withdraw', {}, { params: { amount: amount } });
+      return $axios.post('/api/rider/settlement/withdraw', {}, { params: { amount: amount } });
     },
 
     // ---- 骑手评价（修改点 P0-2）----
@@ -81,7 +81,7 @@
     },
     // 骑手评分统计（需骑手ID）
     riderEvaluationStats: function (riderId) {
-      return $axios.get('/api/rider-evaluation/xfwm/demo/rider/' + riderId + '/stats');
+      return $axios.get('/api/rider-evaluation/rider/' + riderId + '/stats');
     },
 
     // ---- 骑手异常与转单（修改点 P0-3）----
@@ -101,7 +101,7 @@
     },
     // 转单给其他骑手
     transfer: function (id, newRiderId) {
-      return $axios.post('/api/xfwm/demo/rider/tasks/' + id + '/transfer', {}, { params: { newRiderId: newRiderId } });
+      return $axios.post('/api/rider/tasks/' + id + '/transfer', {}, { params: { newRiderId: newRiderId } });
     },
 
     // ---- 骑手消息中心（修改点 P0-4）----

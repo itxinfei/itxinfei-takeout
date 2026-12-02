@@ -63,11 +63,15 @@ if ((Test-Path $VendorEcharts) -and (Test-Path $EchartsOut)) {
 
 Remove-Item (Join-Path $OutDir 'admin\.playwright-cli') -Recurse -Force -ErrorAction SilentlyContinue
 
-# 前端页面统一引 /backend/plugins/vant/index.css，源仓库里没有这个文件（样式由前端自有 CSS 撑住）。
-# 演示站补一个空占位，消掉控制台的 404，不影响视觉
+# 前端页面统一引 /backend/plugins/vant/index.css。后台自带 CSS、用不到这份；
+# 骑手端完全依赖 Vant 样式，这里必须放官方全量 CSS（lib/index.css，195KB / gzip ≈30KB）
 $vantCssDir = Join-Path $OutDir 'admin\plugins\vant'
 $vantCss = Join-Path $vantCssDir 'index.css'
-if (-not (Test-Path $vantCss)) {
+$vantSrc = Join-Path $PSScriptRoot 'demo\assets\vendor\vant-index.css'
+if (Test-Path $vantSrc) {
+  New-Item -ItemType Directory -Force -Path $vantCssDir | Out-Null
+  Copy-Item $vantSrc $vantCss -Force
+} elseif (-not (Test-Path $vantCss)) {
   New-Item -ItemType Directory -Force -Path $vantCssDir | Out-Null
   Set-Content -LiteralPath $vantCss -Value '/* demo placeholder：源站未提供该文件，避免演示页 404 */' -Encoding utf8
 }
@@ -97,10 +101,29 @@ function Guard-Api($text) {
   $t = [regex]::Replace($t,    "(?i)(url\s*:\s*['""])/front/",   '${1}@@API_F@@')
   $t = [regex]::Replace($t,    "(?i)(url\s*:\s*['""])/rider/",   '${1}@@API_R@@')
   $t = [regex]::Replace($t,    "(?i)(url\s*:\s*['""])/shared/",  '${1}@@API_S@@')
+  # 骑手端接口写成 $axios.get('/api/rider/me')，里面的 /rider/ 会被站点路径规则误伤成 /api/xfwm/demo/rider/me
+  $t = [regex]::Replace($t, "(['""])/api/rider/", '${1}@@API_AR@@')
   return $t
 }
 function Restore-Api($text) {
-  return $text.Replace('@@API_B@@', '/backend/').Replace('@@API_F@@', '/front/').Replace('@@API_R@@', '/rider/').Replace('@@API_S@@', '/shared/')
+  return $text.Replace('@@API_B@@', '/backend/').Replace('@@API_F@@', '/front/').Replace('@@API_R@@', '/rider/').Replace('@@API_S@@', '/shared/').Replace('@@API_AR@@', '/api/rider/')
+}
+# 站点路径改写会把接口里的同名片段一起改，例如 '/api/rider-evaluation/rider/3021/stats'
+# 会被改成 '/api/rider-evaluation/xfwm/demo/rider/3021/stats'，这里统一反解回 /api/ 原始形态
+function Fix-ApiPath($text, $base) {
+  if (-not $base) { $base = '' }
+  $mb = [regex]::Escape("$base/demo")
+  $segs = @('rider', 'front', 'backend', 'shared')
+  foreach ($seg in $segs) {
+    $rep1 = '$1/' + $seg + '/'
+    $text = [regex]::Replace($text, "(/api/[A-Za-z0-9_\-]+)$mb/$seg/", $rep1)
+    $rep2 = '$1/' + $seg + '/'
+    $text = [regex]::Replace($text, "(/api)$mb/$seg/", $rep2)
+    # url: '/delivery/tracking/rider/list' 这类接口定义同样会被改写，一并反解
+    $rep3 = '$1$2/' + $seg + '/'
+    $text = [regex]::Replace($text, "(url\s*:\s*['""])(/[^'""]*?)$mb/$seg/", $rep3)
+  }
+  return $text
 }
 Get-ChildItem $OutDir -Recurse -File | Where-Object { $textExts -contains $_.Extension.ToLower() } | ForEach-Object {
   $c = Read-Text $_.FullName
@@ -108,6 +131,7 @@ Get-ChildItem $OutDir -Recurse -File | Where-Object { $textExts -contains $_.Ext
   $c = Guard-Api $c
   foreach ($m in $relativeMaps) { $c = [regex]::Replace($c, $m[0], $m[1]) }
   foreach ($m in $absoluteMaps) { $c = $c.Replace($m[0], $m[1]) }
+  $c = Fix-ApiPath $c $BasePath
   $c = Restore-Api $c
   # 演示站改用 Vue 生产构建：588KB → 167KB，解析与执行都更快，功能一致（仅少开发期警告）
   $c = $c.Replace("$BasePath/demo/admin/plugins/vue3/vue.global.js", "$BasePath/demo/admin/plugins/vue3/vue.global.prod.js")
@@ -125,7 +149,7 @@ function Add-Scripts($file, $mockFile, $extraFile) {
   $c = Read-Text $file
   if ($c.Contains('demo/overlay/mock-core.js')) { return $false }
 
-  $label = if ($mockFile -like 'app-*') { 'app' } else { 'admin' }
+  $label = if ($mockFile -like 'app-*') { 'app' } elseif ($mockFile -like 'rider-*') { 'rider' } else { 'admin' }
 
   # mockFile 支持逗号分隔的多份数据文件：引擎 + 各模块假数据，按顺序注入
   $mockFiles = $mockFile -split ','
@@ -169,7 +193,8 @@ function Add-Scripts($file, $mockFile, $extraFile) {
 
 $groups = @(
   @('admin', 'admin-mock.js,admin-mock-a.js,admin-mock-b.js,admin-mock-c.js,admin-kds-patch.js,admin-ai-patch.js'),
-  @('app',   'app-mock.js')
+  @('app',   'app-mock.js'),
+  @('rider', 'rider-mock.js')
 )
 
 $injected = 0
@@ -179,6 +204,7 @@ foreach ($g in $groups) {
   Get-ChildItem $dir -Recurse -File -Filter *.html | ForEach-Object {
     $extra = $null
     if ($g[0] -eq 'admin' -and $_.Name -eq 'login.html') { $extra = 'admin-login-fill.js' }
+    if ($g[0] -eq 'rider' -and $_.Name -eq 'login.html') { $extra = 'rider-login-fill.js' }
     if (Add-Scripts $_.FullName $g[1] $extra) { $injected++ }
   }
 }
@@ -211,7 +237,7 @@ $entry = @"
 <body>
 <div class="wrap">
   <h1>心飞外卖 · 在线演示</h1>
-  <p class="lead">后台与点餐端已上线，跑的是静态页面 + 本地假数据，不连服务器；骑手端随后补。演示账号 admin / 123456。</p>
+  <p class="lead">三端都已上线，跑的是静态页面 + 本地假数据，不连服务器。后台演示账号 admin / 123456；骑手端手机号 13800000000 / 123456。</p>
   <div class="grid">
     <a class="card" href="$BasePath/demo/admin/page/login/login.html">
       <span class="kicker">ADMIN</span>
@@ -223,11 +249,11 @@ $entry = @"
       <span class="title">点餐端</span>
       <span class="desc">门店首页、扫码点餐、订单与我的</span>
     </a>
-    <div class="card is-off">
-      <span class="kicker">H5 · 待补</span>
+    <a class="card" href="$BasePath/demo/rider/login.html">
+      <span class="kicker">H5 · RIDER</span>
       <span class="title">骑手端</span>
-      <span class="desc">抢单大厅、配送、收入（本轮未做）</span>
-    </div>
+      <span class="desc">抢单大厅、配送进度、收入结算</span>
+    </a>
   </div>
   <footer>演示环境 · 心飞软件　数据全部虚构，与真实经营无关</footer>
 </div>

@@ -1,7 +1,7 @@
 /**
  * 骑手位置定时上报。
  * 骑手在线的页面（index/hall/detail）引入并 RiderLocation.start() 后，
- * 每 12 秒读取一次 GPS 并 POST 到 /api/xfwm/demo/rider/location，供顾客端配送追踪使用。
+ * 每 12 秒读取一次 GPS 并 POST 到 /api/rider/location，供顾客端配送追踪使用。
  *
  * 坐标口径（2026-10-19 百度地图改造 P1）：浏览器 geolocation 返回 WGS-84，本端如实上报原始
  * WGS-84 并在 body 声明 coordSystem，服务端入库标记坐标系；「转成地图引擎坐标系（百度 BD-09）」
@@ -60,7 +60,7 @@
         if (!isOnline()) { return; }
         var coords = position.coords;
         // 上报失败静默（下次定时自动重试），避免 Toast 打扰骑手正常作业
-        $axios.post('/api/xfwm/demo/rider/location', {
+        $axios.post('/api/rider/location', {
           longitude: coords.longitude,   // 原始 WGS-84，不再前端预转
           latitude: coords.latitude,
           coordSystem: 'WGS-84',

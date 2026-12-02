@@ -216,7 +216,7 @@
           var vm = this;
           if (vm.riders.length) { return; }
           vm.ridersLoading = true;
-          $axios.get('/api/delivery/xfwm/demo/rider/page', { params: { page: 1, pageSize: 100 } })
+          $axios.get('/api/delivery/rider/page', { params: { page: 1, pageSize: 100 } })
             .then(function (res) {
               var page = res.data || {};
               vm.riders = page.records || [];

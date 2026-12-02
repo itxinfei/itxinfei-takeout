@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+<script src="/xfwm/demo/overlay/mock-core.js"></script>
+<script src="/xfwm/demo/overlay/rider-mock.js"></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>我的收入</title>
@@ -199,6 +201,7 @@
 
   <script src="/xfwm/demo/admin/plugins/vue3/vue.global.prod.js"></script>
   <script src="/xfwm/demo/admin/plugins/axios/axios.min.js"></script>
+<script>window.DemoMock&&DemoMock.installGlobal(window.axios,'rider');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('rider');</script>
   <script src="/xfwm/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
   <script src="/xfwm/demo/app/js/app-v3-vant.js?v=3001001"></script>
   <script src="/xfwm/demo/rider/js/request.js?v=20260930"></script>
@@ -299,5 +302,6 @@
       }
     }).mount('#app');
   </script>
+<script src="/xfwm/demo/overlay/watermark.js"></script>
 </body>
 </html>

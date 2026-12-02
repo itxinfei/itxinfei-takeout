@@ -74,7 +74,7 @@ const getMyRiderEvaluations = (params) => {
 // 骑手评价公开列表
 const getRiderEvaluationList = (riderId, params) => {
   return $axios({
-    url: '/api/rider-evaluation/xfwm/demo/rider/' + riderId,
+    url: '/api/rider-evaluation/rider/' + riderId,
     method: 'get',
     params
   })
@@ -83,7 +83,7 @@ const getRiderEvaluationList = (riderId, params) => {
 // 骑手评分统计
 const getRiderEvaluationStats = (riderId) => {
   return $axios({
-    url: '/api/rider-evaluation/xfwm/demo/rider/' + riderId + '/stats',
+    url: '/api/rider-evaluation/rider/' + riderId + '/stats',
     method: 'get'
   })
 }
