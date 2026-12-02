@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
   <head>
+<script src="../overlay/mock-core.js"></script>
+<script src="../overlay/app-mock.js"></script>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <!-- 上述3个meta标签*必须*放在最前面，任何其他内容都*必须*跟随其后！ -->
@@ -645,6 +647,7 @@
         <script src="/xfwm/demo/app/js/app-v3-vant.js?v=3001001"></script>        
         <!-- 引入axios -->
         <script src="/xfwm/demo/admin/plugins/axios/axios.min.js"></script>
+<script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
         <script src="./js/request.js?v=20260930"></script>
         <script src="./js/common.js?v=20260930b"></script>
         <script src="./api/main.js?v=20260917"></script>
@@ -657,7 +660,8 @@
         <script src="./api/marketing.js?v=20260921"></script>
         <!-- 用户收藏 -->
         <script src="./api/favorite.js?v=20260921"></script>
-  </body>
+  <script src="../overlay/watermark.js"></script>
+</body>
   <script>
       // 分类名 → RemixIcon 映射（金刚区与左侧分类栏共用；仅映射表中显式存在的分类才算"有图标"）
       var CATEGORY_ICON_MAP = {
@@ -1949,3 +1953,10 @@
               const urlMap = { 1: '/xfwm/demo/app/page/order.html', 2: '/xfwm/demo/app/page/user.html' }
               const url = urlMap[active]
               if(!url) return
+              window.requestAnimationFrame(()=>{ window.location.href = url })
+            }
+
+          }
+      })
+  </script>
+  </html>
