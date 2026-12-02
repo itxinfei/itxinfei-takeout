@@ -47,7 +47,7 @@
       id: 1,
       username: 'admin',
       name: '演示店长',
-      avatar: '',
+      avatar: M.avatar('演示店长', 0),
       jobNumber: 'XF001',
       position: '店长',
       phone: '13800000000'

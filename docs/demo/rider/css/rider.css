@@ -478,3 +478,18 @@ button.nav-logout {
   font-size: var(--font-size-md);
   font-weight: 600;
 }
+
+/* 演示水印：与全站统一「演示环境 · 心飞软件」 */
+.wm-demo {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 60;
+  padding: 3px 8px;
+  font-size: 11px;
+  color: var(--ink-3, #6b7280);
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid var(--line, rgba(0, 0, 0, 0.08));
+  border-radius: var(--radius-sm, 4px);
+  pointer-events: none;
+}

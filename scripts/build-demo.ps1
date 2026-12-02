@@ -127,8 +127,12 @@ function Add-Scripts($file, $mockFile, $extraFile) {
 
   $label = if ($mockFile -like 'app-*') { 'app' } else { 'admin' }
 
-  $core = "<script src=""$BasePath/demo/overlay/mock-core.js""></script>" + "`r`n" +
-          "<script src=""$BasePath/demo/overlay/$mockFile""></script>"
+  # mockFile 支持逗号分隔的多份数据文件：引擎 + 各模块假数据，按顺序注入
+  $mockFiles = $mockFile -split ','
+  $core = "<script src=""$BasePath/demo/overlay/mock-core.js""></script>"
+  foreach ($mf in $mockFiles) {
+    $core += "`r`n" + "<script src=""$BasePath/demo/overlay/$($mf.Trim())""></script>"
+  }
 
   # 数据与拦截器放在 <head> 最前：base.js 这类早期脚本会直接 fetch 真实接口，晚注入必然 404
   $headRe = [regex]'(?i)<head>'
@@ -164,7 +168,7 @@ function Add-Scripts($file, $mockFile, $extraFile) {
 }
 
 $groups = @(
-  @('admin', 'admin-mock.js'),
+  @('admin', 'admin-mock.js,admin-mock-a.js,admin-mock-b.js,admin-mock-c.js,admin-kds-patch.js,admin-ai-patch.js'),
   @('app',   'app-mock.js')
 )
 

@@ -312,4 +312,16 @@
     };
     win.EventSource = win.__demoEventSourceStub;
   }
+
+  /**
+   * 头像地址：站内静态 SVG（姓氏首字），按访问路径推断 demo 前缀，本地 / CF / GH 通用
+   * @param {string} name 姓名
+   * @param {number} idx 序号，用于取图
+   */
+  M.avatar = function (name, idx) {
+    var p = (win.location && win.location.pathname) || '';
+    var i = p.indexOf('/demo/');
+    var base = i >= 0 ? p.slice(0, i) : '/xfwm';
+    return base + '/demo/assets/img/avatars/av' + ((Number(idx) || 0) % 8 + 1) + '.svg';
+  };
 })(window);
