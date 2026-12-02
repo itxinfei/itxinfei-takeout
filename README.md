@@ -14,7 +14,7 @@
 <img src="docs/badges/shield-13.svg" alt="Vue 3.5.44">&nbsp;
 <img src="docs/badges/shield-07.svg" alt="MySQL 8.4.13">&nbsp;
 <img src="docs/badges/shield-08.svg" alt="Redis 8.10.3">&nbsp;
-<img src="docs/badges/shield-32.svg" alt="BUSL-1.1">
+<img src="docs/badges/shield-32.svg" alt="AGPL-3.0">
 </p>
 
 <p>
@@ -32,10 +32,17 @@
 </p>
 
 <p>
-项目官网（两个站内容一致，按自己的网络选一个打得开的）<br>
-<a href="https://itxinfei-xfwm.pages.dev/xfwm/"><b>itxinfei-xfwm.pages.dev/xfwm</b></a>（Cloudflare · 国内直连）　·　<a href="https://itxinfei.github.io/xfwm/"><b>itxinfei.github.io/xfwm</b></a>（GitHub Pages · 海外更稳）
-<br>
-<sub>API 文档 <a href="https://itxinfei-xfwm.pages.dev/xfwm/api.html">api.html</a>、文档站 <a href="https://itxinfei-xfwm.pages.dev/xfwm/doc.html">doc.html</a> 两个站同路径都有</sub>
+  <b>GitHub Pages</b>
+  <a href="https://itxinfei.github.io/xfwm/"><b>🌐 官网演示</b></a>
+</p>
+
+<p>
+  <b>Cloudflare</b>
+  <a href="https://itxinfei-xfwm.pages.dev/xfwm/"><b>🌐 官网演示</b></a>
+</p>
+
+<p>
+<sub>两站内容一致，按自己的网络选一个打得开的；API 文档 <a href="https://itxinfei-xfwm.pages.dev/xfwm/api.html">api.html</a>、文档站 <a href="https://itxinfei-xfwm.pages.dev/xfwm/doc.html">doc.html</a> 同路径都有</sub>
 </p>
 
 <sub>
@@ -49,7 +56,7 @@
 <table align="center">
 <tr>
 <td align="center" width="100%">
-<b>本项目以 BUSL-1.1 授权：个人学习、毕设、自用免费，商用需取得书面授权</b><br>
+<b>本项目以 AGPL-3.0 授权（双许可）：可免费使用、修改、分发，包括商业用途；对外提供服务须公开修改后的源码，闭源商用可购买商业许可</b><br>
 另提供商业授权、二次开发、私有化部署、功能定制与项目讲解服务 &nbsp;|&nbsp;
 QQ：<code>747011882</code> &nbsp;·&nbsp; 交流群：<code>661543188</code>
 </td>
@@ -558,7 +565,7 @@ mvn clean compile
 
 ### 付费技术服务
 
-本项目以 Business Source License 1.1 授权（源码可见，非 OSI 开源）：个人学习、毕设、自有开发测试免费；生产环境、商业运营、对外提供服务须先取得商业授权，详见 [LICENSE](LICENSE)。作者另外提供付费的技术支持：
+本项目采用双许可：默认 [AGPL-3.0](./LICENSE)，可免费使用、修改、分发，包括商业用途；通过网络向用户提供服务时，须按协议第 13 条公开修改后的完整源码。闭源商用（私有化交付不公开源码、二次开发转售、闭源 SaaS）需购买商业许可，详见 [LICENSE-COMMERCIAL.md](./LICENSE-COMMERCIAL.md)。作者另外提供付费的技术支持：
 
 - 二次开发与功能定制（对接平台、新增业务、UI 调整）
 - 私有化部署交付（服务器、域名、支付商户配置）
