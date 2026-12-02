@@ -5,7 +5,8 @@
  */
 (function () {
   'use strict';
-  if (location.pathname.indexOf('/xfwm/demo/rider/login.html') === -1) { return; }
+  // Cloudflare Pages 会把 /xfwm/demo/rider/login.html 重定向成 /xfwm/demo/rider/login，两种路径都要认
+  if (!/\/rider\/login(\.html)?$/.test(location.pathname)) { return; }
 
   var PHONE = '13800000000';
   var PASSWORD = '123456';

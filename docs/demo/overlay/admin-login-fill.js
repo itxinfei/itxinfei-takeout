@@ -4,7 +4,8 @@
  */
 (function () {
   'use strict';
-  if (window.location.pathname.indexOf('/page/login/login.html') === -1) { return; }
+  // Cloudflare Pages 会把 .../login.html 重定向成 .../login，两种路径都要认
+  if (!/\/page\/login\/login(\.html)?$/.test(window.location.pathname)) { return; }
 
   function setValue(el, value) {
     if (!el || el.value === value) { return; }
