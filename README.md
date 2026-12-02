@@ -31,31 +31,24 @@
 <a href="https://github.com/itxinfei/xfwm"><img src="docs/badges/shield-github.svg" alt="GitHub 镜像"></a>
 </p>
 
-<p>
-  <b>GitHub Pages</b>
-  <a href="https://itxinfei.github.io/xfwm/"><b>🌐 官网演示</b></a>
+<p align="center">
+  <b>GitHub Pages</b>　
+  <a href="https://itxinfei.github.io/xfwm/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei.github.io/xfwm/demo/admin/"><b>🖥 后台演示</b></a> ·
+  <a href="https://itxinfei.github.io/xfwm/demo/app/"><b>📱 点餐端 H5</b></a> ·
+  <a href="https://itxinfei.github.io/xfwm/demo/rider/login.html"><b>🛵 骑手端</b></a>
 </p>
 
-<p>
-  <b>Cloudflare</b>
-  <a href="https://itxinfei-xfwm.pages.dev/xfwm/"><b>🌐 官网演示</b></a>
+<p align="center">
+  <b>Cloudflare</b>　
+  <a href="https://itxinfei-xfwm.pages.dev/xfwm/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei-xfwm.pages.dev/xfwm/demo/admin/"><b>🖥 后台演示</b></a> ·
+  <a href="https://itxinfei-xfwm.pages.dev/xfwm/demo/app/"><b>📱 点餐端 H5</b></a> ·
+  <a href="https://itxinfei-xfwm.pages.dev/xfwm/demo/rider/login"><b>🛵 骑手端</b></a>
 </p>
 
-<p>
-<sub>两站内容一致，按自己的网络选一个打得开的；API 文档 <a href="https://itxinfei-xfwm.pages.dev/xfwm/api.html">api.html</a>、文档站 <a href="https://itxinfei-xfwm.pages.dev/xfwm/doc.html">doc.html</a> 同路径都有</sub>
-</p>
-
-<p>
-  <b>🖥 后台演示</b>
-  <a href="https://itxinfei.github.io/xfwm/demo/admin/">GitHub</a> · <a href="https://itxinfei-xfwm.pages.dev/demo/admin/">Cloudflare</a>
-  &nbsp;&nbsp;<b>📱 点餐端</b>
-  <a href="https://itxinfei.github.io/xfwm/demo/app/">GitHub</a> · <a href="https://itxinfei-xfwm.pages.dev/demo/app/">Cloudflare</a>
-  &nbsp;&nbsp;<b>🛵 骑手端</b>
-  <a href="https://itxinfei.github.io/xfwm/demo/rider/login.html">GitHub</a> · <a href="https://itxinfei-xfwm.pages.dev/demo/rider/login">Cloudflare</a>
-</p>
-
-<p>
-<sub>演示为静态页面 + 本地假数据，不连后端；后台账号 admin / 123456，骑手端 13800000000 / 123456，两个登录页都已预填，点餐端扫码即用</sub>
+<p align="center">
+<sub>演示为静态页面 + 本地假数据，不连后端；后台 admin / 123456，骑手端 13800000000 / 123456，两个登录页均已预填，点餐端扫码即用；API 文档 <a href="https://itxinfei-xfwm.pages.dev/xfwm/api.html">api.html</a>、文档站 <a href="https://itxinfei-xfwm.pages.dev/xfwm/doc.html">doc.html</a> 同路径都有</sub>
 </p>
 
 <sub>
