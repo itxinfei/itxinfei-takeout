@@ -28,7 +28,7 @@
 <a href="https://itxinfei-xfwm.pages.dev/xfwm/"><img src="docs/badges/shield-39.svg" alt="项目官网"></a>&nbsp;
 <a href="https://gitee.com/itxinfei/xfwm"><img src="docs/badges/shield-40.svg" alt="Gitee 仓库"></a>&nbsp;
 <a href="https://gitee.com/itxinfei/xfwm"><img src="docs/badges/shield-41.svg" alt="立即 Star"></a>&nbsp;
-<a href="https://github.com/itxinfei/xinfei"><img src="docs/badges/shield-github.svg" alt="GitHub 镜像"></a>
+<a href="https://github.com/itxinfei/xfwm"><img src="docs/badges/shield-github.svg" alt="GitHub 镜像"></a>
 </p>
 
 <p>
@@ -582,7 +582,7 @@ mvn clean compile
 仓库：[gitee.com/itxinfei/xfwm](https://gitee.com/itxinfei/xfwm)<br>
 官网（两站内容一致，任选一个）：[itxinfei-xfwm.pages.dev/xfwm](https://itxinfei-xfwm.pages.dev/xfwm/)（Cloudflare · 国内快）　·　[itxinfei.github.io/xfwm](https://itxinfei.github.io/xfwm/)（GitHub Pages · 海外稳）<br>
 API 文档：[Cloudflare](https://itxinfei-xfwm.pages.dev/xfwm/api.html)　·　[GitHub Pages](https://itxinfei.github.io/xfwm/api.html)<br>
-GitHub 镜像：[github.com/itxinfei/xinfei](https://github.com/itxinfei/xinfei)<br>
+GitHub 镜像：[github.com/itxinfei/xfwm](https://github.com/itxinfei/xfwm)<br>
 QQ 交流群：**[661543188](https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0)**
 
 </td>
