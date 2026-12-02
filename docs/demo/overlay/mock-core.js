@@ -1,0 +1,173 @@
+/**
+ * 心飞外卖演示站 · mock 引擎
+ * 只存在于 docs/demo 产物里，用于拦截 axios 请求并返回本地假数据。
+ * 注入位置在 axios 之后、request.js 之前，保证 request.js 里的登录守卫请求也能被接管。
+ */
+(function (win) {
+  'use strict';
+
+  var M = win.DemoMock = win.DemoMock || {};
+  M.routes = M.routes || [];
+  M.unmatched = M.unmatched || {};
+  M.delay = 120;
+
+  /** 后端统一成功响应：code=1 为成功 */
+  M.ok = function (data) {
+    return { code: 1, msg: 'success', data: data };
+  };
+
+  /** 后端统一失败响应：code=0 */
+  M.fail = function (msg) {
+    return { code: 0, msg: msg || '演示环境不支持该操作' };
+  };
+
+  /** 分页结构：records + list 双别名，兼容后台 48 处 res.data.list 读法 */
+  M.page = function (rows, query) {
+    var q = query || {};
+    var current = Number(q.current || q.page || 1) || 1;
+    var size = Number(q.size || q.pageSize || 10) || 10;
+    var start = (current - 1) * size;
+    var slice = rows.slice(start, start + size);
+    return {
+      records: slice,
+      list: slice,
+      total: rows.length,
+      current: current,
+      size: size,
+      pages: Math.max(1, Math.ceil(rows.length / size) || 1)
+    };
+  };
+
+  /**
+   * 注册一条路由
+   * @param {string} method get/post/put/delete
+   * @param {RegExp|string} matcher 正则或完整路径（字符串按前缀匹配）
+   * @param {Function} handler (ctx) => 响应体
+   */
+  M.register = function (method, matcher, handler) {
+    M.routes.push({
+      method: String(method || 'get').toLowerCase(),
+      matcher: matcher,
+      handler: handler
+    });
+  };
+
+  function normalize(url) {
+    var u = String(url == null ? '' : url).replace(/^https?:\/\/[^/]+/i, '');
+    var q = u.indexOf('?');
+    if (q >= 0) { u = u.slice(0, q); }
+    if (!u) { u = '/'; }
+    return u;
+  }
+
+  function bodyOf(config) {
+    var d = config && config.data;
+    if (!d) { return {}; }
+    if (typeof d === 'string') {
+      try { return JSON.parse(d); } catch (e) { return {}; }
+    }
+    return d;
+  }
+
+  function matches(matcher, path) {
+    if (matcher instanceof RegExp) { return matcher.test(path); }
+    return path === matcher || path.indexOf(matcher) === 0;
+  }
+
+  function find(method, path) {
+    for (var i = 0; i < M.routes.length; i++) {
+      var r = M.routes[i];
+      if (r.method === method && matches(r.matcher, path)) { return r; }
+    }
+    return null;
+  }
+
+  /** 未命中时的兜底：分页给空页，列表给空数组，写操作回成功 */
+  M.fallback = function (method, path, query) {
+    if (method === 'get') {
+      if (/\/page$|\/page\/|\/list$|\/records$/.test(path)) {
+        return M.ok(M.page([], query));
+      }
+      return M.ok({});
+    }
+    return M.ok(null);
+  };
+
+  /** 生成 adapter 函数 */
+  M.adapterFor = function (label) {
+    return function (config) {
+      var path = normalize(config.url);
+      var method = String(config.method || 'get').toLowerCase();
+      var query = config.params || {};
+      var body = bodyOf(config);
+      var route = find(method, path);
+
+      return new Promise(function (resolve) {
+        win.setTimeout(function () {
+          var payload;
+          if (route) {
+            try {
+              payload = route.handler({ path: path, method: method, query: query, body: body, config: config });
+            } catch (e) {
+              if (win.console) { win.console.error('[demo-mock] 处理器异常', path, e); }
+              payload = M.fail('演示数据异常');
+            }
+          } else {
+            var key = method.toUpperCase() + ' ' + path;
+            M.unmatched[key] = (M.unmatched[key] || 0) + 1;
+            if (win.console && win.console.warn) {
+              win.console.warn('[demo-mock][' + (label || 'demo') + '] 未覆盖接口:', key);
+            }
+            payload = M.fallback(method, path, query);
+          }
+          resolve({
+            data: payload,
+            status: 200,
+            statusText: 'OK',
+            headers: { 'content-type': 'application/json;charset=utf-8' },
+            config: config,
+            request: {}
+          });
+        }, M.delay);
+      });
+    };
+  };
+
+  /** 装到全局 axios defaults：request.js 里 create() 出来的实例自动继承 */
+  M.installGlobal = function (axiosRef, label) {
+    if (!axiosRef || !axiosRef.defaults) { return; }
+    axiosRef.defaults.adapter = M.adapterFor(label);
+    if (win.console) {
+      win.console.info('[demo-mock][' + (label || 'demo') + '] 全局接管 ' + M.routes.length + ' 条接口');
+    }
+  };
+
+  /** 装到已存在的实例上（兜底） */
+  M.install = function (instance, label) {
+    if (!instance || !instance.defaults) { return; }
+    instance.defaults.adapter = M.adapterFor(label);
+    if (win.console) {
+      win.console.info('[demo-mock][' + (label || 'demo') + '] 实例接管 ' + M.routes.length + ' 条接口');
+    }
+  };
+
+  /* 演示站不连实时通道：把 EventSource 换成空实现，避免 SSE 404 与无限重连 */
+  if (win.EventSource && !win.__demoEventSourceStub) {
+    win.__demoEventSourceStub = function () {
+      var noop = function () {};
+      return {
+        url: '',
+        readyState: 2,
+        withCredentials: false,
+        onopen: null,
+        onmessage: null,
+        onerror: null,
+        addEventListener: noop,
+        removeEventListener: noop,
+        dispatchEvent: function () { return false; },
+        close: noop
+      };
+    };
+    win.EventSource = win.__demoEventSourceStub;
+  }
+})(window);

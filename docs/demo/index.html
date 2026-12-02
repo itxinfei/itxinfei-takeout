@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>心飞外卖 · 在线演示</title>
+<style>
+  :root { color-scheme: light; }
+  body { margin:0; padding:56px 24px 64px; font:15px/1.7 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; color:#1f2937; background:#f7f8fa; }
+  .wrap { max-width:880px; margin:0 auto; }
+  h1 { margin:0 0 8px; font-size:26px; letter-spacing:-.01em; }
+  p.lead { margin:0 0 32px; color:#6b7280; }
+  .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+  a.card { display:block; padding:20px 22px; background:#fff; border:1px solid #e5e7eb; border-radius:10px; color:#1f2937; text-decoration:none; transition:border-color .15s, box-shadow .15s; }
+  a.card:hover { border-color:#ffc200; box-shadow:0 4px 14px rgba(15,23,42,.06); }
+  .kicker { display:block; font-size:12px; color:#9ca3af; letter-spacing:.04em; margin-bottom:6px; }
+  .title { display:block; font-size:17px; font-weight:600; }
+  .desc { display:block; margin-top:6px; font-size:13px; color:#6b7280; }
+  footer { margin-top:32px; font-size:12px; color:#9ca3af; }
+  @media (max-width:760px) { .grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>心飞外卖 · 在线演示</h1>
+  <p class="lead">三端共用一套后端，这里跑的是静态页面 + 本地假数据，不连服务器。演示账号 admin / 123456。</p>
+  <div class="grid">
+    <a class="card" href="/xfwm/demo/admin/page/login/login.html">
+      <span class="kicker">ADMIN</span>
+      <span class="title">管理后台</span>
+      <span class="desc">订单、菜品、库存、会员、报表</span>
+    </a>
+    <a class="card" href="/xfwm/demo/app/index.html">
+      <span class="kicker">H5</span>
+      <span class="title">点餐端</span>
+      <span class="desc">门店首页、扫码点餐、订单与我的</span>
+    </a>
+    <a class="card" href="/xfwm/demo/xfwm/demo/rider/login.html">
+      <span class="kicker">H5</span>
+      <span class="title">骑手端</span>
+      <span class="desc">抢单大厅、配送、收入</span>
+    </a>
+  </div>
+  <footer>演示环境 · 心飞软件　数据全部虚构，与真实经营无关</footer>
+</div>
+<script src="/xfwm/demo/overlay/watermark.js"></script>
+</body>
+</html>
