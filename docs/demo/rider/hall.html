@@ -92,7 +92,7 @@
           });
         },
         openDetail: function (t) {
-          window.location.href = '../rider/detail.html?id=' + t.id;
+          window.location.href = '/rider/detail.html?id=' + t.id;
         },
         onGrab: function (t) {
           var vm = this;
@@ -102,7 +102,7 @@
             vant.showSuccessToast('抢单成功');
             // 抢到后进入任务详情继续取餐/送达
             setTimeout(function () {
-              window.location.href = '../rider/detail.html?id=' + t.id;
+              window.location.href = '/rider/detail.html?id=' + t.id;
             }, 600);
           }).catch(function () {
             // 抢单失败（多为被他人抢走），刷新列表

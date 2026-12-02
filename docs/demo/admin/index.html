@@ -512,7 +512,7 @@
           const userInfo = window.localStorage.getItem('userInfo')
           if (!userInfo) {
             // 未登录立即跳转登录页，不提示不延迟（2026-09-26）
-            window.location.replace('../admin/page/login/login.html')
+            window.location.replace('page/login/login.html')
             return
           }
           try {
@@ -520,7 +520,7 @@
           } catch (e) {
             // 本地登录态损坏（脏缓存）：清除并回登录页，避免后续渲染异常
             window.localStorage.removeItem('userInfo')
-            window.location.replace('../admin/page/login/login.html')
+            window.location.replace('page/login/login.html')
             return
           }
           this.loadCurrentEmployee()
@@ -672,7 +672,7 @@
             logoutApi().then((res)=>{
               if(res.code === 1){
                 localStorage.removeItem('userInfo')
-                window.location.href = '../admin/page/login/login.html'
+                window.location.href = 'page/login/login.html'
               } else {
                 XinfeiUI.error((res && res.msg) || '退出失败，请稍后重试')
               }
@@ -692,7 +692,7 @@
               if (this.notLoginJumping) return  // 防重入：并发 401 只跳转一次
               this.notLoginJumping = true
               // 未登录立即跳转登录页，不提示不延迟（2026-09-26）
-              window.location.replace('../admin/page/login/login.html')
+              window.location.replace('page/login/login.html')
             }
           },
           goHome() {

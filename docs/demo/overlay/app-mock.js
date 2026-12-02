@@ -18,6 +18,23 @@
     return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
   }
 
+  /* 菜单分段渲染依赖 IntersectionObserver（root 为菜单滚动面板）。
+     演示站里该面板在无头/桌面浏览器下高度异常，区块永远不进视口 → 菜品列表空白。
+     这里换成「观察即视为进入视口」的实现，强制全量渲染；数据量小，无性能负担。 */
+  if (win.IntersectionObserver) {
+    var DemoIO = function (cb) {
+      var self = this;
+      this._cb = cb;
+      this.observe = function (el) {
+        win.setTimeout(function () { cb([{ target: el, isIntersecting: true, intersectionRatio: 1 }], self); }, 0);
+      };
+      this.unobserve = function () {};
+      this.disconnect = function () {};
+      this.takeRecords = function () { return []; };
+    };
+    win.IntersectionObserver = DemoIO;
+  }
+
   /* ================= 门店与菜品 ================= */
 
   reg('get', /^\/restaurant\/delivery-fee-preview$/, function () {
@@ -39,10 +56,10 @@
   });
 
   var categories = [
-    { id: 1, name: '招牌热菜', sort: 1 },
-    { id: 2, name: '凉菜', sort: 2 },
-    { id: 3, name: '主食', sort: 3 },
-    { id: 4, name: '饮品', sort: 4 }
+    { id: 1, name: '招牌热菜', sort: 1, type: 1, status: 1 },
+    { id: 2, name: '凉菜', sort: 2, type: 1, status: 1 },
+    { id: 3, name: '主食', sort: 3, type: 1, status: 1 },
+    { id: 4, name: '饮品', sort: 4, type: 1, status: 1 }
   ];
 
   var dishNames = ['招牌黄焖鸡', '酸菜鱼', '宫保鸡丁', '番茄炒蛋', '香辣鸡腿堡', '麻辣香锅', '干锅花菜', '冰镇酸梅汤', '蛋炒饭', '红糖糍粑', '蒜蓉西兰花', '手工水饺'];
@@ -159,7 +176,12 @@
   reg('get', /^\/address-book\/default$/, function () {
     return ok({
       id: 1, contact: '演示用户', name: '演示用户', phone: '13800008888',
-      detail: '演示市演示区演示路 8 号 1 栋 101', address: '演示市演示区演示路 8 号 1 栋 101', isDefault: 1
+      label: '演示路 8 号 1 栋 101',
+      provinceName: '演示省', cityName: '演示市', districtName: '演示区',
+      detail: '演示市演示区演示路 8 号 1 栋 101',
+      address: '演示市演示区演示路 8 号 1 栋 101',
+      latitude: 30.45, longitude: 114.87,
+      isDefault: 1
     });
   });
 

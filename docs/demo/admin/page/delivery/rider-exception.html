@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<script src="../overlay/mock-core.js"></script>
-<script src="../overlay/admin-mock.js"></script>
+<script src="../../../overlay/mock-core.js"></script>
+<script src="../../../overlay/admin-mock.js"></script>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -211,7 +211,7 @@
           var vm = this;
           if (vm.riders.length) { return; }
           vm.ridersLoading = true;
-          $axios.get('/api/delivery../rider/page', { params: { page: 1, pageSize: 100 } })
+          $axios.get('/api/delivery../../../rider/page', { params: { page: 1, pageSize: 100 } })
             .then(function (res) {
               var page = res.data || {};
               vm.riders = page.records || [];
@@ -265,6 +265,6 @@
       }
     });
   </script>
-<script src="../overlay/watermark.js"></script>
+<script src="../../../overlay/watermark.js"></script>
 </body>
 </html>

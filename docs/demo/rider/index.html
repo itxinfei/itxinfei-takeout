@@ -161,7 +161,7 @@
           this.loadList();
         },
         openDetail: function (t) {
-          window.location.href = '../rider/detail.html?id=' + t.id;
+          window.location.href = '/rider/detail.html?id=' + t.id;
         },
         onAccept: function (t) {
           var vm = this;
@@ -212,24 +212,24 @@
           vant.showConfirmDialog({ title: '提示', message: '确定退出登录吗？' }).then(function () {
             RiderApi.logout().catch(function () { /* 忽略 */ }).then(function () {
               try { sessionStorage.clear(); } catch (e) { /* 忽略 */ }
-              window.location.href = '../rider/login.html';
+              window.location.href = '/rider/login.html';
             });
           }).catch(function () { /* 取消 */ });
         },
         goHall: function () {
-          window.location.href = '../rider/hall.html';
+          window.location.href = '/rider/hall.html';
         },
         goIncome: function () {
-          window.location.href = '../rider/income.html';
+          window.location.href = '/rider/income.html';
         },
         goEvaluation: function () {
-          window.location.href = '../rider/evaluation.html';
+          window.location.href = '/rider/evaluation.html';
         },
         goException: function () {
-          window.location.href = '../rider/exception.html';
+          window.location.href = '/rider/exception.html';
         },
         goMessage: function () {
-          window.location.href = '../rider/message.html';
+          window.location.href = '/rider/message.html';
         },
         // 修改点(P0-4)：未读消息数（失败静默，不影响工作台）
         loadUnread: function () {

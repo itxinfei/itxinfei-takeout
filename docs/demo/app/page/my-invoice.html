@@ -1,19 +1,19 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<script src="../overlay/mock-core.js"></script>
-<script src="../overlay/app-mock.js"></script>
+<script src="../../overlay/mock-core.js"></script>
+<script src="../../overlay/app-mock.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>我的发票 - 心飞外卖</title>
   <link rel="icon" href="./../images/favico.ico">
   <script src="./../js/base.js?v=20260930"></script>
-  <link rel="stylesheet" href="../admin/plugins/vant/index.css?v=3001001">
+  <link rel="stylesheet" href="../../admin/plugins/vant/index.css?v=3001001">
   <link rel="stylesheet" href="../styles/index.css?v=20260930b" />
   <link rel="stylesheet" href="../styles/skeleton.css?v=20260930" />
   <link rel="stylesheet" href="../styles/my-invoice.css?v=20260930" />
   <!-- 加载 remixicon 图标库 -->
-  <link rel="stylesheet" href="../admin/plugins/remixicon/remixicon.css" />
+  <link rel="stylesheet" href="../../admin/plugins/remixicon/remixicon.css" />
   <script src="./../js/icon-fallback.js?v=20260917"></script>
 </head>
 <body class="scrollable-page">
@@ -96,10 +96,10 @@
     </cend-shell>
   </div>
 
-  <script src="../admin/plugins/vue3/vue.global.js"></script>
-  <script src="../admin/plugins/vant/vant.min.js?v=3001001"></script>
-  <script src="../app/js/app-v3-vant.js?v=3001001"></script>
-  <script src="../admin/plugins/axios/axios.min.js"></script>
+  <script src="../../admin/plugins/vue3/vue.global.js"></script>
+  <script src="../../admin/plugins/vant/vant.min.js?v=3001001"></script>
+  <script src="../../app/js/app-v3-vant.js?v=3001001"></script>
+  <script src="../../admin/plugins/axios/axios.min.js"></script>
 <script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
   <script src="./../js/request.js?v=20260930"></script>
   <script src="./../api/main.js?v=20260917"></script>
@@ -126,7 +126,7 @@
         var self = this
         restoreUserSession().then(function(ok) {
           if (!ok) {
-            window.location.href = '../app/page/login.html?redirect='
+            window.location.href = '../../app/page/login.html?redirect='
               + encodeURIComponent(window.location.pathname + window.location.search);
             return
           }
@@ -189,24 +189,24 @@
               + '&orderNo=' + encodeURIComponent(item.orderNo || '')
               + '&amount=' + encodeURIComponent(item.amount != null ? item.amount : '')
           window.requestAnimationFrame(function() {
-            window.location.href = '../app/page/invoice.html?' + qs
+            window.location.href = '../../app/page/invoice.html?' + qs
           })
         },
         goHome: function() {
           window.requestAnimationFrame(function() {
-            window.location.href = '../app/index.html'
+            window.location.href = '../../app/index.html'
           })
         },
         goBack: function() {
           if (window.history.length > 1) {
             history.go(-1)
           } else {
-            window.location.href = '../app/page/user.html'
+            window.location.href = '../../app/page/user.html'
           }
         }
       }
     })
   </script>
-<script src="../overlay/watermark.js"></script>
+<script src="../../overlay/watermark.js"></script>
 </body>
 </html>

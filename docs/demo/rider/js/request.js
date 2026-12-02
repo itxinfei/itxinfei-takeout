@@ -1,8 +1,8 @@
 /**
  * 骑手端请求封装：axios 实例 + CSRF 自动带头 + 统一响应/未登录处理。
- * 依赖全局 axios、vant（Vant4 UMD）；CSRF 存取与请求拦截复用 /xfwm/demo/shared/js/request-core.js。
+ * 依赖全局 axios、vant（Vant4 UMD）；CSRF 存取与请求拦截复用 /shared/js/request-core.js。
  */
-document.write('<script src="/xfwm/demo/shared/js/request-core.js?v=20260930"><\/script>');
+document.write('<script src="/shared/js/request-core.js?v=20260930"><\/script>');
 (function (win) {
   var service = axios.create({
     baseURL: '/',
@@ -17,8 +17,8 @@ document.write('<script src="/xfwm/demo/shared/js/request-core.js?v=20260930"><\
 
   function goLogin() {
     win.XinfeiCsrf.clear();
-    if (win.location.pathname.indexOf('/xfwm/demo/rider/login.html') === -1) {
-      win.location.href = '/xfwm/demo/rider/login.html';
+    if (win.location.pathname.indexOf('/rider/login.html') === -1) {
+      win.location.href = '/rider/login.html';
     }
   }
 
