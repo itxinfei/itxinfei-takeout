@@ -69,9 +69,22 @@
         40%  { transform: scale(1.08); }
         100% { transform: scale(1); }
       }
+      /* 屏幕阅读器专用标题：视觉隐藏，保留 h1 语义 */
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
     </style>
   </head>
   <body>
+    <h1 class="sr-only">心飞外卖用户端</h1>
     <div id="main" class="app">
       <!-- ====== 美团：渐变色头部区域 ====== -->
       <!-- 修改点(2026-09-17)：可访问性——页面地标（landmark），便于屏幕阅读器快速跳转 -->
