@@ -26,6 +26,23 @@
     }
     setValue(user, 'admin');
     setValue(pass, '123456');
+    addTip();
+  }
+
+  /** 在线演示环境提示：说明账号已填、数据为本地假数据，只在演示产物里注入 */
+  function addTip() {
+    if (document.querySelector('.demo-credential-tip')) { return; }
+    var btn = null;
+    var btns = document.querySelectorAll('button');
+    for (var i = 0; i < btns.length; i++) {
+      if ((btns[i].textContent || '').replace(/\s/g, '').indexOf('登录') !== -1) { btn = btns[i]; break; }
+    }
+    var tip = document.createElement('div');
+    tip.className = 'demo-credential-tip';
+    tip.style.cssText = 'margin:14px 0 0;padding:10px 12px;border-radius:8px;background:#fff8e6;color:#8a5a00;font-size:13px;line-height:1.6;text-align:left;';
+    tip.textContent = '在线演示环境 · 账号已填入 admin / 123456，点「登录」即可进入；页面数据为本地假数据，不连后端。';
+    if (btn && btn.parentNode) { btn.parentNode.insertBefore(tip, btn); }
+    else if (document.body) { document.body.appendChild(tip); }
   }
 
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', fill); }
