@@ -109,7 +109,7 @@
         <dependency>
             <groupId>com.baomidou</groupId>
             <artifactId>mybatis-plus-spring-boot4-starter</artifactId>
-            <version>3.5.17</version>
+            <version>3.5.18.1</version>
         </dependency>
 
         <!-- MP 3.5.9+ 拆分：租户插件等 JSqlParser 能力不再内置，须显式引入 -->
@@ -196,7 +196,7 @@
         <dependency>
             <groupId>org.springdoc</groupId>
             <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
-            <version>3.1.1</version>
+            <version>3.2.1</version>
         </dependency>
 
         <!-- 二维码生成 -->
