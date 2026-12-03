@@ -614,10 +614,6 @@ GitHub 镜像：[github.com/itxinfei/xfwm](https://github.com/itxinfei/xfwm)
   <a href="https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0"><img src="docs/badges/contact-group.svg" height="28" alt="QQ 群 661543188"></a>
 </p>
 
-<p align="center">
-<sub><code>747011882</code>　<code>747011882@qq.com</code>　<code>661543188</code></sub>
-</p>
-
 <p align="center"><sub>部署、二次开发、毕设答疑加 QQ 或发邮件，群内提问响应更快；商务合作直接加 QQ</sub></p>
 
 </div>
