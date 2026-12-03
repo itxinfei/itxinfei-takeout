@@ -63,8 +63,7 @@
 <tr>
 <td align="center" width="100%">
 <b>本项目以 AGPL-3.0 授权（双许可）：可免费使用、修改、分发，包括商业用途；对外提供服务须公开修改后的源码，闭源商用可购买商业许可</b><br>
-另提供商业授权、二次开发、私有化部署、功能定制与项目讲解服务 &nbsp;|&nbsp;
-QQ：<code>747011882</code> &nbsp;·&nbsp; 交流群：<code>661543188</code>
+另提供商业授权、二次开发、私有化部署、功能定制与项目讲解服务，联系方式见文末「联系作者」
 </td>
 </tr>
 </table>
@@ -295,7 +294,7 @@ mvn spring-boot:run
 >
 > 也可以走旧的手工建表路径（`src/test/resources/schema*.sql` + `db/seed-minimal.sql`，`CREATE TABLE IF NOT EXISTS` 可重复执行）：先手工建完表再启动，Flyway 同样只记基线。这套夹具 2026-10-16 起已与 V1 基线结构核验一致（129 张表，列、索引、排序规则零漂移），两条路径任选；核验方法见 `docs/FLYWAY_MIGRATION.md` 第 7 节。
 >
-> 想要带演示数据的完整环境：含全部表结构和各端演示数据的全量建库脚本没随仓库发布（体积大，也含本地定制），需要的话走文末 QQ 747011882 或交流群。导入空库后启动，应用只会记基线。
+> 想要带演示数据的完整环境：含全部表结构和各端演示数据的全量建库脚本没随仓库发布（体积大，也含本地定制），需要的话走文末「联系作者」。导入空库后启动，应用只会记基线。
 
 启动后访问：
 
@@ -579,8 +578,6 @@ mvn clean compile
 - 全量建库脚本和演示数据
 - 日常技术答疑与长期维护
 
-<sub>商务合作与技术支持走文末「联系作者」，QQ、邮箱、交流群都在那里。</sub>
-
 </td>
 <td align="center" width="50%">
 
@@ -595,8 +592,7 @@ mvn clean compile
 仓库：[gitee.com/itxinfei/xfwm](https://gitee.com/itxinfei/xfwm)<br>
 官网（两站内容一致，任选一个）：[itxinfei-xfwm.pages.dev/xfwm](https://itxinfei-xfwm.pages.dev/xfwm/)（Cloudflare · 国内快）　·　[itxinfei.github.io/xfwm](https://itxinfei.github.io/xfwm/)（GitHub Pages · 海外稳）<br>
 API 文档：[Cloudflare](https://itxinfei-xfwm.pages.dev/xfwm/api.html)　·　[GitHub Pages](https://itxinfei.github.io/xfwm/api.html)<br>
-GitHub 镜像：[github.com/itxinfei/xfwm](https://github.com/itxinfei/xfwm)<br>
-交流群与联系方式见文末「联系作者」
+GitHub 镜像：[github.com/itxinfei/xfwm](https://github.com/itxinfei/xfwm)
 
 </td>
 </tr>
@@ -619,9 +615,9 @@ GitHub 镜像：[github.com/itxinfei/xfwm](https://github.com/itxinfei/xfwm)<br>
 </p>
 
 <p align="center">
-<code>QQ 747011882</code>　<code>邮箱 747011882@qq.com</code>　<code>Q群 661543188</code>
+<sub><code>747011882</code>　<code>747011882@qq.com</code>　<code>661543188</code></sub>
 </p>
 
-<p align="center"><sub>部署、二次开发、毕设答疑加 QQ 或发邮件；群内提问响应更快，商务合作直接加 QQ。</sub></p>
+<p align="center"><sub>部署、二次开发、毕设答疑加 QQ 或发邮件，群内提问响应更快；商务合作直接加 QQ</sub></p>
 
 </div>
