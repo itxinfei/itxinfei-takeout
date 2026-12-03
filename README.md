@@ -579,7 +579,7 @@ mvn clean compile
 - 全量建库脚本和演示数据
 - 日常技术答疑与长期维护
 
-<b>商务联系 QQ：<code>747011882</code></b>
+<sub>商务合作与技术支持走文末「联系作者」，QQ、邮箱、交流群都在那里。</sub>
 
 </td>
 <td align="center" width="50%">
@@ -596,7 +596,7 @@ mvn clean compile
 官网（两站内容一致，任选一个）：[itxinfei-xfwm.pages.dev/xfwm](https://itxinfei-xfwm.pages.dev/xfwm/)（Cloudflare · 国内快）　·　[itxinfei.github.io/xfwm](https://itxinfei.github.io/xfwm/)（GitHub Pages · 海外稳）<br>
 API 文档：[Cloudflare](https://itxinfei-xfwm.pages.dev/xfwm/api.html)　·　[GitHub Pages](https://itxinfei.github.io/xfwm/api.html)<br>
 GitHub 镜像：[github.com/itxinfei/xfwm](https://github.com/itxinfei/xfwm)<br>
-QQ 交流群：**[661543188](https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0)**
+交流群与联系方式见文末「联系作者」
 
 </td>
 </tr>
@@ -613,9 +613,9 @@ QQ 交流群：**[661543188](https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7
 ### 联系作者
 
 <p align="center">
-  <img src="docs/badges/contact-qq.svg" height="32" alt="QQ 747011882">　
-  <img src="docs/badges/contact-mail.svg" height="32" alt="邮箱 747011882@qq.com">　
-  <a href="https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0"><img src="docs/badges/contact-group.svg" height="32" alt="QQ 群 661543188"></a>
+  <img src="docs/badges/contact-qq.svg" height="28" alt="QQ 747011882">　
+  <img src="docs/badges/contact-mail.svg" height="28" alt="邮箱 747011882@qq.com">　
+  <a href="https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0"><img src="docs/badges/contact-group.svg" height="28" alt="QQ 群 661543188"></a>
 </p>
 
 <p align="center">
