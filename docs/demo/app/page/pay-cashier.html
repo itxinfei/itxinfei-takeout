@@ -152,7 +152,7 @@
                 <!-- 沙箱提示：仅 mock 模式展示（真实支付不显示） -->
                 <div class="mock-tip" v-if="isMock">
                     <i class="ri-information-line"></i>
-                    <span>演示环境：当前为模拟支付，点击「确认支付」即模拟完成付款，不会产生真实交易。</span>
+                    <span>模拟支付：当前为沙箱模拟，点击「确认支付」即模拟完成付款，不会产生真实交易。</span>
                 </div>
             </div>
 
@@ -302,7 +302,7 @@
                     }).catch(function () { /* 静默：餐补查询失败不阻塞常规支付 */ });
                 },
                 // 确认支付：重新调 /pay（幂等复用同一 PENDING 支付单、重新拿渠道支付链接），
-                // 按 mockMode 分支——演示环境走模拟回调；真实环境扫码弹二维码 / H5 跳渠道页 + 轮询
+                // 按 mockMode 分支——模拟支付环境走模拟回调；真实环境扫码弹二维码 / H5 跳渠道页 + 轮询
                 confirmPay: function () {
                     if (this.paying) return;
                     var self = this;
@@ -358,7 +358,7 @@
                             vant.showFailToast('网络异常，支付下单失败，请重试');
                         });
                 },
-                // 演示环境：构造渠道模拟回调参数，请求 /notify/{channel}（mock-mode 跳过验签直接受理）
+                // 模拟支付环境：构造渠道模拟回调参数，请求 /notify/{channel}（mock-mode 跳过验签直接受理）
                 mockNotifyPay: function () {
                     var amount = Number(this.amount || 0);
                     var params = {

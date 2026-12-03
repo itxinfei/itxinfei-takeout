@@ -483,7 +483,7 @@
             var p = pay.data || {}
             this.rc.tradeNo = p.tradeNo
             if (p.mockMode) {
-              // 3a. 演示环境：模拟渠道支付回调推进入账
+              // 3a. 模拟支付环境：模拟渠道支付回调推进入账
               this.mockNotifyRecharge(amount)
             } else if (p.payUrl) {
               // 3b. 真实渠道：跳转支付，返回页面后重新加载确认到账
@@ -499,7 +499,7 @@
             this.rc.submitting = false
           }
         },
-        // 演示环境：构造渠道模拟回调，POST /api/payment/notify/{channel}（mock-mode 跳过验签直接受理）
+        // 模拟支付环境：构造渠道模拟回调，POST /api/payment/notify/{channel}（mock-mode 跳过验签直接受理）
         mockNotifyRecharge: async function(amount) {
           var channel = this.rc.paymentMethod
           var params = { out_trade_no: this.rc.tradeNo, sign: 'mock' }

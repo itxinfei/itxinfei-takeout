@@ -11,7 +11,7 @@ function paymentCreateApi(data) {
   })
 }
 
-// 沙箱模拟支付完成：回调通知接口（仅 mock-mode=true 的开发/演示环境会受理，
+// 沙箱模拟支付完成：回调通知接口（仅 mock-mode=true 的开发/模拟支付环境会受理，
 // 生产环境 mock-mode=false 时由微信/支付宝服务端真实回调，前端不应调用此方法）。
 // params 需带 out_trade_no(商户单号)、sign(非空) 及对应渠道金额字段：
 // 微信 total_fee(分)、支付宝 total_amount(元)
