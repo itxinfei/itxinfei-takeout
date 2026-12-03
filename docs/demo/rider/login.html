@@ -37,7 +37,6 @@
           {{ loading ? '登录中…' : '登 录' }}
         </button>
       </div>
-      <div class="login-tip" v-if="isDev">演示账号：13900005003　密码：123456（仅开发环境显示）</div>
     </div>
 
     <!-- 忘记密码：手机号 + 短信验证码 + 新密码（Vant2 无 Dialog.prompt，用 popup 自建） -->
@@ -89,9 +88,7 @@
           showForgot: false,
           fPhone: '', fCode: '', fPassword: '', fConfirm: '',
           fPhoneError: '', codeCooldown: 0, codeSending: false, resetLoading: false,
-          codeTimer: null,
-          // 仅本机访问显示演示账号，避免在内网/生产环境泄露
-          isDev: ['localhost', '127.0.0.1'].indexOf(window.location.hostname) !== -1
+          codeTimer: null
         };
       },
       methods: {

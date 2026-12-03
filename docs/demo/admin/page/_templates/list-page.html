@@ -197,10 +197,10 @@
       },
       methods: {
         // ⑦ 数据请求：直接使用 Mixin 提供的 this.page / this.pageSize
-        //   删除下方 mock，替换为真实接口调用（如 await xxxPage(params)）
+        //   删除下方示例数据，替换为真实接口调用（如 await xxxPage(params)）
         async fetchData() {
           this.loading = true
-          // ===== 演示用 mock，上线请删除 =====
+          // ===== 示例占位数据（脚手架演示结构用，接入真实接口时整段删除） =====
           const self = this
           setTimeout(function () {
             const all = []
