@@ -68,9 +68,9 @@ spring:
 mybatis-plus:
   mapper-locations:
     - classpath*:/mapper/**/*.xml
-    - classpath*:/com/xinfei/mapper/**/*.xml
-    - classpath*:/com/xinfei/module/*/mapper/**/*.xml
-    - classpath*:/com/xinfei/module/*/*.xml
+    - classpath*:/com/itxinfei/xfwm/mapper/**/*.xml
+    - classpath*:/com/itxinfei/xfwm/module/*/mapper/**/*.xml
+    - classpath*:/com/itxinfei/xfwm/module/*/*.xml
   configuration:
     map-underscore-to-camel-case: true
   global-config:
