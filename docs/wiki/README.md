@@ -11,9 +11,9 @@
 其它常用入口：
 
 - [发行版下载](https://gitee.com/itxinfei/xfwm/releases) — 部署工具包 + 版本说明
-- [项目官网 · Cloudflare](https://itxinfei-xfwm.pages.dev/xfwm/) — 国内访问快，推荐国内用户
-- [项目官网 · GitHub Pages](https://itxinfei.github.io/xfwm/) — 海外访问稳，内容与上面一致
-- [API 文档](https://itxinfei-xfwm.pages.dev/xfwm/api.html) — 按模块分组的接口清单（两站同路径都有）
+- [项目官网 · Cloudflare](https://itxinfei-xfwm.pages.dev/xfwm/)
+- [项目官网 · GitHub Pages](https://itxinfei.github.io/xfwm/)
+- [API 文档](https://itxinfei-xfwm.pages.dev/xfwm/api.html) — 按模块分组的接口清单
 - [项目总览 / 架构设计 / 数据模型](https://itxinfei-xfwm.pages.dev/xfwm/doc.html?p=项目总览.md) — 文档站
 - [常见问题](../README.md#十二常见问题) — README 十二章，报错先翻这里
 

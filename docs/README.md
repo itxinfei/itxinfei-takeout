@@ -21,9 +21,7 @@
 
 ## 线上入口
 
-同一个站点发布在两处，内容完全一致，按自己网络能打开的那个用：
-
-| 入口 | Cloudflare Pages（国内快） | GitHub Pages（海外稳） |
+| 入口 | Cloudflare Pages | GitHub Pages |
 |---|---|---|
 | 官网首页 | https://itxinfei-xfwm.pages.dev/xfwm/ | https://itxinfei.github.io/xfwm/ |
 | API 文档 | https://itxinfei-xfwm.pages.dev/xfwm/api.html | https://itxinfei.github.io/xfwm/api.html |
