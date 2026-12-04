@@ -457,14 +457,8 @@
 
   /* ================= 挂载 ================= */
 
-  /* 演示站免登录：预置本地登录态，直接打开任意后台页也能渲染（登录页仍保留，走一遍更真实） */
-  try {
-    if (!win.localStorage.getItem('userInfo')) {
-      win.localStorage.setItem('userInfo', JSON.stringify({
-        id: 1, username: 'admin', name: '演示店长', roleName: '店长'
-      }));
-    }
-  } catch (e) { /* 隐私模式忽略 */ }
+  /* 演示站强制先登录（2026-12-04）：不再预置本地登录态，未登录由 index.html 的守卫跳到登录页；
+     登录页 admin-login-fill.js 负责预填，admin / 123456 走 mock 的 /employee/login。 */
 
   /* 时序：会员分页统计依赖等级列表，让字典先到、统计稍后，避免 KPI 分级计数为 0 */
   M.delayFor = function (path) {

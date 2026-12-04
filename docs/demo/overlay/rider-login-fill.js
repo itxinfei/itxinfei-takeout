@@ -8,7 +8,7 @@
   // Cloudflare Pages 会把 /xfwm/demo/rider/login.html 重定向成 /xfwm/demo/rider/login，两种路径都要认
   if (!/\/rider\/login(\.html)?$/.test(location.pathname)) { return; }
 
-  var PHONE = '13800000000';
+  var PHONE = 'admin';
   var PASSWORD = '123456';
 
   function setValue(input, value) {
@@ -31,7 +31,7 @@
     var tip = document.createElement('div');
     tip.className = 'demo-credential-tip';
     tip.style.cssText = 'margin:12px 16px 0;padding:10px 12px;border-radius:8px;background:#fff8e6;color:#8a5a00;font-size:13px;line-height:1.6;';
-    tip.textContent = '演示账号已填入：' + PHONE + ' / ' + PASSWORD + '，点「登录」即可进入。';
+    tip.textContent = '演示账号已填入：admin / 123456，点「登录」即可进入。';
     btn.parentNode.insertBefore(tip, btn);
   }
 
@@ -41,3 +41,4 @@
     setTimeout(fill, 120);
   }
 })();
+
