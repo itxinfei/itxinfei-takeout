@@ -47,10 +47,6 @@
   <a href="https://itxinfei-xfwm.pages.dev/xfwm/demo/rider/login.html"><b>🛵 骑手端</b></a>
 </p>
 
-<p align="center">
-<sub>演示为静态页面 + 本地假数据，不连后端；后台 admin / 123456，骑手端 13800000000 / 123456，两个登录页均已预填，点餐端扫码即用；API 文档 <a href="https://itxinfei-xfwm.pages.dev/xfwm/api.html">api.html</a>、文档站 <a href="https://itxinfei-xfwm.pages.dev/xfwm/doc.html">doc.html</a> 同路径都有</sub>
-</p>
-
 <sub>
 <a href="#一项目介绍">项目介绍</a> · <a href="#二核心优势">核心优势</a> · <a href="#三界面预览">界面预览</a> · <a href="#四功能清单">功能清单</a> · <a href="#六技术栈">技术栈</a>
 <br>
