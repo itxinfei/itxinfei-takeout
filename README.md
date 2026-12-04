@@ -36,7 +36,8 @@
   <a href="https://itxinfei.github.io/xfwm/"><b>🌐 官网</b></a> ·
   <a href="https://itxinfei.github.io/xfwm/demo/admin/"><b>🖥 后台演示</b></a> ·
   <a href="https://itxinfei.github.io/xfwm/demo/app/"><b>📱 点餐端 H5</b></a> ·
-  <a href="https://itxinfei.github.io/xfwm/demo/rider/login"><b>🛵 骑手端</b></a>
+  <a href="https://itxinfei.github.io/xfwm/demo/rider/login"><b>🛵 骑手端</b></a> ·
+  <a href="https://itxinfei.github.io/xfwm/demo/miniapp/"><b>🧩 微信点餐演示</b></a>
 </p>
 
 <p align="center">
@@ -44,7 +45,8 @@
   <a href="https://itxinfei-xfwm.pages.dev/xfwm/"><b>🌐 官网</b></a> ·
   <a href="https://itxinfei-xfwm.pages.dev/xfwm/demo/admin/"><b>🖥 后台演示</b></a> ·
   <a href="https://itxinfei-xfwm.pages.dev/xfwm/demo/app/"><b>📱 点餐端 H5</b></a> ·
-  <a href="https://itxinfei-xfwm.pages.dev/xfwm/demo/rider/login"><b>🛵 骑手端</b></a>
+  <a href="https://itxinfei-xfwm.pages.dev/xfwm/demo/rider/login"><b>🛵 骑手端</b></a> ·
+  <a href="https://itxinfei-xfwm.pages.dev/xfwm/demo/miniapp/"><b>🧩 微信点餐演示</b></a>
 </p>
 
 <sub>
