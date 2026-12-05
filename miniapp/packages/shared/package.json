@@ -16,5 +16,9 @@
     "./auth": "./src/auth.js",
     "./storage": "./src/storage.js",
     "./styles/tokens.css": "./src/styles/tokens.css"
+  },
+  "engines": {
+    "node": ">=24.16.0",
+    "npm": ">=11.0.0"
   }
 }
