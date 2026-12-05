@@ -228,7 +228,7 @@ Session + HttpOnly Cookie 鉴权（HttpSession 落 Redis，多副本共享登录
 | 分类 | 技术选型 |
 |---|---|
 | 核心框架 | JDK 25 · Spring Boot 4.0.10 · Spring Framework 7 · Spring MVC · Spring AOP（AspectJ）· Jakarta EE 11 |
-| 持久层 | MyBatis-Plus 3.5.17（spring-boot4-starter + jsqlparser）· MySQL Connector/J 9.7.0 · HikariCP 7.0.2 连接池 |
+| 持久层 | MyBatis-Plus 3.5.18.1（spring-boot4-starter + jsqlparser）· MySQL Connector/J 9.7.0 · HikariCP 7.0.2 连接池 |
 | 缓存 & 锁 | Redis · Spring Data Redis · Spring Session Redis（HttpSession 落 Redis，多副本共享登录态）· Commons Pool2 · 分布式锁 · 滑动窗口限流 |
 | 数据迁移 | Flyway 12.4.0（spring-boot-flyway + flyway-mysql） |
 | 业务工具 | Hutool 5.8.48 · Commons Lang3 · Commons Text 1.15.0 · Lombok 1.18.48 · Bean Validation |
