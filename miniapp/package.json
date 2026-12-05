@@ -16,6 +16,6 @@
     "build": "pnpm -r --filter \"./apps/*\" build:mp-weixin"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=24.16.0"
   }
 }
