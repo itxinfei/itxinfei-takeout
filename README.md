@@ -612,5 +612,6 @@ API 文档：[GitHub Pages](https://itxinfei.github.io/xfwm/api.html)　·　[Cl
 </p>
 
 <p align="center"><sub>部署、二次开发、毕设答疑加 QQ 或发邮件，群内提问响应更快；商务合作直接加 QQ</sub></p>
+<p align="center"><sub>Gitee <a href="https://gitee.com/itxinfei">itxinfei</a> · GitHub <a href="https://github.com/itxinfei">itxinfei</a></sub></p>
 
 </div>
