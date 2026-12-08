@@ -84,39 +84,10 @@
         border: 0;
       }
     </style>
-  </head>
+  <script src="../assets/gate/demo-gate.js" data-demo-project="xfwm" data-demo-title="心飞外卖" data-demo-code="itxinfei" data-demo-qrcode="../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞"></script>
+</head>
   <body>
 <!-- 演示登录门：未登录不展示页面内容（2026-12-04） -->
-<style id="demo-login-gate-style">
-#demo-login-gate{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(15,23,42,.14);-webkit-backdrop-filter:blur(2px) saturate(104%);backdrop-filter:blur(2px) saturate(104%);font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
-#demo-login-gate.is-boot{background:#fff7ef;-webkit-backdrop-filter:none;backdrop-filter:none}
-#demo-login-gate .gate-card{width:100%;max-width:340px;padding:28px 22px;border-radius:16px;background:#fff;box-shadow:0 24px 60px rgba(8,14,24,.30),0 2px 6px rgba(8,14,24,.10)}
-@media (max-width:480px){#demo-login-gate{padding:12px 12px 0;align-items:flex-end}#demo-login-gate .gate-card{max-height:calc(100vh - 24px);overflow-y:auto}}
-#demo-login-gate .gate-brand{font-size:20px;font-weight:600;color:#3d2b1f;letter-spacing:.5px}
-#demo-login-gate .gate-sub{margin-top:6px;font-size:12px;color:#9a8574}
-#demo-login-gate .gate-label{display:block;margin:18px 0 6px;font-size:13px;color:#6b5545}
-#demo-login-gate input{width:100%;height:42px;padding:0 12px;border:1px solid #e6d8ca;border-radius:8px;font-size:14px;color:#3d2b1f;background:#fff;outline:none;box-sizing:border-box}
-#demo-login-gate input:focus{border-color:#ff7a00}
-#demo-login-gate .gate-btn{width:100%;height:44px;margin-top:22px;border:0;border-radius:22px;background:#ff7a00;color:#fff;font-size:15px;font-weight:600;cursor:pointer}
-#demo-login-gate .gate-err{min-height:18px;margin-top:8px;font-size:12px;color:#d93026}
-#demo-login-gate .gate-tip{margin-top:14px;font-size:12px;line-height:1.7;color:#8a6d55;text-align:center}
-#demo-login-gate .gate-mark{margin-top:18px;font-size:11px;color:#b5a293;text-align:center;letter-spacing:.5px}
-body.demo-gate-locked{overflow:hidden}
-</style>
-<div id="demo-login-gate" class="is-boot" role="dialog" aria-modal="true" aria-label="演示登录">
-  <form class="gate-card" onsubmit="return false">
-    <div class="gate-brand">心飞外卖</div>
-    <div class="gate-sub">在线演示环境 · 用户点餐端</div>
-    <label class="gate-label" for="gate-account">账号</label>
-    <input id="gate-account" autocomplete="username" value="admin">
-    <label class="gate-label" for="gate-password">密码</label>
-    <input id="gate-password" type="password" autocomplete="current-password" value="123456">
-    <div class="gate-err" id="gate-err"></div>
-    <button class="gate-btn" type="button" id="gate-submit">登 录</button>
-    <div class="gate-tip">演示账号已填入，点「登录」进入；页面数据为本地假数据，不连后端。</div>
-    <div class="gate-mark">演示环境 · 心飞软件</div>
-  </form>
-</div>
 <script>
 (function(){
   var KEY='xfwm:app:authed', gate=document.getElementById('demo-login-gate');
@@ -724,6 +695,7 @@ body.demo-gate-locked{overflow:hidden}
         <!-- 用户收藏 -->
         <script src="./api/favorite.js?v=20260921"></script>
   <script src="/xfwm/demo/overlay/watermark.js"></script>
+<script>(function(){if(document.getElementById('demo-data')&&!document.getElementById('demo-app-js')){var s=document.createElement('script');s.id='demo-app-js';s.src="../assets/demo.js";document.body.appendChild(s);}})();</script>
 </body>
   <script>
       // 分类名 → RemixIcon 映射（金刚区与左侧分类栏共用；仅映射表中显式存在的分类才算"有图标"）
