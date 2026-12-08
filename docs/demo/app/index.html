@@ -88,8 +88,10 @@
   <body>
 <!-- 演示登录门：未登录不展示页面内容（2026-12-04） -->
 <style id="demo-login-gate-style">
-#demo-login-gate{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;padding:24px;background:#fff7ef;font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
-#demo-login-gate .gate-card{width:100%;max-width:340px;padding:28px 22px;border-radius:16px;background:#fff;box-shadow:0 12px 40px rgba(120,60,0,.12)}
+#demo-login-gate{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(15,23,42,.14);-webkit-backdrop-filter:blur(2px) saturate(104%);backdrop-filter:blur(2px) saturate(104%);font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+#demo-login-gate.is-boot{background:#fff7ef;-webkit-backdrop-filter:none;backdrop-filter:none}
+#demo-login-gate .gate-card{width:100%;max-width:340px;padding:28px 22px;border-radius:16px;background:#fff;box-shadow:0 24px 60px rgba(8,14,24,.30),0 2px 6px rgba(8,14,24,.10)}
+@media (max-width:480px){#demo-login-gate{padding:12px 12px 0;align-items:flex-end}#demo-login-gate .gate-card{max-height:calc(100vh - 24px);overflow-y:auto}}
 #demo-login-gate .gate-brand{font-size:20px;font-weight:600;color:#3d2b1f;letter-spacing:.5px}
 #demo-login-gate .gate-sub{margin-top:6px;font-size:12px;color:#9a8574}
 #demo-login-gate .gate-label{display:block;margin:18px 0 6px;font-size:13px;color:#6b5545}
@@ -101,7 +103,7 @@
 #demo-login-gate .gate-mark{margin-top:18px;font-size:11px;color:#b5a293;text-align:center;letter-spacing:.5px}
 body.demo-gate-locked{overflow:hidden}
 </style>
-<div id="demo-login-gate" role="dialog" aria-modal="true" aria-label="演示登录">
+<div id="demo-login-gate" class="is-boot" role="dialog" aria-modal="true" aria-label="演示登录">
   <form class="gate-card" onsubmit="return false">
     <div class="gate-brand">心飞外卖</div>
     <div class="gate-sub">在线演示环境 · 用户点餐端</div>
@@ -121,6 +123,10 @@ body.demo-gate-locked{overflow:hidden}
   function done(){ try{ if(gate&&gate.parentNode)gate.parentNode.removeChild(gate); document.body.classList.remove('demo-gate-locked'); }catch(e){} }
   try{ if(sessionStorage.getItem(KEY)==='1'){ done(); return; } }catch(e){}
   document.body.classList.add('demo-gate-locked');
+  var t0=Date.now(), tm=setInterval(function(){
+    var m=document.getElementById('main');
+    if((m&&m.childElementCount>0)||Date.now()-t0>4000){ clearInterval(tm); gate.classList.remove('is-boot'); }
+  },60);
   var btn=document.getElementById('gate-submit');
   btn.addEventListener('click', function(){
     var a=(document.getElementById('gate-account').value||'').trim();
