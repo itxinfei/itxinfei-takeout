@@ -27,7 +27,7 @@ const APPS = {
 };
 
 const pkg = name => JSON.stringify({
-  name: '@xinfei/mini-' + name,
+  name: '@itxinfei/mini-' + name,
   version: '0.1.0',
   private: true,
   description: APPS[name].cnName + ' 微信小程序（uni-app + Vue 3，Options API）',
@@ -42,7 +42,7 @@ const pkg = name => JSON.stringify({
     '@dcloudio/uni-components': UNI,
     '@dcloudio/uni-h5': UNI,
     '@dcloudio/uni-mp-weixin': UNI,
-    '@xinfei/mini-shared': 'workspace:*',
+    '@itxinfei/mini-shared': 'workspace:*',
     vue: '^3.4.21'
   },
   devDependencies: {
@@ -98,7 +98,7 @@ export function createApp() {
 const appVue = name => {
   const cfg = APPS[name];
   return `<script>
-import { initRequest } from '@xinfei/mini-shared'
+import { initRequest } from '@itxinfei/mini-shared'
 
 export default {
   onLaunch() {
@@ -110,7 +110,7 @@ export default {
 
 <style>
 /* 设计令牌：由 scripts/sync-tokens.mjs 从 src/main/resources/shared/styles/tokens.css 同步 */
-@import '@xinfei/mini-shared/styles/tokens.css';
+@import '@itxinfei/mini-shared/styles/tokens.css';
 </style>
 `;
 };

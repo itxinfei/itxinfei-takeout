@@ -165,7 +165,7 @@
 </template>
 
 <script>
-import { http, qs, orderText, sourceText, fullImage, listState, busyLock, fmtAmount } from '@xinfei/mini-shared'
+import { http, qs, orderText, sourceText, fullImage, listState, busyLock, fmtAmount } from '@itxinfei/mini-shared'
 
 // 状态流转与列表页一致；核销走独立接口（body 传参），派单候选人是员工侧骑手分页
 const ACTIONS = {

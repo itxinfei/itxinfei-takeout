@@ -38,7 +38,7 @@
 </template>
 
 <script>
-import { http, busyLock } from '@xinfei/mini-shared'
+import { http, busyLock } from '@itxinfei/mini-shared'
 
 const STATUS_TEXT = { WAITING: '等待中', CALLED: '已叫号', SEATED: '已入座', CANCELLED: '已取消' }
 

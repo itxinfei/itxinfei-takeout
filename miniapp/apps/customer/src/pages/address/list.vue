@@ -40,7 +40,7 @@
 </template>
 
 <script>
-import { http, qs, listState, busyLock, STORAGE_KEYS } from '@xinfei/mini-shared'
+import { http, qs, listState, busyLock, STORAGE_KEYS } from '@itxinfei/mini-shared'
 
 export default {
   data() {

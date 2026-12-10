@@ -141,7 +141,7 @@
 </template>
 
 <script>
-import { http, busyLock, fmtAmount, fullImage, AUTH_HEADER, STORAGE_KEYS, read } from '@xinfei/mini-shared'
+import { http, busyLock, fmtAmount, fullImage, AUTH_HEADER, STORAGE_KEYS, read } from '@itxinfei/mini-shared'
 
 const STATUS_TEXT = { 0: '待申请', 1: '已申请，待开具', 2: '已开具', 3: '已作废' }
 

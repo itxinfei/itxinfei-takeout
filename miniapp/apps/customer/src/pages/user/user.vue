@@ -125,7 +125,7 @@
 </template>
 
 <script>
-import { customerAuth, http, fullImage, fmtAmount } from '@xinfei/mini-shared'
+import { customerAuth, http, fullImage, fmtAmount } from '@itxinfei/mini-shared'
 
 export default {
   data() {

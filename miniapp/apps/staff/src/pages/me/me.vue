@@ -21,7 +21,7 @@
 </template>
 
 <script>
-import { employeeAuth } from '@xinfei/mini-shared'
+import { employeeAuth } from '@itxinfei/mini-shared'
 
 export default {
   data() {

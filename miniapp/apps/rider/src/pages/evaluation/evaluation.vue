@@ -40,7 +40,7 @@
 </template>
 
 <script>
-import { http, qs, riderAuth, listState } from '@xinfei/mini-shared'
+import { http, qs, riderAuth, listState } from '@itxinfei/mini-shared'
 
 export default {
   data() {

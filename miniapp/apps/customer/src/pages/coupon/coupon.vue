@@ -134,7 +134,7 @@
 </template>
 
 <script>
-import { http, busyLock, fmtAmount, couponTypeText, couponStatusText, payCouponPackageByWechat, PAY_CANCEL } from '@xinfei/mini-shared'
+import { http, busyLock, fmtAmount, couponTypeText, couponStatusText, payCouponPackageByWechat, PAY_CANCEL } from '@itxinfei/mini-shared'
 
 export default {
   data() {

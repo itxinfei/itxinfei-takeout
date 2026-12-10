@@ -30,7 +30,7 @@
 <script>
 // 浏览记录：GET /recommend/browse-history（接口无分页，limit 一次拉满，对齐 Web browse-history.html）
 // BrowseHistory 字段：targetType(1 菜品 / 2 套餐)、targetId、targetName、actionType、createTime
-import { http, qs, listState } from '@xinfei/mini-shared'
+import { http, qs, listState } from '@itxinfei/mini-shared'
 
 const HISTORY_LIMIT = 30
 

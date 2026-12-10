@@ -73,7 +73,7 @@
 //   GET /api/dashboard/overview（totalRevenue/totalOrders/avgAmount/completionRate/pendingOrders/pendingRefund/serverTime）
 //   GET /api/inventory/material/warning（低库存食材简版列表）
 //   GET /cashier/shift/page?page=1&pageSize=5&shiftDate=今天（交班台账）
-import { http, qs, listState, fmtAmount, fmtPercent } from '@xinfei/mini-shared'
+import { http, qs, listState, fmtAmount, fmtPercent } from '@itxinfei/mini-shared'
 
 export default {
   data() {

@@ -1,4 +1,4 @@
-import { http, isLogged } from '@xinfei/mini-shared'
+import { http, isLogged } from '@itxinfei/mini-shared'
 
 /**
  * 骑手位置自动上报器（模块单例）。

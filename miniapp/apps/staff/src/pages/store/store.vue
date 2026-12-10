@@ -43,7 +43,7 @@
 </template>
 
 <script>
-import { http, qs, employeeAuth, listState, fmtAmount } from '@xinfei/mini-shared'
+import { http, qs, employeeAuth, listState, fmtAmount } from '@itxinfei/mini-shared'
 
 export default {
   data() {

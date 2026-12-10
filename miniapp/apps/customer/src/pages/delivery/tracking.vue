@@ -86,7 +86,7 @@
 </template>
 
 <script>
-import { http, deliveryText, fmtAmount } from '@xinfei/mini-shared'
+import { http, deliveryText, fmtAmount } from '@itxinfei/mini-shared'
 
 // ──────────────────────────────────────────────────────────────────────────
 // WGS-84 → GCJ-02：与后端 com.xinfei.utils.GeoUtils 同一算法、同一常量。

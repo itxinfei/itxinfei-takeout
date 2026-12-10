@@ -166,7 +166,7 @@
 </template>
 
 <script>
-import { http, qs, STORAGE_KEYS } from '@xinfei/mini-shared'
+import { http, qs, STORAGE_KEYS } from '@itxinfei/mini-shared'
 
 const PHONE_RE = /^1[3-9]\d{9}$/
 

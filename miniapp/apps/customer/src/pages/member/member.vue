@@ -142,7 +142,7 @@
 import {
   http, listState, busyLock, fmtAmount, pointsRecordSign,
   payRechargeByWechat, PAY_CANCEL, PAY_PENDING
-} from '@xinfei/mini-shared'
+} from '@itxinfei/mini-shared'
 
 export default {
   data() {

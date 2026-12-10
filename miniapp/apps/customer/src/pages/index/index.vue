@@ -231,7 +231,7 @@
 </template>
 
 <script>
-import { http, qs, fullImage, listState, busyLock, fmtAmount } from '@xinfei/mini-shared'
+import { http, qs, fullImage, listState, busyLock, fmtAmount } from '@itxinfei/mini-shared'
 
 export default {
   data() {

@@ -56,7 +56,7 @@
 </template>
 
 <script>
-import { riderAuth, http, write, STORAGE_KEYS } from '@xinfei/mini-shared'
+import { riderAuth, http, write, STORAGE_KEYS } from '@itxinfei/mini-shared'
 import { locationReporter } from '../../utils/location-reporter'
 
 export default {

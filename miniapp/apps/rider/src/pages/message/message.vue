@@ -42,7 +42,7 @@
 </template>
 
 <script>
-import { http, qs, listState } from '@xinfei/mini-shared'
+import { http, qs, listState } from '@itxinfei/mini-shared'
 
 // 消息类型：1派单提醒 2催单提醒 3异常处理 4系统公告 5其他（RiderMessage.TYPE_*，与 Web 版映射一致）
 const MSG_TYPE = { 1: '派单提醒', 2: '催单提醒', 3: '异常处理', 4: '系统公告', 5: '其他' }

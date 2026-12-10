@@ -77,7 +77,7 @@
 </template>
 
 <script>
-import { http, fullImage, fmtAmount } from '@xinfei/mini-shared'
+import { http, fullImage, fmtAmount } from '@itxinfei/mini-shared'
 
 /** 本页本地交接键：继续上次对话（shared STORAGE_KEYS 不含业务态，不放全局） */
 const CONV_KEY = 'customerAiConversationId'

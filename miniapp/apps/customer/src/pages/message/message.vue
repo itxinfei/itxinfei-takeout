@@ -60,7 +60,7 @@
 </template>
 
 <script>
-import { http, qs, listState, busyLock } from '@xinfei/mini-shared'
+import { http, qs, listState, busyLock } from '@itxinfei/mini-shared'
 
 export default {
   data() {

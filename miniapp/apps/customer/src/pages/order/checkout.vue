@@ -244,7 +244,7 @@
 import {
   http, fullImage, busyLock, fmtAmount, STORAGE_KEYS, SUBSCRIBE_STATUS_TMPL,
   payOrderByWechat, PAY_CANCEL, PAY_PENDING
-} from '@xinfei/mini-shared'
+} from '@itxinfei/mini-shared'
 
 function pad2(n) {
   return n < 10 ? '0' + n : '' + n

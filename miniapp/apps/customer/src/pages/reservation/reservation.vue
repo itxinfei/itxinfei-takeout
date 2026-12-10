@@ -80,7 +80,7 @@
 </template>
 
 <script>
-import { http, busyLock } from '@xinfei/mini-shared'
+import { http, busyLock } from '@itxinfei/mini-shared'
 
 const STATUS_TEXT = { PENDING: '待确认', CONFIRMED: '已确认', ARRIVED: '已到店', CANCELLED: '已取消' }
 

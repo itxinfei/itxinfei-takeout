@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 
 /**
- * @xinfei/mini-shared 最小用例集（O-13，2026-10-24）。
+ * @itxinfei/mini-shared 最小用例集（O-13，2026-10-24）。
  * 覆盖请求层三个契约行为 + qs + 枚举字典 + 登录态缓存写入：
  *   1. R.code 解包：code=1 resolve data，code=0 业务失败 reject 且透出 msg；
  *   2. CSRF 头：响应头 X-CSRF-Token 捕获存储，写操作回带；

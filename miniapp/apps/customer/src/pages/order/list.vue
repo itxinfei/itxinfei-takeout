@@ -57,7 +57,7 @@
 </template>
 
 <script>
-import { http, qs, orderText, fullImage, listState, busyLock, fmtAmount, payOrderByWechat, PAY_CANCEL, PAY_PENDING } from '@xinfei/mini-shared'
+import { http, qs, orderText, fullImage, listState, busyLock, fmtAmount, payOrderByWechat, PAY_CANCEL, PAY_PENDING } from '@itxinfei/mini-shared'
 
 export default {
   data() {

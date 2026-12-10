@@ -42,7 +42,7 @@
 </template>
 
 <script>
-import { http, employeeAuth, listState, fmtAmount, fmtPercent } from '@xinfei/mini-shared'
+import { http, employeeAuth, listState, fmtAmount, fmtPercent } from '@itxinfei/mini-shared'
 
 export default {
   data() {

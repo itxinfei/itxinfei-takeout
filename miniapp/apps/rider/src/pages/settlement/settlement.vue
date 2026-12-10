@@ -55,7 +55,7 @@
 </template>
 
 <script>
-import { http, qs, listState, busyLock, fmtAmount } from '@xinfei/mini-shared'
+import { http, qs, listState, busyLock, fmtAmount } from '@itxinfei/mini-shared'
 
 // 提现状态：PENDING 待审核 / APPROVED 已同意（已打款）/ REJECTED 已拒绝（退回可提现），与 Web 版口径一致
 const WITHDRAW_STATUS = {

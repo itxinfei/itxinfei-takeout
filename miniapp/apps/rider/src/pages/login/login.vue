@@ -38,7 +38,7 @@
 </template>
 
 <script>
-import { riderAuth } from '@xinfei/mini-shared'
+import { riderAuth } from '@itxinfei/mini-shared'
 
 const PHONE_RE = /^1[3-9]\d{9}$/
 

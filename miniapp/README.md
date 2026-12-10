@@ -29,8 +29,8 @@ miniapp/
 ├── scripts/
 │   ├── gen-app.mjs              # 生成三个 app 的骨架（pages.json 与页面请手写）
 │   └── sync-tokens.mjs          # shared/styles/tokens.css → packages/shared/src/styles/tokens.css
-├── packages/shared/             # @xinfei/mini-shared：request / auth / enums / storage / config / tokens
-└── apps/{customer,rider,staff}/ # @xinfei/mini-{customer,rider,staff}
+├── packages/shared/             # @itxinfei/mini-shared：request / auth / enums / storage / config / tokens
+└── apps/{customer,rider,staff}/ # @itxinfei/mini-{customer,rider,staff}
 ```
 
 ## 3. 命令
@@ -39,12 +39,12 @@ miniapp/
 cd miniapp
 pnpm install                       # 首装
 pnpm sync:tokens                   # Web 侧令牌变更后执行
-pnpm -F @xinfei/mini-customer dev:mp-weixin     # 产物在 apps/customer/dist/dev/mp-weixin，用微信开发者工具导入
-pnpm -F @xinfei/mini-customer build:mp-weixin   # 生产构建
+pnpm -F @itxinfei/mini-customer dev:mp-weixin     # 产物在 apps/customer/dist/dev/mp-weixin，用微信开发者工具导入
+pnpm -F @itxinfei/mini-customer build:mp-weixin   # 生产构建
 pnpm build                          # 三个端一起构建
 ```
 
-调试用 H5 更快（有 cookie 容器，登录链路直接通）：`pnpm -F @xinfei/mini-customer dev:h5`。
+调试用 H5 更快（有 cookie 容器，登录链路直接通）：`pnpm -F @itxinfei/mini-customer dev:h5`。
 
 真机/开发者工具里切后端地址：`wx.setStorageSync('xinfeiApiBase', 'https://你的域名')` 后重启小程序，
 优先级高于构建期的 `VITE_API_BASE`。

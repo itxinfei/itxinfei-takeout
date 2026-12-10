@@ -1,5 +1,5 @@
 <script>
-import { initRequest } from '@xinfei/mini-shared'
+import { initRequest } from '@itxinfei/mini-shared'
 import { locationReporter } from './utils/location-reporter'
 
 export default {
@@ -20,7 +20,7 @@ export default {
 
 <style>
 /* 设计令牌：由 scripts/sync-tokens.mjs 从 src/main/resources/shared/styles/tokens.css 同步 */
-@import '@xinfei/mini-shared/styles/tokens.css';
+@import '@itxinfei/mini-shared/styles/tokens.css';
 
 /* 全局重置：去除原生 button 默认边框（::after 伪元素） */
 button::after {

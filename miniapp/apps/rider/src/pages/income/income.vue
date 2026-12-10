@@ -57,7 +57,7 @@
 </template>
 
 <script>
-import { http, qs, listState, fmtAmount, fmtPercent } from '@xinfei/mini-shared'
+import { http, qs, listState, fmtAmount, fmtPercent } from '@itxinfei/mini-shared'
 
 export default {
   data() {

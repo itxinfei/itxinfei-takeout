@@ -191,7 +191,7 @@
 import {
   http, qs, orderText, refundText, fullImage, busyLock, fmtAmount,
   payOrderByWechat, PAY_CANCEL, PAY_PENDING
-} from '@xinfei/mini-shared'
+} from '@itxinfei/mini-shared'
 
 const PAY_METHOD_TEXT = {
   1: '现金支付',

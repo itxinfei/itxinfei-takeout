@@ -168,7 +168,7 @@
 </template>
 
 <script>
-import { http, qs, busyLock, uploadFile, fullImage } from '@xinfei/mini-shared'
+import { http, qs, busyLock, uploadFile, fullImage } from '@itxinfei/mini-shared'
 
 // 快捷标签后端无字典接口，与 H5 同口径写死；菜品标签随 content 落库（dish_evaluation 无 tags 列）
 const DISH_TAGS = ['味道好', '分量足', '配送快', '包装好', '食材新鲜', '性价比高']

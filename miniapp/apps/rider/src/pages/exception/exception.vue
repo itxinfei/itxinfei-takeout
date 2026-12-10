@@ -92,7 +92,7 @@
 </template>
 
 <script>
-import { http, qs, listState, busyLock } from '@xinfei/mini-shared'
+import { http, qs, listState, busyLock } from '@itxinfei/mini-shared'
 
 // 异常类型单一真源：后端 RiderExceptionOrder 常量（1联系不上顾客 2商品破损 3地址有误 4顾客拒收 5申请转单 6其他），
 // 与 Web 版 util.js 的 EXC_TYPE_MAP、管理端筛选口径一致

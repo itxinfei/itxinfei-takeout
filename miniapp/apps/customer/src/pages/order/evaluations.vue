@@ -62,7 +62,7 @@
 <script>
 // 我的评价：GET /api/dish-evaluation/user/my（分页，DishEvaluation 实体直出，无菜品图片字段）。
 // 与 Web my-evaluations.html 列表态对齐；提交/删除评价入口保留在订单详情/评价页，本页只读展示。
-import { http, qs, fullImage, listState } from '@xinfei/mini-shared'
+import { http, qs, fullImage, listState } from '@itxinfei/mini-shared'
 
 export default {
   data() {

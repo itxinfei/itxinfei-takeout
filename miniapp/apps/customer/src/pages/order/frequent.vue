@@ -67,7 +67,7 @@
 // 常购清单：后端无专用接口，与 Web frequent-orders.html 同构——
 // 复用 GET /order/userPage 拉最近 3 页订单（每页 100，后端 PageUtils 上限），
 // 前端按「菜品/套餐 + ID」聚合计次；单菜复购走 POST /shopping-cart/add（服务端按 DB 回填真实价格）。
-import { http, qs, fullImage, listState, busyLock, fmtAmount } from '@xinfei/mini-shared'
+import { http, qs, fullImage, listState, busyLock, fmtAmount } from '@itxinfei/mini-shared'
 
 const MAX_PAGES = 3
 const PAGE_SIZE = 100

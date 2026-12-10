@@ -270,7 +270,7 @@
 </template>
 
 <script>
-import { http, qs, fullImage, fmtAmount, busyLock, uploadFile, AUTH_HEADER, STORAGE_KEYS, read } from '@xinfei/mini-shared'
+import { http, qs, fullImage, fmtAmount, busyLock, uploadFile, AUTH_HEADER, STORAGE_KEYS, read } from '@itxinfei/mini-shared'
 
 const QUICK_QUESTIONS = ['我的订单还要多久送到？', '可以修改收货地址吗？', '餐品少送/错送怎么办？', '如何申请退款？']
 

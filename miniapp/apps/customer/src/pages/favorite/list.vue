@@ -60,7 +60,7 @@
 </template>
 
 <script>
-import { http, qs, fullImage, listState, busyLock, fmtAmount } from '@xinfei/mini-shared'
+import { http, qs, fullImage, listState, busyLock, fmtAmount } from '@itxinfei/mini-shared'
 
 // 收藏类型：1=菜品（后端 UserFavorite.TYPE_DISH；店铺收藏未开放）
 const TARGET_TYPE_DISH = 1

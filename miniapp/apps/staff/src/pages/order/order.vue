@@ -72,7 +72,7 @@
 </template>
 
 <script>
-import { http, qs, orderText, sourceText, listState, busyLock, fmtAmount } from '@xinfei/mini-shared'
+import { http, qs, orderText, sourceText, listState, busyLock, fmtAmount } from '@itxinfei/mini-shared'
 
 const SELF_PICKUP = 'SELF_PICKUP'
 

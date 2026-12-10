@@ -56,7 +56,7 @@
 </template>
 
 <script>
-import { http, qs, orderText, listState, busyLock, fmtAmount } from '@xinfei/mini-shared'
+import { http, qs, orderText, listState, busyLock, fmtAmount } from '@itxinfei/mini-shared'
 import { locationReporter } from '../../utils/location-reporter'
 
 export default {

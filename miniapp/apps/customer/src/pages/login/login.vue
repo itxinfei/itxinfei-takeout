@@ -74,7 +74,7 @@
 </template>
 
 <script>
-import { customerAuth } from '@xinfei/mini-shared'
+import { customerAuth } from '@itxinfei/mini-shared'
 
 const PHONE_RE = /^1[3-9]\d{9}$/
 

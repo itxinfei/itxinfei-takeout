@@ -47,7 +47,7 @@
 </template>
 
 <script>
-import { http, listState, busyLock, fmtAmount } from '@xinfei/mini-shared'
+import { http, listState, busyLock, fmtAmount } from '@itxinfei/mini-shared'
 
 export default {
   data() {

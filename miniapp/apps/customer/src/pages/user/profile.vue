@@ -48,7 +48,7 @@
 </template>
 
 <script>
-import { http, getBaseUrl, STORAGE_KEYS, CSRF_HEADER, AUTH_HEADER, fullImage, read, write } from '@xinfei/mini-shared'
+import { http, getBaseUrl, STORAGE_KEYS, CSRF_HEADER, AUTH_HEADER, fullImage, read, write } from '@itxinfei/mini-shared'
 
 // /common/upload 后端约束：jpg/jpeg/png/gif、单张 ≤5MB（CommonController.upload）
 const MAX_AVATAR_SIZE = 5 * 1024 * 1024
