@@ -1,5 +1,5 @@
 {
-  "name": "xinfei-miniapp",
+  "name": "itxinfei-takeout-miniapp",
   "version": "0.1.0",
   "private": true,
   "description": "心飞外卖小程序三端（顾客 / 骑手 / 门店），pnpm workspace + uni-app（Vue 3 + Vite）",
