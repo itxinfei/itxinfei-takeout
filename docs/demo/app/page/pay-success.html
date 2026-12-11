@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
     <head>
-<script src="/xfwm/demo/overlay/mock-core.js"></script>
-<script src="/xfwm/demo/overlay/app-mock.js"></script>
+<script src="/itxinfei-takeout/demo/overlay/mock-core.js"></script>
+<script src="/itxinfei-takeout/demo/overlay/app-mock.js"></script>
         <meta charset="UTF-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -11,15 +11,15 @@
         <!--不同屏幕尺寸根字体设置-->
         <script src="./../js/base.js?v=20260930"></script>
         <!-- 引入样式  -->
-        <link rel="stylesheet" href="/xfwm/demo/admin/plugins/vant/index.css?v=3001001">
+        <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/vant/index.css?v=3001001">
         <link rel="stylesheet" href="../styles/index.css?v=20260930b" />
         <link rel="stylesheet" href="../styles/skeleton.css?v=20260930" />
         <!-- 修改点：补充加载 remixicon.css（此前仅加载 fallback，ri-share-line 等图标可能不渲染） -->
-        <link rel="stylesheet" href="/xfwm/demo/admin/plugins/remixicon/remixicon.css" />
+        <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/remixicon/remixicon.css" />
         <script src="../js/icon-fallback.js?v=20260917"></script>
         <!--本页面内容的样式-->
         <link rel="stylesheet" href="./../styles/pay-success.css?v=20260930" />
-    <script src="../../assets/gate/demo-gate.js" data-demo-project="xfwm" data-demo-title="心飞外卖 · 用户端" data-demo-code="itxinfei" data-demo-qrcode="../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/xfwm/demo/app/page/login.html"></script>
+    <script src="../../assets/gate/demo-gate.js" data-demo-project="xfwm" data-demo-title="心飞外卖 · 用户端" data-demo-code="itxinfei" data-demo-qrcode="../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/itxinfei-takeout/demo/app/page/login.html"></script>
 </head>
     <body>
         <div id="pay_success" class="app">
@@ -126,14 +126,14 @@
             </cend-shell>
         </div>
         <!-- 开发环境版本，包含了有帮助的命令行警告 -->
-        <script src="/xfwm/demo/admin/plugins/vue3/vue.global.prod.js"></script>
+        <script src="/itxinfei-takeout/demo/admin/plugins/vue3/vue.global.prod.js"></script>
         <!-- 引入axios -->
-        <script src="/xfwm/demo/admin/plugins/axios/axios.min.js"></script>
+        <script src="/itxinfei-takeout/demo/admin/plugins/axios/axios.min.js"></script>
 <script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
         <script src="./../js/request.js?v=20260930"></script>
         <script src="./../js/common.js?v=20260930b"></script>
-        <script src="/xfwm/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
-        <script src="/xfwm/demo/app/js/app-v3-vant.js?v=3001001"></script>
+        <script src="/itxinfei-takeout/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
+        <script src="/itxinfei-takeout/demo/app/js/app-v3-vant.js?v=3001001"></script>
         <!-- C 端跨页面复用组件（必须在 vant 之后、new Vue 之前加载） -->
         <script src="../js/components-cend-v3.js?v=3001001"></script>
         <!-- 支付结果回查依赖支付发起接口，加载 payment.js -->
@@ -221,27 +221,27 @@
                 // 未支付 → 结算页续付（与订单列表「去支付」同源）
                 continuePay(){
                     window.requestAnimationFrame(()=>{
-                        window.location.replace('/xfwm/demo/app/page/add-order.html?reorderId=' + this.reorderId)
+                        window.location.replace('/itxinfei-takeout/demo/app/page/add-order.html?reorderId=' + this.reorderId)
                     })
                 },
                 goBack(){
                     window.requestAnimationFrame(()=>{
                         // 堂食回到同一桌扫码页继续加菜；外卖回外卖首页
                         if(this.isEatIn && this.tableId){
-                            window.location.replace('/xfwm/demo/app/page/qrcode-order.html?tableId=' + this.tableId)
+                            window.location.replace('/itxinfei-takeout/demo/app/page/qrcode-order.html?tableId=' + this.tableId)
                         }else{
-                            window.location.replace('/xfwm/demo/app/index.html')
+                            window.location.replace('/itxinfei-takeout/demo/app/index.html')
                         }
                     })
                 },
                 toOrderPage(){
                     window.requestAnimationFrame(()=>{
-                        window.location.replace('/xfwm/demo/app/page/order.html')
+                        window.location.replace('/itxinfei-takeout/demo/app/page/order.html')
                     })
                 }
             }
         })
         </script>
-    <script src="/xfwm/demo/overlay/watermark.js"></script>
+    <script src="/itxinfei-takeout/demo/overlay/watermark.js"></script>
 </body>
 </html>

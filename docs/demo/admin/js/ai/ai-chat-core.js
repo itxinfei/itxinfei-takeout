@@ -26,7 +26,7 @@
     /* ============================== 工具函数 ============================== */
 
     /**
-     * 获取 CSRF Token：统一走跨端共享实现 /xfwm/demo/shared/js/request-core.js（window.XinfeiCsrf.get），
+     * 获取 CSRF Token：统一走跨端共享实现 /itxinfei-takeout/demo/shared/js/request-core.js（window.XinfeiCsrf.get），
      * 与 js/request.js 单一真源一致，避免重复实现且编解码错位。
      * （assistant.html 中 request.js 先于本文件加载，其 document.write 已引入 request-core.js，XinfeiCsrf 必然存在）
      */

@@ -1,21 +1,21 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<script src="/xfwm/demo/overlay/mock-core.js"></script>
-<script src="/xfwm/demo/overlay/app-mock.js"></script>
+<script src="/itxinfei-takeout/demo/overlay/mock-core.js"></script>
+<script src="/itxinfei-takeout/demo/overlay/app-mock.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>编辑地址 - 心飞外卖</title>
     <link rel="icon" href="./../images/favico.ico">
     <script src="./../js/base.js?v=20260930"></script>
-    <link rel="stylesheet" href="/xfwm/demo/admin/plugins/vant/index.css?v=3001001">
+    <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/vant/index.css?v=3001001">
     <link rel="stylesheet" href="../styles/index.css?v=20260930b"/>
     <link rel="stylesheet" href="../styles/skeleton.css?v=20260930" />
     <link rel="stylesheet" href="./../styles/address-edit.css?v=20260930"/>
     <!-- 修改点：加载 remixicon 图标库（复用 backend 真实字体，front/styles 下 404 占位已删） -->
-    <link rel="stylesheet" href="/xfwm/demo/admin/plugins/remixicon/remixicon.css" />
+    <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/remixicon/remixicon.css" />
     <script src="./../js/icon-fallback.js?v=20260917"></script>
-<script src="../../assets/gate/demo-gate.js" data-demo-project="xfwm" data-demo-title="心飞外卖 · 用户端" data-demo-code="itxinfei" data-demo-qrcode="../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/xfwm/demo/app/page/login.html"></script>
+<script src="../../assets/gate/demo-gate.js" data-demo-project="xfwm" data-demo-title="心飞外卖 · 用户端" data-demo-code="itxinfei" data-demo-qrcode="../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/itxinfei-takeout/demo/app/page/login.html"></script>
 </head>
 <body class="scrollable-page">
     <div id="address_edit" class="app" v-cloak>
@@ -214,13 +214,13 @@
     </div>
 
     <!-- JS 依赖：Vue必须在Vant之前加载 -->
-    <script src="/xfwm/demo/admin/plugins/vue3/vue.global.prod.js"></script>
-    <script src="/xfwm/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
-    <script src="/xfwm/demo/app/js/app-v3-vant.js?v=3001001"></script>
+    <script src="/itxinfei-takeout/demo/admin/plugins/vue3/vue.global.prod.js"></script>
+    <script src="/itxinfei-takeout/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
+    <script src="/itxinfei-takeout/demo/app/js/app-v3-vant.js?v=3001001"></script>
     <!-- 跨页复用组件（cend-shell/cend-empty），须在 vant 之后、new Vue 之前 -->
     <script src="../js/components-cend-v3.js?v=3001001"></script>
     <script src="./../js/common.js?v=20260930b"></script>
-    <script src="/xfwm/demo/admin/plugins/axios/axios.min.js"></script>
+    <script src="/itxinfei-takeout/demo/admin/plugins/axios/axios.min.js"></script>
 <script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
     <script src="./../js/request.js?v=20260930"></script>
     <script src="./../api/address.js?v=20260917"></script>
@@ -267,7 +267,7 @@
             var self = this;
             restoreUserSession().then(function (ok) {
                 if (!ok) {
-                    window.location.href = '/xfwm/demo/app/page/login.html?redirect='
+                    window.location.href = '/itxinfei-takeout/demo/app/page/login.html?redirect='
                         + encodeURIComponent(window.location.pathname + window.location.search);
                     return;
                 }
@@ -551,9 +551,9 @@
                             // 修改点：从结算页跳转来时（addressFromCheckout=1），
                             // 保存成功后直接跳回结算页，不再卡在地址列表。
                             if (backToCheckout) {
-                                window.location.replace('/xfwm/demo/app/page/add-order.html')
+                                window.location.replace('/itxinfei-takeout/demo/app/page/add-order.html')
                             } else {
-                                window.location.replace('/xfwm/demo/app/page/address.html')
+                                window.location.replace('/itxinfei-takeout/demo/app/page/address.html')
                             }
                         }, 500)
                     } else {
@@ -590,7 +590,7 @@
                     if (res.code === 1) {
                         vant.showSuccessToast && vant.showSuccessToast('已删除')
                         setTimeout(function () {
-                            window.location.replace('/xfwm/demo/app/page/address.html')
+                            window.location.replace('/itxinfei-takeout/demo/app/page/address.html')
                         }, 500)
                     } else {
                         this.deleting = false
@@ -604,6 +604,6 @@
         }
     })
     </script>
-<script src="/xfwm/demo/overlay/watermark.js"></script>
+<script src="/itxinfei-takeout/demo/overlay/watermark.js"></script>
 </body>
 </html>

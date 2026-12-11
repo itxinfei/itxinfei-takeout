@@ -1,8 +1,8 @@
 /**
  * 后台管理端请求封装：axios 实例 + CSRF 自动带头 + 统一响应/未登录处理。
- * 依赖全局 axios、ELEMENT/XinfeiUI；CSRF 存取与请求拦截复用 /xfwm/demo/shared/js/request-core.js。
+ * 依赖全局 axios、ELEMENT/XinfeiUI；CSRF 存取与请求拦截复用 /itxinfei-takeout/demo/shared/js/request-core.js。
  */
-document.write('<script src="/xfwm/demo/shared/js/request-core.js?v=20260930"><\/script>');
+document.write('<script src="/itxinfei-takeout/demo/shared/js/request-core.js?v=20260930"><\/script>');
 (function (win) {
   axios.defaults.headers['Content-Type'] = 'application/json;charset=utf-8'
   // 创建axios实例
@@ -12,7 +12,7 @@ document.write('<script src="/xfwm/demo/shared/js/request-core.js?v=20260930"><\
     // 超时
     timeout: 30000
   })
-  // request拦截器：写操作带 CSRF 头（统一实现见 /xfwm/demo/shared/js/request-core.js）。
+  // request拦截器：写操作带 CSRF 头（统一实现见 /itxinfei-takeout/demo/shared/js/request-core.js）。
   // 注意：document.write 注入的脚本在本文件顶层代码「之后」才执行，
   // 故 core 未就绪时先登记 pending 列表，由其加载完成时统一补挂。
   if (win.XinfeiCsrf) {
@@ -45,7 +45,7 @@ document.write('<script src="/xfwm/demo/shared/js/request-core.js?v=20260930"><\
         window.parent.postMessage({ type: 'XINFEI_NOTLOGIN' }, '*');
       } catch (_) {}
     } else {
-      window.location.replace('/xfwm/demo/admin/page/login/login.html');
+      window.location.replace('/itxinfei-takeout/demo/admin/page/login/login.html');
     }
   }
 
@@ -179,7 +179,7 @@ document.write('<script src="/xfwm/demo/shared/js/request-core.js?v=20260930"><\
      401/NOTLOGIN 触发），不影响异常场景。 */
   (function guardLoginOnPageOpen() {
     var path = win.location.pathname;
-    if (path.indexOf('/xfwm/demo/admin/page/login/') !== -1) { return; }
+    if (path.indexOf('/itxinfei-takeout/demo/admin/page/login/') !== -1) { return; }
     win.$axios({ url: '/employee/me', method: 'get', silent: true }).catch(function () {});
   })();
 

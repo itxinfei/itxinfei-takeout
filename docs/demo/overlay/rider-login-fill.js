@@ -5,7 +5,7 @@
  */
 (function () {
   'use strict';
-  // Cloudflare Pages 会把 /xfwm/demo/rider/login.html 重定向成 /xfwm/demo/rider/login，两种路径都要认
+  // Cloudflare Pages 会把 /itxinfei-takeout/demo/rider/login.html 重定向成 /itxinfei-takeout/demo/rider/login，两种路径都要认
   if (!/\/rider\/login(\.html)?$/.test(location.pathname)) { return; }
 
   var PHONE = 'admin';

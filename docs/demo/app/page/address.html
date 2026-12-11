@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
     <head>
-<script src="/xfwm/demo/overlay/mock-core.js"></script>
-<script src="/xfwm/demo/overlay/app-mock.js"></script>
+<script src="/itxinfei-takeout/demo/overlay/mock-core.js"></script>
+<script src="/itxinfei-takeout/demo/overlay/app-mock.js"></script>
         <meta charset="UTF-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -11,16 +11,16 @@
         <!--不同屏幕尺寸根字体设置-->
         <script src="./../js/base.js?v=20260930"></script>
         <!--引入vant样式-->
-        <link rel="stylesheet" href="/xfwm/demo/admin/plugins/vant/index.css?v=3001001">
+        <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/vant/index.css?v=3001001">
         <!-- 引入样式  -->
         <link rel="stylesheet" href="../styles/index.css?v=20260930b" />
         <link rel="stylesheet" href="../styles/skeleton.css?v=20260930" />
         <!-- 修改点：补充加载 remixicon.css + fallback —— 本页新增 ri-edit-line / ri-checkbox-* 图标字体，此前仅位图未加载字体 -->
-        <link rel="stylesheet" href="/xfwm/demo/admin/plugins/remixicon/remixicon.css" />
+        <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/remixicon/remixicon.css" />
         <script src="../js/icon-fallback.js?v=20260917"></script>
         <!--本页面内容的样式-->
         <link rel="stylesheet" href="./../styles/address.css?v=20260930b" />
-    <script src="../../assets/gate/demo-gate.js" data-demo-project="xfwm" data-demo-title="心飞外卖 · 用户端" data-demo-code="itxinfei" data-demo-qrcode="../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/xfwm/demo/app/page/login.html"></script>
+    <script src="../../assets/gate/demo-gate.js" data-demo-project="xfwm" data-demo-title="心飞外卖 · 用户端" data-demo-code="itxinfei" data-demo-qrcode="../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/itxinfei-takeout/demo/app/page/login.html"></script>
 </head>
     <body class="scrollable-page">
         <!-- 修改点：移除ElementUI v-loading，改用CSS加载遮罩 -->
@@ -90,15 +90,15 @@
          </cend-shell>
         </div>
             <!-- 开发环境版本,包含了有帮助的命令行警告 -->
-            <script src="/xfwm/demo/admin/plugins/vue3/vue.global.prod.js"></script>
+            <script src="/itxinfei-takeout/demo/admin/plugins/vue3/vue.global.prod.js"></script>
             <!-- 引入vant -->
-            <script src="/xfwm/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
-            <script src="/xfwm/demo/app/js/app-v3-vant.js?v=3001001"></script>
+            <script src="/itxinfei-takeout/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
+            <script src="/itxinfei-takeout/demo/app/js/app-v3-vant.js?v=3001001"></script>
             <!-- 跨页复用组件（cend-shell/cend-empty），须在 vant 之后、new Vue 之前 -->
             <script src="../js/components-cend-v3.js?v=3001001"></script>
             <script src="./../api/address.js?v=20260917"></script>
             <!-- 引入axios -->
-            <script src="/xfwm/demo/admin/plugins/axios/axios.min.js"></script>
+            <script src="/itxinfei-takeout/demo/admin/plugins/axios/axios.min.js"></script>
 <script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
             <script src="./../js/request.js?v=20260930"></script>
             <script src="./../js/common.js?v=20260930b"></script>
@@ -138,12 +138,12 @@
                     // 修改点(2026-09-22)：goBack 已统一由 cend-shell 组件处理，页面不再重复定义
                     toAddressEditPage(item){
                         window.requestAnimationFrame(()=>{
-                            window.location.href= `/xfwm/demo/app/page/address-edit.html?id=${item.id}`
+                            window.location.href= `/itxinfei-takeout/demo/app/page/address-edit.html?id=${item.id}`
                         })
                     },
                     toAddressCreatePage(){
                         window.requestAnimationFrame(()=>{
-                            window.location.href= '/xfwm/demo/app/page/address-edit.html'
+                            window.location.href= '/itxinfei-takeout/demo/app/page/address-edit.html'
                         })
                     },
                     deleteAddress(item){
@@ -224,6 +224,6 @@
                 }
             })
             </script>
-    <script src="/xfwm/demo/overlay/watermark.js"></script>
+    <script src="/itxinfei-takeout/demo/overlay/watermark.js"></script>
 </body>
 </html>

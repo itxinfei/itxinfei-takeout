@@ -1,8 +1,8 @@
 /**
  * C 端请求封装：axios 实例 + CSRF 自动带头 + 统一响应/未登录处理 + SSE/客服守护。
- * 依赖全局 axios、vant（Vant2 UMD）；CSRF 存取与请求拦截复用 /xfwm/demo/shared/js/request-core.js。
+ * 依赖全局 axios、vant（Vant2 UMD）；CSRF 存取与请求拦截复用 /itxinfei-takeout/demo/shared/js/request-core.js。
  */
-document.write('<script src="/xfwm/demo/shared/js/request-core.js?v=20260930"><\/script>');
+document.write('<script src="/itxinfei-takeout/demo/shared/js/request-core.js?v=20260930"><\/script>');
 (function (win) {
   axios.defaults.headers['Content-Type'] = 'application/json;charset=utf-8'
   // 创建axios实例
@@ -12,7 +12,7 @@ document.write('<script src="/xfwm/demo/shared/js/request-core.js?v=20260930"><\
     // 超时
     timeout: 30000
   })
-  // request拦截器：写操作带 CSRF 头（统一实现见 /xfwm/demo/shared/js/request-core.js）。
+  // request拦截器：写操作带 CSRF 头（统一实现见 /itxinfei-takeout/demo/shared/js/request-core.js）。
   // 注意：document.write 注入的脚本在本文件顶层代码「之后」才执行，
   // 故 core 未就绪时先登记 pending 列表，由其加载完成时统一补挂。
   if (win.XinfeiCsrf) {
@@ -24,7 +24,7 @@ document.write('<script src="/xfwm/demo/shared/js/request-core.js?v=20260930"><\
   // 修改点(2026-09-18)：未登录跳登录页时携带当前地址，登录成功后回跳来源页（仅站内相对路径，登录页再做安全校验）
   function buildLoginUrl() {
     var back = window.location.pathname + window.location.search;
-    return '/xfwm/demo/app/page/login.html?redirect=' + encodeURIComponent(back);
+    return '/itxinfei-takeout/demo/app/page/login.html?redirect=' + encodeURIComponent(back);
   }
 
   // 未登录统一处理：立即跳登录页（2026-09-26：去掉"先提示再延迟1.2s跳转"，
@@ -106,7 +106,7 @@ document.write('<script src="/xfwm/demo/shared/js/request-core.js?v=20260930"><\
           && (message === "Network Error" || message === "后端接口连接异常" || message.includes("timeout"))
           && !currentPage.includes('no-wifi')
           && !currentPage.includes('login')) {
-        window.location.href = '/xfwm/demo/app/page/no-wifi.html'
+        window.location.href = '/itxinfei-takeout/demo/app/page/no-wifi.html'
       }
       // silent 请求（后台轮询等）连错误横幅也不弹，由调用方静默处理
       var isSilent = error && error.config && error.config.silent;
@@ -144,7 +144,7 @@ document.write('<script src="/xfwm/demo/shared/js/request-core.js?v=20260930"><\
           message: msg.title || msg.content || '您有一条新消息',
           type: 'primary',
           duration: 5000,
-          onClick: function () { win.location.href = '/xfwm/demo/app/page/message.html'; }
+          onClick: function () { win.location.href = '/itxinfei-takeout/demo/app/page/message.html'; }
         });
       }
       // 广播事件，让当前页 Vue 刷新（无论拉未读数成败都广播，页面自行兜底）
@@ -179,7 +179,7 @@ document.write('<script src="/xfwm/demo/shared/js/request-core.js?v=20260930"><\
     var path = win.location.pathname;
     // 登录页自身不守卫（否则死循环）；断网兜底页不守卫（探测必然失败，会误跳）；
     // 扫码点餐页匿名可浏览菜单（仅提交下单才需登录，由 /order/eatIn 的 401 触发跳登录）
-    if (path.indexOf('/xfwm/demo/app/page/login.html') !== -1 || path.indexOf('no-wifi') !== -1
+    if (path.indexOf('/itxinfei-takeout/demo/app/page/login.html') !== -1 || path.indexOf('no-wifi') !== -1
         || path.indexOf('qrcode-order') !== -1) { return; }
     win.$axios({ url: '/user/info', method: 'get', params: { full: 1 },
                  skipAuthRedirect: true, silent: true })
@@ -237,7 +237,7 @@ document.write('<script src="/xfwm/demo/shared/js/request-core.js?v=20260930"><\
                   message: '客服发来 ' + n + ' 条新消息',
                   type: 'primary',
                   duration: 5000,
-                  onClick: function () { win.location.href = '/xfwm/demo/app/page/customer-service.html'; }
+                  onClick: function () { win.location.href = '/itxinfei-takeout/demo/app/page/customer-service.html'; }
                 });
               });
           })

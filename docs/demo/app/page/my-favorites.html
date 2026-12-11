@@ -1,21 +1,21 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<script src="/xfwm/demo/overlay/mock-core.js"></script>
-<script src="/xfwm/demo/overlay/app-mock.js"></script>
+<script src="/itxinfei-takeout/demo/overlay/mock-core.js"></script>
+<script src="/itxinfei-takeout/demo/overlay/app-mock.js"></script>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>我的收藏 - 心飞外卖</title>
     <link rel="icon" href="./../images/favico.ico">
     <script src="./../js/base.js?v=20260930"></script>
-    <link rel="stylesheet" href="/xfwm/demo/admin/plugins/vant/index.css?v=3001001">
+    <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/vant/index.css?v=3001001">
     <link rel="stylesheet" href="../styles/index.css?v=20260930b" />
     <link rel="stylesheet" href="../styles/skeleton.css?v=20260930" />
     <link rel="stylesheet" href="../styles/frequent-orders.css?v=20260930" />
-    <link rel="stylesheet" href="/xfwm/demo/admin/plugins/remixicon/remixicon.css" />
+    <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/remixicon/remixicon.css" />
     <script src="../js/icon-fallback.js?v=20260917"></script>
-<script src="../../assets/gate/demo-gate.js" data-demo-project="xfwm" data-demo-title="心飞外卖 · 用户端" data-demo-code="itxinfei" data-demo-qrcode="../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/xfwm/demo/app/page/login.html"></script>
+<script src="../../assets/gate/demo-gate.js" data-demo-project="xfwm" data-demo-title="心飞外卖 · 用户端" data-demo-code="itxinfei" data-demo-qrcode="../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/itxinfei-takeout/demo/app/page/login.html"></script>
 </head>
 <body>
     <div id="favorites" class="app dish-card-page">
@@ -95,12 +95,12 @@
         </cend-shell>
     </div>
 
-    <script src="/xfwm/demo/admin/plugins/vue3/vue.global.prod.js"></script>
-    <script src="/xfwm/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
-    <script src="/xfwm/demo/app/js/app-v3-vant.js?v=3001001"></script>
+    <script src="/itxinfei-takeout/demo/admin/plugins/vue3/vue.global.prod.js"></script>
+    <script src="/itxinfei-takeout/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
+    <script src="/itxinfei-takeout/demo/app/js/app-v3-vant.js?v=3001001"></script>
     <!-- C 端跨页面复用组件（必须在 vant 之后、new Vue 之前加载） -->
     <script src="./../js/components-cend-v3.js?v=3001001"></script>
-    <script src="/xfwm/demo/admin/plugins/axios/axios.min.js"></script>
+    <script src="/itxinfei-takeout/demo/admin/plugins/axios/axios.min.js"></script>
 <script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
     <script src="./../js/request.js?v=20260930"></script>
     <script src="./../js/common.js?v=20260930b"></script>
@@ -123,7 +123,7 @@
             },
             methods: {
                 // 修改点(2026-09-22)：goBack 已统一由 cend-shell 接管（组件调 window.goBack 兜底），页面不再定义
-                goHome() { window.location.href = '/xfwm/demo/app/index.html' },
+                goHome() { window.location.href = '/itxinfei-takeout/demo/app/index.html' },
                 async onRefresh() {
                     try { await this.initData() } finally { this.refreshing = false }
                 },
@@ -191,6 +191,6 @@
             }
         });
     </script>
-<script src="/xfwm/demo/overlay/watermark.js"></script>
+<script src="/itxinfei-takeout/demo/overlay/watermark.js"></script>
 </body>
 </html>

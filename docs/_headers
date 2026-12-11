@@ -12,58 +12,72 @@
 
 # 演示端静态资源（后台 + 各端 App，任意子目录）
 /xfwm/demo/*.js
+/itxinfei-takeout/demo/*.js
   Cache-Control: public, max-age=31536000, immutable
 /demo/*.js
   Cache-Control: public, max-age=31536000, immutable
 /xfwm/demo/*.css
+/itxinfei-takeout/demo/*.css
   Cache-Control: public, max-age=31536000, immutable
 /demo/*.css
   Cache-Control: public, max-age=31536000, immutable
 /xfwm/demo/*.png
+/itxinfei-takeout/demo/*.png
   Cache-Control: public, max-age=31536000, immutable
 /demo/*.png
   Cache-Control: public, max-age=31536000, immutable
 /xfwm/demo/*.jpg
+/itxinfei-takeout/demo/*.jpg
   Cache-Control: public, max-age=31536000, immutable
 /demo/*.jpg
   Cache-Control: public, max-age=31536000, immutable
 /xfwm/demo/*.jpeg
+/itxinfei-takeout/demo/*.jpeg
   Cache-Control: public, max-age=31536000, immutable
 /demo/*.jpeg
   Cache-Control: public, max-age=31536000, immutable
 /xfwm/demo/*.svg
+/itxinfei-takeout/demo/*.svg
   Cache-Control: public, max-age=31536000, immutable
 /demo/*.svg
   Cache-Control: public, max-age=31536000, immutable
 /xfwm/demo/*.webp
+/itxinfei-takeout/demo/*.webp
   Cache-Control: public, max-age=31536000, immutable
 /demo/*.webp
   Cache-Control: public, max-age=31536000, immutable
 /xfwm/demo/*.gif
+/itxinfei-takeout/demo/*.gif
   Cache-Control: public, max-age=31536000, immutable
 /demo/*.gif
   Cache-Control: public, max-age=31536000, immutable
 /xfwm/demo/*.ico
+/itxinfei-takeout/demo/*.ico
   Cache-Control: public, max-age=31536000, immutable
 /demo/*.ico
   Cache-Control: public, max-age=31536000, immutable
 /xfwm/demo/*.woff
+/itxinfei-takeout/demo/*.woff
   Cache-Control: public, max-age=31536000, immutable
 /demo/*.woff
   Cache-Control: public, max-age=31536000, immutable
 /xfwm/demo/*.woff2
+/itxinfei-takeout/demo/*.woff2
   Cache-Control: public, max-age=31536000, immutable
 /demo/*.woff2
   Cache-Control: public, max-age=31536000, immutable
 /xfwm/demo/*.ttf
+/itxinfei-takeout/demo/*.ttf
   Cache-Control: public, max-age=31536000, immutable
 /demo/*.ttf
   Cache-Control: public, max-age=31536000, immutable
 /xfwm/demo/*.eot
+/itxinfei-takeout/demo/*.eot
   Cache-Control: public, max-age=31536000, immutable
 /demo/*.eot
   Cache-Control: public, max-age=31536000, immutable
 /xfwm/demo/*.map
+/itxinfei-takeout/demo/*.map
   Cache-Control: public, max-age=31536000, immutable
 /demo/*.map
   Cache-Control: public, max-age=31536000, immutable
@@ -76,6 +90,7 @@
 
 # HTML 保持短缓存，发版即生效
 /xfwm/*.html
+/itxinfei-takeout/*.html
   Cache-Control: public, max-age=0, must-revalidate
 /*.html
   Cache-Control: public, max-age=0, must-revalidate
@@ -88,12 +103,14 @@
 # Cloudflare Pages：多条规则命中时 Cache-Control 以逗号拼接会冲突，必须 ! Cache-Control 先摘再设，
 # 且窄规则放在上面按扩展名长缓存的规则之后
 /xfwm/demo/assets/gate/*.js
+/itxinfei-takeout/demo/assets/gate/*.js
   ! Cache-Control
   Cache-Control: public, max-age=0, must-revalidate
 /demo/assets/gate/*.js
   ! Cache-Control
   Cache-Control: public, max-age=0, must-revalidate
 /xfwm/demo/assets/gate/*.jpg
+/itxinfei-takeout/demo/assets/gate/*.jpg
   ! Cache-Control
   Cache-Control: public, max-age=0, must-revalidate
 /demo/assets/gate/*.jpg

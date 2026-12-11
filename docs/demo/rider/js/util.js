@@ -1,7 +1,7 @@
 // 三端共享 imgPath（单一真源，幂等注入）：必须先于本文件所有 Vue 组件定义
-document.write('<script src="/xfwm/demo/shared/js/img-path.js?v=20260924"><\/script>');
+document.write('<script src="/itxinfei-takeout/demo/shared/js/img-path.js?v=20260924"><\/script>');
 // 修改点(S0 三端状态机统一)：注入跨端状态字典，作为骑手端状态文案单一真源
-document.write('<script src="/xfwm/demo/shared/js/order-status.js?v=20260928"><\/script>');
+document.write('<script src="/itxinfei-takeout/demo/shared/js/order-status.js?v=20260928"><\/script>');
 /**
  * 骑手端通用工具：时间/金额格式化、百度地图导航 URI、状态文案。
  */
@@ -73,7 +73,7 @@ document.write('<script src="/xfwm/demo/shared/js/order-status.js?v=20260928"><\
   /** 统一返回：优先 history.back 保留列表滚动/页签，无历史则回工作台 */
   function back() {
     if (win.history.length > 1) { win.history.back(); }
-    else { win.location.href = '/xfwm/demo/rider/index.html'; }
+    else { win.location.href = '/itxinfei-takeout/demo/rider/index.html'; }
   }
 
   // 配送异常类型文案（单一真源：上报弹窗 excTypeMap 与异常列表 typeText 共用，避免两处各自维护同一枚举）

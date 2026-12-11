@@ -1,23 +1,23 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<script src="/xfwm/demo/overlay/mock-core.js"></script>
-<script src="/xfwm/demo/overlay/app-mock.js"></script>
+<script src="/itxinfei-takeout/demo/overlay/mock-core.js"></script>
+<script src="/itxinfei-takeout/demo/overlay/app-mock.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>会员中心 - 心飞外卖</title>
   <!-- 修改点(2026-09-17 UX)：base.js 移到 head 首位并升样式版本——原在 body 尾部加载，
        首屏先按默认根字号渲染再跳变（FOUC）；全站其余页均在 head 加载 base.js -->
   <script src="../js/base.js?v=20260930"></script>
-  <link rel="stylesheet" href="/xfwm/demo/admin/plugins/vant/index.css?v=3001001">
+  <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/vant/index.css?v=3001001">
   <link rel="stylesheet" href="../styles/index.css?v=20260930b">
   <link rel="stylesheet" href="../styles/skeleton.css?v=20260930" />
   <link rel="stylesheet" href="../styles/member-center.css?v=20260930">
-  <link rel="stylesheet" href="/xfwm/demo/admin/plugins/remixicon/remixicon.css">
+  <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/remixicon/remixicon.css">
   <!-- 修改点：emoji 兜底不再静态引入 —— fallback 在真字体之后加载会覆盖 ::before，导致权益图标渲染为彩色 emoji；
        字体加载失败时改由 js/icon-fallback.js 动态注入 remixicon-fallback.css 降级，避免空白方块 -->
   <script src="../js/icon-fallback.js?v=20260917"></script>
-<script src="../../assets/gate/demo-gate.js" data-demo-project="xfwm" data-demo-title="心飞外卖 · 用户端" data-demo-code="itxinfei" data-demo-qrcode="../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/xfwm/demo/app/page/login.html"></script>
+<script src="../../assets/gate/demo-gate.js" data-demo-project="xfwm" data-demo-title="心飞外卖 · 用户端" data-demo-code="itxinfei" data-demo-qrcode="../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/itxinfei-takeout/demo/app/page/login.html"></script>
 </head>
 <body class="scrollable-page">
   <div id="member-center">
@@ -266,10 +266,10 @@
     <div class="mc-bottom-spacer"></div>
   </div>
 
-  <script src="/xfwm/demo/admin/plugins/vue3/vue.global.prod.js"></script>
-  <script src="/xfwm/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
-  <script src="/xfwm/demo/app/js/app-v3-vant.js?v=3001001"></script>
-  <script src="/xfwm/demo/admin/plugins/axios/axios.min.js"></script>
+  <script src="/itxinfei-takeout/demo/admin/plugins/vue3/vue.global.prod.js"></script>
+  <script src="/itxinfei-takeout/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
+  <script src="/itxinfei-takeout/demo/app/js/app-v3-vant.js?v=3001001"></script>
+  <script src="/itxinfei-takeout/demo/admin/plugins/axios/axios.min.js"></script>
 <script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
   <script src="../js/request.js?v=20260930"></script>
   <script src="../api/member-center.js?v=20260929"></script>
@@ -417,7 +417,7 @@
         // 去使用券：回首页点餐，结算时可选用券
         goUseCoupon: function() {
             window.requestAnimationFrame(function() {
-                window.location.href = '/xfwm/demo/app/index.html';
+                window.location.href = '/itxinfei-takeout/demo/app/index.html';
             });
         },
         // 修改点(2026-09-17 UX)：领取 loading 按券 ID 隔离（原 claimLoading 全局共用，点任意一张禁用所有按钮）
@@ -544,7 +544,7 @@
         goBack: function() {
           // 修改点(2026-09-18)：深链接直接进入无历史记录时，history.go(-1) 无效，兜底回首页
           if (history.length > 1) { history.go(-1) }
-          else { window.location.href = '/xfwm/demo/app/index.html' }
+          else { window.location.href = '/itxinfei-takeout/demo/app/index.html' }
         },
         fmtNum: function(n) {
           if (n == null) return '0'
@@ -575,6 +575,6 @@
       }
     })
   </script>
-<script src="/xfwm/demo/overlay/watermark.js"></script>
+<script src="/itxinfei-takeout/demo/overlay/watermark.js"></script>
 </body>
 </html>

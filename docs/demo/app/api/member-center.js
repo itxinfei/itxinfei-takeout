@@ -20,7 +20,7 @@ function getMyRechargeList(params) {
 
 // 2026-09-30 移除 getMyCoupons(memberId) / claimCoupon(data)：
 // 打的是后台管理口径端点（已加 @RequireEmployee），C 端调用会 401；
-// C 端一律使用下方 getMyCouponsFront / claimCouponFront（/xfwm/demo/app/coupon/*，登录态绑定身份）
+// C 端一律使用下方 getMyCouponsFront / claimCouponFront（/itxinfei-takeout/demo/app/coupon/*，登录态绑定身份）
 
 // 获取可领取优惠券列表
 function getAvailableCoupons() {

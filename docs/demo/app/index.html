@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
   <head>
-<script src="/xfwm/demo/overlay/mock-core.js"></script>
-<script src="/xfwm/demo/overlay/app-mock.js"></script>
+<script src="/itxinfei-takeout/demo/overlay/mock-core.js"></script>
+<script src="/itxinfei-takeout/demo/overlay/app-mock.js"></script>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <!-- 上述3个meta标签*必须*放在最前面，任何其他内容都*必须*跟随其后！ -->
@@ -13,11 +13,11 @@
     <!--不同屏幕尺寸根字体设置-->
     <script src="./js/base.js?v=20260930"></script>
     <!--引入vant样式-->
-    <link rel="stylesheet" href="/xfwm/demo/admin/plugins/vant/index.css?v=3001001">
+    <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/vant/index.css?v=3001001">
     <!--RemixIcon 图标（C端全站统一用 RemixIcon，禁止 emoji 作图标）-->
     <!-- 修改点：改为加载 RemixIcon 真字体（v4.6.0）。原 fallback 用 emoji 兜底且在其后加载会覆盖真字体，
          导致全站图标渲染为彩色 emoji；现 emoji 兜底改由 js/icon-fallback.js 在字体确认加载失败时动态注入 -->
-    <link rel="stylesheet" href="/xfwm/demo/admin/plugins/remixicon/remixicon.css"/>
+    <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/remixicon/remixicon.css"/>
     <script src="js/icon-fallback.js?v=20260926"></script>
     <!-- 引入样式  -->
     <link rel="stylesheet" href="styles/index.css?v=20260930b" />
@@ -84,7 +84,7 @@
         border: 0;
       }
     </style>
-  <script src="../assets/gate/demo-gate.js" data-demo-project="xfwm" data-demo-title="心飞外卖" data-demo-code="itxinfei" data-demo-qrcode="../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/xfwm/demo/app/page/login.html"></script>
+  <script src="../assets/gate/demo-gate.js" data-demo-project="xfwm" data-demo-title="心飞外卖" data-demo-code="itxinfei" data-demo-qrcode="../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/itxinfei-takeout/demo/app/page/login.html"></script>
 </head>
   <body>
 <!-- 演示登录门：未登录不展示页面内容（2026-12-04） -->
@@ -675,12 +675,12 @@
   </div>
 
         <!-- 开发环境版本，包含了有帮助的命令行警告 -->
-        <script src="/xfwm/demo/admin/plugins/vue3/vue.global.prod.js"></script>
+        <script src="/itxinfei-takeout/demo/admin/plugins/vue3/vue.global.prod.js"></script>
         <!-- 引入vant样式 -->
-        <script src="/xfwm/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
-        <script src="/xfwm/demo/app/js/app-v3-vant.js?v=3001001"></script>        
+        <script src="/itxinfei-takeout/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
+        <script src="/itxinfei-takeout/demo/app/js/app-v3-vant.js?v=3001001"></script>        
         <!-- 引入axios -->
-        <script src="/xfwm/demo/admin/plugins/axios/axios.min.js"></script>
+        <script src="/itxinfei-takeout/demo/admin/plugins/axios/axios.min.js"></script>
 <script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
         <script src="./js/request.js?v=20260930"></script>
         <script src="./js/common.js?v=20260930b"></script>
@@ -694,7 +694,7 @@
         <script src="./api/marketing.js?v=20260921"></script>
         <!-- 用户收藏 -->
         <script src="./api/favorite.js?v=20260921"></script>
-  <script src="/xfwm/demo/overlay/watermark.js"></script>
+  <script src="/itxinfei-takeout/demo/overlay/watermark.js"></script>
 <script>(function(){if(document.getElementById('demo-data')&&!document.getElementById('demo-app-js')){var s=document.createElement('script');s.id='demo-app-js';s.src="../assets/demo.js";document.body.appendChild(s);}})();</script>
 </body>
   <script>
@@ -807,7 +807,7 @@
             // 用户头像：有头像走 imgPath 鉴权地址，无头像用默认头像
             // 修改点(2026-09-26)：与「我的」页 divUser 统一同一头像源，原直接绑定相对路径导致真实头像裂图
             avatarSrc(){
-              return this.userAvatar ? imgPath(this.userAvatar) : '/xfwm/demo/app/images/headPage.png';
+              return this.userAvatar ? imgPath(this.userAvatar) : '/itxinfei-takeout/demo/app/images/headPage.png';
             },
             goodsNum(){
               let num = 0
@@ -1011,13 +1011,13 @@
             },
             // 修改点：图片加载失败兜底，替代el-image的error slot
             imgError(e){
-              if (e.target.src.indexOf('/xfwm/demo/app/images/noImg.png') >= 0) return
+              if (e.target.src.indexOf('/itxinfei-takeout/demo/app/images/noImg.png') >= 0) return
               e.target.src = './images/noImg.png'
             },
             // 头像加载失败兜底默认头像（保持「人头」语义，不用 noImg 占位图）
             onAvatarError(e){
               if (e.target.src.indexOf('headPage.png') >= 0) return
-              e.target.src = '/xfwm/demo/app/images/headPage.png'
+              e.target.src = '/itxinfei-takeout/demo/app/images/headPage.png'
             },
             // 修改点(2026-09-17)：加购飞入购物车动效——捕获阶段识别加号图标，避免侵入 addCart
             onDishPanelClick(e){
@@ -1085,13 +1085,13 @@
             // 修改点：跳转到消息中心页面
             toMessagePage(){
               window.requestAnimationFrame(()=>{
-                window.location.href = '/xfwm/demo/app/page/message.html'
+                window.location.href = '/itxinfei-takeout/demo/app/page/message.html'
               })
             },
             // 修改点：跳转到AI智能点餐助手
             toAIAssistant(){
               window.requestAnimationFrame(()=>{
-                window.location.href = '/xfwm/demo/app/page/ai-assistant.html'
+                window.location.href = '/itxinfei-takeout/demo/app/page/ai-assistant.html'
               })
             },
             // 修改点：分类图标映射（复用页面级 CATEGORY_ICON_MAP，RemixIcon 类名，禁止使用 emoji）
@@ -1300,7 +1300,7 @@
             // 修改点：点击定位跳转地址管理页
             toAddressPage(){
               window.requestAnimationFrame(()=>{
-                window.location.href = '/xfwm/demo/app/page/address.html'
+                window.location.href = '/itxinfei-takeout/demo/app/page/address.html'
               })
             },
             // 按当前默认地址试算配送费（后端按购物车实时核价，与下单扣费同源）
@@ -1318,7 +1318,7 @@
             },
             // 点击优惠券栏跳转独立领券中心（P1-9）：可看全部可领券、积分兑换、我的券
             showCouponDetail(){
-              window.location.href = '/xfwm/demo/app/page/coupon-center.html'
+              window.location.href = '/itxinfei-takeout/demo/app/page/coupon-center.html'
             },
             // 修改点：点击公告栏查看公告详情
             showNoticeDetail(){
@@ -1911,13 +1911,13 @@
               }
               if(this.cartData.length > 0){
                 window.requestAnimationFrame(()=>{
-                  window.location.href ='/xfwm/demo/app/page/add-order.html'
+                  window.location.href ='/itxinfei-takeout/demo/app/page/add-order.html'
                 })
               }
             },
             toUserPage(){
               window.requestAnimationFrame(()=>{
-                window.location.href= '/xfwm/demo/app/page/user.html'
+                window.location.href= '/itxinfei-takeout/demo/app/page/user.html'
               })
             },
             async dishDetails(item){
@@ -1982,10 +1982,10 @@
               if(active === 0){
                 // 已在点餐页：仅保持选中态，不重复跳转
                 if(window.location.pathname.indexOf('index.html') > -1) return
-                window.requestAnimationFrame(()=>{ window.location.href = '/xfwm/demo/app/index.html' })
+                window.requestAnimationFrame(()=>{ window.location.href = '/itxinfei-takeout/demo/app/index.html' })
                 return
               }
-              const urlMap = { 1: '/xfwm/demo/app/page/order.html', 2: '/xfwm/demo/app/page/user.html' }
+              const urlMap = { 1: '/itxinfei-takeout/demo/app/page/order.html', 2: '/itxinfei-takeout/demo/app/page/user.html' }
               const url = urlMap[active]
               if(!url) return
               window.requestAnimationFrame(()=>{ window.location.href = url })

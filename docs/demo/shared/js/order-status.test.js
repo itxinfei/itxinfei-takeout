@@ -1,4 +1,4 @@
-// order-status 行为断言（node src/main/resources/xfwm/demo/shared/js/order-status.test.js）
+// order-status 行为断言（node src/main/resources/itxinfei-takeout/demo/shared/js/order-status.test.js）
 // 锁定三端状态字典，防止状态文案漂移回归（对应修复计划 9.3）。
 var assert = require('assert');
 var fs = require('fs');

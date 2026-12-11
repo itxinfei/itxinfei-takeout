@@ -1,5 +1,5 @@
 // 三端共享 imgPath（单一真源，幂等注入）：必须先于本文件所有 Vue 组件定义
-document.write('<script src="/xfwm/demo/shared/js/img-path.js?v=20260924"><\/script>');
+document.write('<script src="/itxinfei-takeout/demo/shared/js/img-path.js?v=20260924"><\/script>');
 /**
  * 后台管理系统通用组件库 —— Vue 3 + Element Plus 版
  * 适用于 iframe 架构 + Vue 3 global build 的无构建工具场景
@@ -1869,7 +1869,7 @@ XinfeiComponentsV3['rg-image-uploader'] = {
       if (window.self !== window.top) {
         try { window.parent.postMessage({ type: 'XINFEI_NOTLOGIN' }, '*') } catch (e) {}
       } else {
-        window.location.href = '/xfwm/demo/admin/page/login/login.html'
+        window.location.href = '/itxinfei-takeout/demo/admin/page/login/login.html'
       }
     }
   }

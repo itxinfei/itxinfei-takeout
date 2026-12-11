@@ -1,6 +1,6 @@
 // 三端共享 imgPath（单一真源，幂等注入）：本文件被部分页面单独引用且这些页面不加载 common.js，
 // 需自带注入，品牌 Logo 路径规范化才能与后台/骑手端走同一条口径
-document.write('<script src="/xfwm/demo/shared/js/img-path.js?v=20260924"><\/script>');
+document.write('<script src="/itxinfei-takeout/demo/shared/js/img-path.js?v=20260924"><\/script>');
 
 (function (doc, win) {
     var docEl = doc.documentElement,
@@ -51,7 +51,7 @@ document.write('<script src="/xfwm/demo/shared/js/img-path.js?v=20260924"><\/scr
 
 /* ============================================================
  * 品牌动态化（R-21-A 配套 · 店铺品牌化，2026-09-30）
- * 本文件被全端页面（/xfwm/demo/app/index.html 与 /xfwm/demo/app/page/*.html）加载，
+ * 本文件被全端页面（/itxinfei-takeout/demo/app/index.html 与 /itxinfei-takeout/demo/app/page/*.html）加载，
  * 在此一处把写死的"心飞外卖"替换为真实店铺名（/restaurant/info 匿名可访问）。
  * 策略：sessionStorage 缓存 60 秒 → 接口失败静默（保留写死文案兜底）。
  * 说明：TTL 曾为 10 分钟，商家在"店铺设置"改名后顾客端最长 10 分钟不更新，

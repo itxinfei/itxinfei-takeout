@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
     <head>
-<script src="/xfwm/demo/overlay/mock-core.js"></script>
-<script src="/xfwm/demo/overlay/app-mock.js"></script>
+<script src="/itxinfei-takeout/demo/overlay/mock-core.js"></script>
+<script src="/itxinfei-takeout/demo/overlay/app-mock.js"></script>
         <meta charset="UTF-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -11,16 +11,16 @@
         <!--不同屏幕尺寸根字体设置-->
         <script src="./../js/base.js?v=20260930"></script>
         <!--引入vant样式-->
-        <link rel="stylesheet" href="/xfwm/demo/admin/plugins/vant/index.css?v=3001001">
+        <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/vant/index.css?v=3001001">
         <!-- 引入样式  -->
         <link rel="stylesheet" href="../styles/index.css?v=20260930b" />
         <link rel="stylesheet" href="../styles/skeleton.css?v=20260930" />
         <!--订单域样式（含本详情页 .od-* 与复用的 .dish-*/.act-btn 等）-->
         <link rel="stylesheet" href="./../styles/order.css?v=20260930b" />
         <!-- 加载 remixicon 图标库 -->
-        <link rel="stylesheet" href="/xfwm/demo/admin/plugins/remixicon/remixicon.css" />
+        <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/remixicon/remixicon.css" />
         <script src="./../js/icon-fallback.js?v=20260917"></script>
-    <script src="../../assets/gate/demo-gate.js" data-demo-project="xfwm" data-demo-title="心飞外卖 · 用户端" data-demo-code="itxinfei" data-demo-qrcode="../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/xfwm/demo/app/page/login.html"></script>
+    <script src="../../assets/gate/demo-gate.js" data-demo-project="xfwm" data-demo-title="心飞外卖 · 用户端" data-demo-code="itxinfei" data-demo-qrcode="../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/itxinfei-takeout/demo/app/page/login.html"></script>
 </head>
     <body>
         <div id="order" class="app">
@@ -284,17 +284,17 @@
             </cend-shell>
         </div>
 
-        <script src="/xfwm/demo/admin/plugins/vue3/vue.global.prod.js"></script>
-        <script src="/xfwm/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
-        <script src="/xfwm/demo/app/js/app-v3-vant.js?v=3001001"></script>
-        <script src="/xfwm/demo/admin/plugins/axios/axios.min.js"></script>
+        <script src="/itxinfei-takeout/demo/admin/plugins/vue3/vue.global.prod.js"></script>
+        <script src="/itxinfei-takeout/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
+        <script src="/itxinfei-takeout/demo/app/js/app-v3-vant.js?v=3001001"></script>
+        <script src="/itxinfei-takeout/demo/admin/plugins/axios/axios.min.js"></script>
 <script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
         <script src="./../js/request.js?v=20260930"></script>
         <script src="./../api/main.js?v=20260921"></script>
         <script src="./../js/common.js?v=20260930b"></script>
         <script src="./../api/order.js?v=20260917"></script>
         <script src="./../api/evaluation.js?v=20260928"></script>
-        <script src="/xfwm/demo/shared/js/refund-status.js?v=20260928"></script>
+        <script src="/itxinfei-takeout/demo/shared/js/refund-status.js?v=20260928"></script>
         <!-- C 端跨页面复用组件（必须在 new Vue 之前加载） -->
         <script src="./../js/components-cend-v3.js?v=3001001"></script>
         <script>
@@ -467,7 +467,7 @@
                 },
                 goToPay: function() {
                     window.requestAnimationFrame(function() {
-                        window.location.href = '/xfwm/demo/app/page/add-order.html?reorderId=' + this.orderId
+                        window.location.href = '/itxinfei-takeout/demo/app/page/add-order.html?reorderId=' + this.orderId
                     }.bind(this))
                 },
                 // 是否可看配送追踪：平台配送单 或 自有骑手配送单（有收货地址、非堂食，待接单/配送中/已完成）
@@ -481,13 +481,13 @@
                     // 平台单传平台单号，自有骑手单传本地订单ID；后端按两种入参兼容查询
                     var trackingId = this.order.platformOrderId || this.order.id;
                     window.requestAnimationFrame(function() {
-                        window.location.href = '/xfwm/demo/app/page/tracking.html?orderId=' + encodeURIComponent(trackingId)
+                        window.location.href = '/itxinfei-takeout/demo/app/page/tracking.html?orderId=' + encodeURIComponent(trackingId)
                     });
                 },
                 contactService: function() {
                     var oid = this.order.id
                     window.requestAnimationFrame(function() {
-                        window.location.href = '/xfwm/demo/app/page/customer-service.html?orderId=' + oid
+                        window.location.href = '/itxinfei-takeout/demo/app/page/customer-service.html?orderId=' + oid
                     })
                 },
                 // 拨打收货人电话
@@ -625,13 +625,13 @@
                 },
                 evaluate: function() {
                     window.requestAnimationFrame(function() {
-                        window.location.href = '/xfwm/demo/app/page/my-evaluations.html?orderId=' + this.orderId
+                        window.location.href = '/itxinfei-takeout/demo/app/page/my-evaluations.html?orderId=' + this.orderId
                     }.bind(this))
                 },
                 openInvoice: function() {
                     var amount = this.order.amount != null ? this.order.amount : ''
                     window.requestAnimationFrame(function() {
-                        window.location.href = '/xfwm/demo/app/page/invoice.html?orderId=' + this.orderId
+                        window.location.href = '/itxinfei-takeout/demo/app/page/invoice.html?orderId=' + this.orderId
                             + '&orderNo=' + encodeURIComponent(this.order.number || '') + '&amount=' + amount
                     }.bind(this))
                 },
@@ -642,7 +642,7 @@
                         var res = await orderAgainApi({ id: this.orderId })
                         if (res && res.code === 1) {
                             window.requestAnimationFrame(function() {
-                                window.location.href = '/xfwm/demo/app/index.html'
+                                window.location.href = '/itxinfei-takeout/demo/app/index.html'
                             })
                         } else {
                             vant.showFailToast((res && res.msg) || '操作失败')
@@ -729,6 +729,6 @@
           .od-cr-title { font-size: 13rem; color: var(--color-text-secondary, #666666); margin-bottom: 4rem; }
           .od-cr-text { font-size: 14rem; color: var(--color-text-primary, #333333); line-height: 1.5; }
         </style>
-    <script src="/xfwm/demo/overlay/watermark.js"></script>
+    <script src="/itxinfei-takeout/demo/overlay/watermark.js"></script>
 </body>
 </html>
