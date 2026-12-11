@@ -607,7 +607,7 @@ API 文档：[GitHub Pages](https://itxinfei.github.io/xfwm/api.html)　·　[Cl
 
 <p align="center">
   <img src="docs/badges/contact-qq.svg" height="28" alt="QQ 747011882">　
-  <img src="docs/badges/contact-mail.svg" height="28" alt="邮箱 747011882@qq.com">　
+  <img src="docs/badges/contact-mail.svg" height="28" alt="邮箱 itxinfei@gmail.com">　
   <a href="https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0"><img src="docs/badges/contact-group.svg" height="28" alt="QQ 群 661543188"></a>
 </p>
 
