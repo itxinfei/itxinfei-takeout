@@ -239,7 +239,7 @@ tmp-verify/
 !/docs/xfwl-workbench.png
 !/docs/favicon.ico
 !/docs/404.html
-!/docs/xfwm-workbench.png
+!/docs/itxinfei-takeout-workbench.png
 
 # 模块级 AGENTS.md / CLAUDE.md 由 agent-kit 生成，规则真源在 ~/.aiglobal/.rulesync/rules，不入库避免漂移
 /*/AGENTS.md
