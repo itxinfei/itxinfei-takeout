@@ -211,16 +211,16 @@
             <version>3.5.4</version>
         </dependency>
 
-        <!-- 修改点：Apache POI - Excel文件读写 -->
+        <!-- 修改点：Apache POI - Excel文件读写（6.0.0 对齐冻结表，其余仓库 EasyExcel 4.0.3 依赖 POI 6.x，5.5.1 混用会 NoSuchMethodError） -->
         <dependency>
             <groupId>org.apache.poi</groupId>
             <artifactId>poi</artifactId>
-            <version>5.5.1</version>
+            <version>6.0.0</version>
         </dependency>
         <dependency>
             <groupId>org.apache.poi</groupId>
             <artifactId>poi-ooxml</artifactId>
-            <version>5.5.1</version>
+            <version>6.0.0</version>
         </dependency>
 
         <!-- 修改点：iText - PDF文件生成 -->
