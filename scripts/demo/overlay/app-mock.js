@@ -38,7 +38,7 @@
   /* ================= 门店与菜品 ================= */
 
   /* 演示菜品图放在 docs/demo/assets/img（由 scripts/demo/assets 同步）。
-     运行时按当前站点前缀拼绝对路径：GitHub Pages 得 /xfwm/demo，Cloudflare Pages 得 /demo，
+     运行时按当前站点前缀拼绝对路径：GitHub Pages 得 /itxinfei-takeout/demo，Cloudflare Pages 得 /demo，
      两种部署都不用跳转即可命中静态图。 */
   var ASSET_BASE = (function () {
     var p = (win.location && win.location.pathname) || '';

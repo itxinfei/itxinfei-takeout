@@ -12,7 +12,7 @@
   var page = M.page;
   var reg = M.register;
 
-  /* 菜品图与点餐端共用 docs/demo/assets/img，按站点前缀拼绝对路径（GH → /xfwm/demo，CF → /demo） */
+  /* 菜品图与点餐端共用 docs/demo/assets/img，按站点前缀拼绝对路径（GH → /itxinfei-takeout/demo，CF → /demo） */
   var ASSET_BASE = (function () {
     var p = (win.location && win.location.pathname) || '';
     var i = p.indexOf('/demo/');

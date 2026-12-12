@@ -1,4 +1,4 @@
-# Xinfei Takeaway (xfwm)
+# Xinfei Takeaway (itxinfei-takeout)
 
 [中文](README.md) · English
 

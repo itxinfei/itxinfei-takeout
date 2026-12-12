@@ -286,7 +286,7 @@
     }
     return out;
   }
-  /* 页面请求路径被站点前缀污染时（…/xfwm/demo/rider/page），这里一并兜住 */
+  /* 页面请求路径被站点前缀污染时（…/itxinfei-takeout/demo/rider/page），这里一并兜住 */
   reg('get', /rider\/page$/, function (ctx) { return ok(page(riderRows(), ctx.query)); });
   reg('get', /rider\/list$/, function () { return ok(riderRows()); });
 

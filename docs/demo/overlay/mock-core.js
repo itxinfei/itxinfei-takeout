@@ -321,7 +321,7 @@
   M.avatar = function (name, idx) {
     var p = (win.location && win.location.pathname) || '';
     var i = p.indexOf('/demo/');
-    var base = i >= 0 ? p.slice(0, i) : '/xfwm';
+    var base = i >= 0 ? p.slice(0, i) : '/itxinfei-takeout';
     return base + '/demo/assets/img/avatars/av' + ((Number(idx) || 0) % 8 + 1) + '.svg';
   };
 })(window);

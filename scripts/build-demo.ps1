@@ -5,7 +5,7 @@
 
 [CmdletBinding()]
 param(
-  [string]$BasePath = '/xfwm',
+  [string]$BasePath = '/itxinfei-takeout',
   [string]$OutDir
 )
 
@@ -78,7 +78,7 @@ if (Test-Path $vantSrc) {
 
 # ---------- 2. 重写站内路径 ----------
 # 先处理跨目录的 ../backend/ 这类相对写法，再处理 /backend/ 绝对写法。
-# 顺序不能反：../backend/ 里含 /backend/，先替绝对会拼出 ../xfwm 这种坏路径。
+# 顺序不能反：../backend/ 里含 /backend/，先替绝对会拼出 ../itxinfei-takeout 这种坏路径。
 $relativeMaps = @(
   @('(?:\../)+backend/', "$BasePath/demo/admin/"),
   @('(?:\../)+front/',   "$BasePath/demo/app/"),
@@ -101,7 +101,7 @@ function Guard-Api($text) {
   $t = [regex]::Replace($t,    "(?i)(url\s*:\s*['""])/front/",   '${1}@@API_F@@')
   $t = [regex]::Replace($t,    "(?i)(url\s*:\s*['""])/rider/",   '${1}@@API_R@@')
   $t = [regex]::Replace($t,    "(?i)(url\s*:\s*['""])/shared/",  '${1}@@API_S@@')
-  # 骑手端接口写成 $axios.get('/api/rider/me')，里面的 /rider/ 会被站点路径规则误伤成 /api/xfwm/demo/rider/me
+  # 骑手端接口写成 $axios.get('/api/rider/me')，里面的 /rider/ 会被站点路径规则误伤成 /api/itxinfei-takeout/demo/rider/me
   $t = [regex]::Replace($t, "(['""])/api/rider/", '${1}@@API_AR@@')
   return $t
 }
@@ -109,7 +109,7 @@ function Restore-Api($text) {
   return $text.Replace('@@API_B@@', '/backend/').Replace('@@API_F@@', '/front/').Replace('@@API_R@@', '/rider/').Replace('@@API_S@@', '/shared/').Replace('@@API_AR@@', '/api/rider/')
 }
 # 站点路径改写会把接口里的同名片段一起改，例如 '/api/rider-evaluation/rider/3021/stats'
-# 会被改成 '/api/rider-evaluation/xfwm/demo/rider/3021/stats'，这里统一反解回 /api/ 原始形态
+# 会被改成 '/api/rider-evaluation/itxinfei-takeout/demo/rider/3021/stats'，这里统一反解回 /api/ 原始形态
 function Fix-ApiPath($text, $base) {
   if (-not $base) { $base = '' }
   $mb = [regex]::Escape("$base/demo")
@@ -135,7 +135,7 @@ Get-ChildItem $OutDir -Recurse -File | Where-Object { $textExts -contains $_.Ext
   $c = Restore-Api $c
   # 演示站改用 Vue 生产构建：588KB → 167KB，解析与执行都更快，功能一致（仅少开发期警告）
   $c = $c.Replace("$BasePath/demo/admin/plugins/vue3/vue.global.js", "$BasePath/demo/admin/plugins/vue3/vue.global.prod.js")
-  # 兜底：历史写法可能残留 /xfwm/demo../../shared/ 这类拼接坏路径，统一压平
+  # 兜底：历史写法可能残留 /itxinfei-takeout/demo../../shared/ 这类拼接坏路径，统一压平
   $badRel = [regex]::Escape("$BasePath/demo") + '\.\./\.\./'
   $c = [regex]::Replace($c, $badRel, "$BasePath/demo")
   if ($c -ne $orig) {

@@ -25,28 +25,28 @@
 </p>
 
 <p>
-<a href="https://itxinfei-xfwm.pages.dev/xfwm/"><img src="docs/badges/shield-39.svg" alt="项目官网"></a>&nbsp;
-<a href="https://gitee.com/itxinfei/xfwm"><img src="docs/badges/shield-40.svg" alt="Gitee 仓库"></a>&nbsp;
-<a href="https://gitee.com/itxinfei/xfwm"><img src="docs/badges/shield-41.svg" alt="立即 Star"></a>&nbsp;
+<a href="https://itxinfei-xfwm.pages.dev/itxinfei-takeout/"><img src="docs/badges/shield-39.svg" alt="项目官网"></a>&nbsp;
+<a href="https://gitee.com/itxinfei/takeout"><img src="docs/badges/shield-40.svg" alt="Gitee 仓库"></a>&nbsp;
+<a href="https://gitee.com/itxinfei/takeout"><img src="docs/badges/shield-41.svg" alt="立即 Star"></a>&nbsp;
 <a href="https://github.com/itxinfei/itxinfei-takeout"><img src="docs/badges/shield-github.svg" alt="GitHub 镜像"></a>
 </p>
 
 <p align="center">
   <b>GitHub Pages</b>　
-  <a href="https://itxinfei.github.io/xfwm/"><b>🌐 官网</b></a> ·
-  <a href="https://itxinfei.github.io/xfwm/demo/admin/"><b>🖥 后台演示</b></a> ·
-  <a href="https://itxinfei.github.io/xfwm/demo/app/"><b>📱 点餐端 H5</b></a> ·
-  <a href="https://itxinfei.github.io/xfwm/demo/rider/login"><b>🛵 骑手端</b></a> ·
-  <a href="https://itxinfei.github.io/xfwm/demo/miniapp/"><b>🧩 微信点餐演示</b></a>
+  <a href="https://itxinfei.github.io/itxinfei-takeout/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-takeout/demo/admin/"><b>🖥 后台演示</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-takeout/demo/app/"><b>📱 点餐端 H5</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-takeout/demo/rider/login"><b>🛵 骑手端</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-takeout/demo/miniapp/"><b>🧩 微信点餐演示</b></a>
 </p>
 
 <p align="center">
   <b>Cloudflare</b>　
-  <a href="https://itxinfei-xfwm.pages.dev/xfwm/"><b>🌐 官网</b></a> ·
-  <a href="https://itxinfei-xfwm.pages.dev/xfwm/demo/admin/"><b>🖥 后台演示</b></a> ·
-  <a href="https://itxinfei-xfwm.pages.dev/xfwm/demo/app/"><b>📱 点餐端 H5</b></a> ·
-  <a href="https://itxinfei-xfwm.pages.dev/xfwm/demo/rider/login"><b>🛵 骑手端</b></a> ·
-  <a href="https://itxinfei-xfwm.pages.dev/xfwm/demo/miniapp/"><b>🧩 微信点餐演示</b></a>
+  <a href="https://itxinfei-xfwm.pages.dev/itxinfei-takeout/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei-xfwm.pages.dev/itxinfei-takeout/demo/admin/"><b>🖥 后台演示</b></a> ·
+  <a href="https://itxinfei-xfwm.pages.dev/itxinfei-takeout/demo/app/"><b>📱 点餐端 H5</b></a> ·
+  <a href="https://itxinfei-xfwm.pages.dev/itxinfei-takeout/demo/rider/login"><b>🛵 骑手端</b></a> ·
+  <a href="https://itxinfei-xfwm.pages.dev/itxinfei-takeout/demo/miniapp/"><b>🧩 微信点餐演示</b></a>
 </p>
 
 <sub>
@@ -276,7 +276,7 @@ Session + HttpOnly Cookie 鉴权（HttpSession 落 Redis，多副本共享登录
 
 ```bash
 # 1. 克隆项目
-git clone https://gitee.com/itxinfei/xfwm.git
+git clone https://gitee.com/itxinfei/takeout.git
 cd xinfei
 
 # 2. 创建数据库（务必指定 utf8mb4，否则中文数据乱码）
@@ -587,9 +587,9 @@ mvn clean compile
 
 <br>
 
-仓库：[gitee.com/itxinfei/xfwm](https://gitee.com/itxinfei/xfwm)　·　[github.com/itxinfei/itxinfei-takeout](https://github.com/itxinfei/itxinfei-takeout)<br>
-官网：[itxinfei.github.io/xfwm](https://itxinfei.github.io/xfwm/)　·　[itxinfei-xfwm.pages.dev/xfwm](https://itxinfei-xfwm.pages.dev/xfwm/)<br>
-API 文档：[GitHub Pages](https://itxinfei.github.io/xfwm/api.html)　·　[Cloudflare](https://itxinfei-xfwm.pages.dev/xfwm/api.html)　·　文档站：[GitHub Pages](https://itxinfei.github.io/xfwm/doc.html)　·　[Cloudflare](https://itxinfei-xfwm.pages.dev/xfwm/doc.html)
+仓库：[gitee.com/itxinfei/takeout](https://gitee.com/itxinfei/takeout)　·　[github.com/itxinfei/itxinfei-takeout](https://github.com/itxinfei/itxinfei-takeout)<br>
+官网：[itxinfei.github.io/itxinfei-takeout](https://itxinfei.github.io/itxinfei-takeout/)　·　[itxinfei-xfwm.pages.dev/itxinfei-takeout](https://itxinfei-xfwm.pages.dev/itxinfei-takeout/)<br>
+API 文档：[GitHub Pages](https://itxinfei.github.io/itxinfei-takeout/api.html)　·　[Cloudflare](https://itxinfei-xfwm.pages.dev/itxinfei-takeout/api.html)　·　文档站：[GitHub Pages](https://itxinfei.github.io/itxinfei-takeout/doc.html)　·　[Cloudflare](https://itxinfei-xfwm.pages.dev/itxinfei-takeout/doc.html)
 
 </td>
 </tr>
@@ -599,7 +599,7 @@ API 文档：[GitHub Pages](https://itxinfei.github.io/xfwm/api.html)　·　[Cl
 
 ### 如果这个项目对你有帮助，欢迎点个 Star
 
-<a href="https://gitee.com/itxinfei/xfwm"><img src="docs/badges/shield-41.svg" alt="Star"></a>
+<a href="https://gitee.com/itxinfei/takeout"><img src="docs/badges/shield-41.svg" alt="Star"></a>
 
 <br>
 

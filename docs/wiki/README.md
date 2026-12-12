@@ -1,6 +1,6 @@
 # 心飞外卖 Wiki
 
-正式文档在仓库 `docs/` 目录和项目官网（[Cloudflare](https://itxinfei-xfwm.pages.dev/xfwm/) · [GitHub Pages](https://itxinfei.github.io/xfwm/)）里，Wiki 这里放的是**上手和落地时最容易卡住的那部分**，按顺序读最省事。
+正式文档在仓库 `docs/` 目录和项目官网（[Cloudflare](https://itxinfei-xfwm.pages.dev/itxinfei-takeout/) · [GitHub Pages](https://itxinfei.github.io/itxinfei-takeout/)）里，Wiki 这里放的是**上手和落地时最容易卡住的那部分**，按顺序读最省事。
 
 | 页面 | 什么时候看 |
 |---|---|
@@ -10,11 +10,11 @@
 
 其它常用入口：
 
-- [发行版下载](https://gitee.com/itxinfei/xfwm/releases) — 部署工具包 + 版本说明
-- [项目官网 · Cloudflare](https://itxinfei-xfwm.pages.dev/xfwm/)
-- [项目官网 · GitHub Pages](https://itxinfei.github.io/xfwm/)
-- [API 文档](https://itxinfei-xfwm.pages.dev/xfwm/api.html) — 按模块分组的接口清单
-- [项目总览 / 架构设计 / 数据模型](https://itxinfei-xfwm.pages.dev/xfwm/doc.html?p=项目总览.md) — 文档站
+- [发行版下载](https://gitee.com/itxinfei/takeout/releases) — 部署工具包 + 版本说明
+- [项目官网 · Cloudflare](https://itxinfei-xfwm.pages.dev/itxinfei-takeout/)
+- [项目官网 · GitHub Pages](https://itxinfei.github.io/itxinfei-takeout/)
+- [API 文档](https://itxinfei-xfwm.pages.dev/itxinfei-takeout/api.html) — 按模块分组的接口清单
+- [项目总览 / 架构设计 / 数据模型](https://itxinfei-xfwm.pages.dev/itxinfei-takeout/doc.html?p=项目总览.md) — 文档站
 - [常见问题](../README.md#十二常见问题) — README 十二章，报错先翻这里
 
 ---

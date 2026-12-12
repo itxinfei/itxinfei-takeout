@@ -84,13 +84,13 @@
         border: 0;
       }
     </style>
-  <script src="../assets/gate/demo-gate.js" data-demo-project="xfwm" data-demo-title="心飞外卖" data-demo-code="itxinfei" data-demo-qrcode="../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/itxinfei-takeout/demo/app/page/login.html"></script>
+  <script src="../assets/gate/demo-gate.js" data-demo-project="itxinfei-takeout" data-demo-title="心飞外卖" data-demo-code="itxinfei" data-demo-qrcode="../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/itxinfei-takeout/demo/app/page/login.html"></script>
 </head>
   <body>
 <!-- 演示登录门：未登录不展示页面内容（2026-12-04） -->
 <script>
 (function(){
-  var KEY='xfwm:app:authed', gate=document.getElementById('demo-login-gate');
+  var KEY='itxinfei-takeout:app:authed', gate=document.getElementById('demo-login-gate');
   function done(){ try{ if(gate&&gate.parentNode)gate.parentNode.removeChild(gate); document.body.classList.remove('demo-gate-locked'); }catch(e){} }
   try{ if(sessionStorage.getItem(KEY)==='1'){ done(); return; } }catch(e){}
   document.body.classList.add('demo-gate-locked');
