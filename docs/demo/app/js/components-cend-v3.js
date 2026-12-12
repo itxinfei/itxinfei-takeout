@@ -91,17 +91,17 @@
         } else if (history.length > 1) {
           history.go(-1);
         } else {
-          window.location.href = '/itxinfei-takeout/demo/app/index.html';
+          window.location.href = '/demo/app/index.html';
         }
         this.$emit('back');
       },
       onHome: function () {
-        window.location.href = '/itxinfei-takeout/demo/app/index.html';
+        window.location.href = '/demo/app/index.html';
         this.$emit('home');
       },
       onTabChange: function (active) {
         if (active === this.tabActive) return;
-        var urlMap = { 0: '/itxinfei-takeout/demo/app/index.html', 1: '/itxinfei-takeout/demo/app/page/order.html', 2: '/itxinfei-takeout/demo/app/page/user.html' };
+        var urlMap = { 0: '/demo/app/index.html', 1: '/demo/app/page/order.html', 2: '/demo/app/page/user.html' };
         var url = urlMap[active];
         if (url) {
           this.$emit('tab-change', active);

@@ -6,9 +6,9 @@
 
   function imgPathPlaceholder() {
     var p = (typeof location !== 'undefined' && location.pathname) ? location.pathname : '';
-    if (p.indexOf('/itxinfei-takeout/demo/admin/') === 0) return '/itxinfei-takeout/demo/admin/images/noImg.png';
-    if (p.indexOf('/itxinfei-takeout/demo/rider/') === 0) return '/itxinfei-takeout/demo/app/images/noImg.png'; // rider 暂无自有占位图，复用 front
-    return '/itxinfei-takeout/demo/app/images/noImg.png';
+    if (p.indexOf('/demo/admin/') === 0) return '/demo/admin/images/noImg.png';
+    if (p.indexOf('/demo/rider/') === 0) return '/demo/app/images/noImg.png'; // rider 暂无自有占位图，复用 front
+    return '/demo/app/images/noImg.png';
   }
 
   function imgPath(path) {

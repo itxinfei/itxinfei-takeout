@@ -1,7 +1,7 @@
 /**
  * 心飞外卖演示站 · AI 供应商配置补丁
  * 后台 ai/provider-config.html 调用 window.aiBackendApi，但页面未引入 api/ai.js（源码缺依赖），
- * 演示站用本补丁接上接口，路径与 src/main/resources/itxinfei-takeout/demo/admin/api/ai.js 保持一致。
+ * 演示站用本补丁接上接口，路径与 src/main/resources/demo/admin/api/ai.js 保持一致。
  */
 (function (win) {
   'use strict';

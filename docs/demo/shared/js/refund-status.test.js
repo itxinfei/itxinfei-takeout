@@ -1,4 +1,4 @@
-// refund-status 行为断言（node src/main/resources/itxinfei-takeout/demo/shared/js/refund-status.test.js）
+// refund-status 行为断言（node src/main/resources/demo/shared/js/refund-status.test.js）
 // 锁定三端退款状态字典，防止状态文案漂移与大小写漏配回归（对应修复计划 P0-5 / 9.3）。
 var assert = require('assert');
 var fs = require('fs');

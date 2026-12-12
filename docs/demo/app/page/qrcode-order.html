@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<script src="/itxinfei-takeout/demo/overlay/mock-core.js"></script>
-<script src="/itxinfei-takeout/demo/overlay/app-mock.js"></script>
+<script src="/demo/overlay/mock-core.js"></script>
+<script src="/demo/overlay/app-mock.js"></script>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <!-- 修改点(2026-09-17 UX)：移除 maximum-scale/user-scalable，恢复双指缩放（可访问性基本要求，全站其余页面均允许缩放） -->
@@ -10,17 +10,17 @@
   <title>扫码点餐 - 心飞外卖</title>
 
   <!-- 修改点(2026-09-17)：移除后端 Token 引用，改用前端 index.css 标准 Token -->
-  <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/remixicon/remixicon.css" />
+  <link rel="stylesheet" href="/demo/admin/plugins/remixicon/remixicon.css" />
   <!-- rem 布局基准：本页样式全部使用 rem，须由 base.js 在 375px 视口下设置 1rem=1px，
        漏引会导致整页按浏览器默认 16px 根字号放大、严重错位 -->
   <script src="./../js/base.js?v=20260930"></script>
   <script src="./../js/icon-fallback.js?v=20260917"></script>
   <script src="./../js/common.js?v=20260930b"></script>
-  <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/vant/index.css?v=3001001">
+  <link rel="stylesheet" href="/demo/admin/plugins/vant/index.css?v=3001001">
   <link rel="stylesheet" href="../styles/index.css?v=20260930b" />
   <link rel="stylesheet" href="../styles/skeleton.css?v=20260930" />
   <link rel="stylesheet" href="../styles/qrcode-order.css?v=20260930" />
-<script src="../../assets/gate/demo-gate.js" data-demo-project="itxinfei-takeout" data-demo-title="心飞外卖 · 用户端" data-demo-code="itxinfei" data-demo-qrcode="../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/itxinfei-takeout/demo/app/page/login.html"></script>
+<script src="../../assets/gate/demo-gate.js" data-demo-project="itxinfei-takeout" data-demo-title="心飞外卖 · 用户端" data-demo-code="itxinfei" data-demo-qrcode="../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/demo/app/page/login.html"></script>
 </head>
 <body>
   <div id="dine-app">
@@ -43,7 +43,7 @@
       <i class="ri-qr-scan-2-line invalid-icon" aria-hidden="true"></i>
       <p class="invalid-title">无效的桌台二维码</p>
       <p class="invalid-desc">请扫描餐桌上的二维码重新点餐</p>
-      <a class="invalid-btn" href="/itxinfei-takeout/demo/app/index.html">返回首页</a>
+      <a class="invalid-btn" href="/demo/app/index.html">返回首页</a>
     </div>
 
     <!-- 菜单主体（美团范式）：左侧固定窄分类竖栏 + 右侧菜品行列表 -->
@@ -196,12 +196,12 @@
     </cend-shell>
   </div>
 
-  <script src="/itxinfei-takeout/demo/admin/plugins/vue3/vue.global.prod.js"></script>
+  <script src="/demo/admin/plugins/vue3/vue.global.prod.js"></script>
   <!-- 本页 common.js 在 <head> 先于 vue.js 加载，故 Vue 就绪后在此补装模板辅助方法 -->
   <script>installXinfeiVueHelpers();</script>
-  <script src="/itxinfei-takeout/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
-  <script src="/itxinfei-takeout/demo/app/js/app-v3-vant.js?v=3001001"></script>
-  <script src="/itxinfei-takeout/demo/admin/plugins/axios/axios.min.js"></script>
+  <script src="/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
+  <script src="/demo/app/js/app-v3-vant.js?v=3001001"></script>
+  <script src="/demo/admin/plugins/axios/axios.min.js"></script>
 <script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
   <script src="../js/request.js?v=20260930"></script>
   <script src="../api/food.js?v=20260917"></script>
@@ -490,7 +490,7 @@
                   if (payRes && payRes.code === 1 && payRes.data && payRes.data.tradeNo) {
                     self.cart = []
                     self.clearCartForResume()
-                    window.location.replace('/itxinfei-takeout/demo/app/page/pay-cashier.html?orderId=' + created.id
+                    window.location.replace('/demo/app/page/pay-cashier.html?orderId=' + created.id
                       + '&channel=' + channel + '&tradeNo=' + encodeURIComponent(payRes.data.tradeNo))
                     return
                   }
@@ -525,7 +525,7 @@
         viewCreatedOrder: function() {
           if (!this.successOrderId) return
           window.requestAnimationFrame(function() {
-            window.location.replace('/itxinfei-takeout/demo/app/page/order-detail.html?id=' + this.successOrderId)
+            window.location.replace('/demo/app/page/order-detail.html?id=' + this.successOrderId)
           }.bind(this))
         },
         // 继续点餐：仅关闭成功弹窗留在本页
@@ -607,14 +607,14 @@
             title: '支付未完成',
             message: '订单已提交成功，您可稍后在订单列表中找到该订单继续支付。'
           }).then(function() {
-            window.location.replace('/itxinfei-takeout/demo/app/page/order.html')
+            window.location.replace('/demo/app/page/order.html')
           }).catch(function() {
-            window.location.replace('/itxinfei-takeout/demo/app/page/order.html')
+            window.location.replace('/demo/app/page/order.html')
           })
         }
       }
     })
   </script>
-<script src="/itxinfei-takeout/demo/overlay/watermark.js"></script>
+<script src="/demo/overlay/watermark.js"></script>
 </body>
 </html>

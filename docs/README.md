@@ -23,9 +23,9 @@
 
 | 入口 | Cloudflare Pages | GitHub Pages |
 |---|---|---|
-| 官网首页 | https://itxinfei-xfwm.pages.dev/itxinfei-takeout/ | https://itxinfei.github.io/itxinfei-takeout/ |
-| API 文档 | https://itxinfei-xfwm.pages.dev/itxinfei-takeout/api.html | https://itxinfei.github.io/itxinfei-takeout/api.html |
-| 文档站 | https://itxinfei-xfwm.pages.dev/itxinfei-takeout/doc.html | https://itxinfei.github.io/itxinfei-takeout/doc.html |
+| 官网首页 | https://itxinfei-takeout.pages.dev/ | https://itxinfei.github.io/itxinfei-takeout/ |
+| API 文档 | https://itxinfei-takeout.pages.dev/api.html | https://itxinfei.github.io/itxinfei-takeout/api.html |
+| 文档站 | https://itxinfei-takeout.pages.dev/doc.html | https://itxinfei.github.io/itxinfei-takeout/doc.html |
 
 文档站渲染的就是本目录下的 Markdown，两站读同一份源文件。
 

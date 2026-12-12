@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<script src="/itxinfei-takeout/demo/overlay/mock-core.js"></script>
-<script src="/itxinfei-takeout/demo/overlay/admin-mock.js"></script>
-<script src="/itxinfei-takeout/demo/overlay/admin-mock-a.js"></script>
-<script src="/itxinfei-takeout/demo/overlay/admin-mock-b.js"></script>
-<script src="/itxinfei-takeout/demo/overlay/admin-mock-c.js"></script>
-<script src="/itxinfei-takeout/demo/overlay/admin-kds-patch.js"></script>
-<script src="/itxinfei-takeout/demo/overlay/admin-ai-patch.js"></script>
+<script src="/demo/overlay/mock-core.js"></script>
+<script src="/demo/overlay/admin-mock.js"></script>
+<script src="/demo/overlay/admin-mock-a.js"></script>
+<script src="/demo/overlay/admin-mock-b.js"></script>
+<script src="/demo/overlay/admin-mock-c.js"></script>
+<script src="/demo/overlay/admin-kds-patch.js"></script>
+<script src="/demo/overlay/admin-ai-patch.js"></script>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -428,7 +428,7 @@
     .dish-pick-card .dish-price { color: var(--el-color-danger); font-weight: 600; }
     .dish-pick-card .dish-qty { display: flex; align-items: center; gap: 6px; margin-top: 6px; }
   </style>
-<script src="../../../assets/gate/demo-gate.js" data-demo-project="itxinfei-takeout" data-demo-title="心飞外卖" data-demo-code="itxinfei" data-demo-qrcode="../../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/itxinfei-takeout/demo/admin/page/login/login.html"></script>
+<script src="../../../assets/gate/demo-gate.js" data-demo-project="itxinfei-takeout" data-demo-title="心飞外卖" data-demo-code="itxinfei" data-demo-qrcode="../../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/demo/admin/page/login/login.html"></script>
 </head>
 <body>
   <!-- ====== 收银台主页面 ====== -->
@@ -1134,7 +1134,7 @@
             if (ordersRes.code === 1) {
               this.pendingOrders = ordersRes.data || []
               // 修改点（2026-09-15）：支持从桌台管理「结账/加菜」跳转自动选中订单
-              // 桌台页 window.open('/itxinfei-takeout/demo/admin/page/cashier/index.html?orderId=N')，此处按参数自动点选
+              // 桌台页 window.open('/demo/admin/page/cashier/index.html?orderId=N')，此处按参数自动点选
               const urlOrderId = new URLSearchParams(location.search).get('orderId')
               if (urlOrderId) {
                 const target = this.pendingOrders.find(function(o) { return String(o.id) === String(urlOrderId) })
@@ -1715,7 +1715,7 @@
       }
     })
   </script>
-<script src="/itxinfei-takeout/demo/overlay/watermark.js"></script>
+<script src="/demo/overlay/watermark.js"></script>
 </body>
 </html>
 

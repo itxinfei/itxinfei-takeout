@@ -2,15 +2,15 @@
 <html lang="zh-CN">
 <head>
   <script>try{if(!sessionStorage.getItem("riderId")){location.replace("login.html");}}catch(e){location.replace("login.html");}</script>
-<script src="/itxinfei-takeout/demo/overlay/mock-core.js"></script>
-<script src="/itxinfei-takeout/demo/overlay/rider-mock.js"></script>
+<script src="/demo/overlay/mock-core.js"></script>
+<script src="/demo/overlay/rider-mock.js"></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>我的收入</title>
-  <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/vant/index.css?v=3001001">
-  <link rel="stylesheet" href="/itxinfei-takeout/demo/shared/styles/tokens.css?v=20260930b">
-  <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/remixicon/remixicon.css">
-  <link rel="stylesheet" href="/itxinfei-takeout/demo/rider/css/rider.css?v=20260930e">
+  <link rel="stylesheet" href="/demo/admin/plugins/vant/index.css?v=3001001">
+  <link rel="stylesheet" href="/demo/shared/styles/tokens.css?v=20260930b">
+  <link rel="stylesheet" href="/demo/admin/plugins/remixicon/remixicon.css">
+  <link rel="stylesheet" href="/demo/rider/css/rider.css?v=20260930e">
   <style>
     /* 收入页专用样式（已迁移至设计令牌：修正孤儿令牌名与裸 hex，对比度达标） */
     .income-summary {
@@ -98,7 +98,7 @@
     .apply-title { font-size: 16px; font-weight: 600; color: var(--color-text-primary, #333333); margin-bottom: 12px; }
     .apply-actions { display: flex; gap: 12px; margin-top: 16px; }
   </style>
-<script src="../assets/gate/demo-gate.js" data-demo-project="itxinfei-takeout" data-demo-title="心飞外卖 · 骑手端" data-demo-code="itxinfei" data-demo-qrcode="../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/itxinfei-takeout/demo/rider/login.html"></script>
+<script src="../assets/gate/demo-gate.js" data-demo-project="itxinfei-takeout" data-demo-title="心飞外卖 · 骑手端" data-demo-code="itxinfei" data-demo-qrcode="../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/demo/rider/login.html"></script>
 </head>
 <body>
   <div id="app">
@@ -201,14 +201,14 @@
   </main>
   </div>
 
-  <script src="/itxinfei-takeout/demo/admin/plugins/vue3/vue.global.prod.js"></script>
-  <script src="/itxinfei-takeout/demo/admin/plugins/axios/axios.min.js"></script>
+  <script src="/demo/admin/plugins/vue3/vue.global.prod.js"></script>
+  <script src="/demo/admin/plugins/axios/axios.min.js"></script>
 <script>window.DemoMock&&DemoMock.installGlobal(window.axios,'rider');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('rider');</script>
-  <script src="/itxinfei-takeout/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
-  <script src="/itxinfei-takeout/demo/app/js/app-v3-vant.js?v=3001001"></script>
-  <script src="/itxinfei-takeout/demo/rider/js/request.js?v=20260930"></script>
-  <script src="/itxinfei-takeout/demo/rider/js/api.js"></script>
-  <script src="/itxinfei-takeout/demo/rider/js/util.js?v=20260930"></script>
+  <script src="/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
+  <script src="/demo/app/js/app-v3-vant.js?v=3001001"></script>
+  <script src="/demo/rider/js/request.js?v=20260930"></script>
+  <script src="/demo/rider/js/api.js"></script>
+  <script src="/demo/rider/js/util.js?v=20260930"></script>
   <script>
     createVantApp({
       data: function () {
@@ -304,7 +304,7 @@
       }
     }).mount('#app');
   </script>
-<script src="/itxinfei-takeout/demo/overlay/watermark.js"></script>
+<script src="/demo/overlay/watermark.js"></script>
 </body>
 </html>
 

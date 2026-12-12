@@ -1,4 +1,4 @@
-// 优惠券 API 模块（C端 /itxinfei-takeout/demo/app/coupon 系列）
+// 优惠券 API 模块（C端 /demo/app/coupon 系列）
 // 注意：函数名统一加 Front 后缀，避免与 member-center.js 同名函数（/api/member/coupon-* 系列）冲突
 
 // 获取下单可用优惠券列表

@@ -1,17 +1,17 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<script src="/itxinfei-takeout/demo/overlay/mock-core.js"></script>
-<script src="/itxinfei-takeout/demo/overlay/app-mock.js"></script>
+<script src="/demo/overlay/mock-core.js"></script>
+<script src="/demo/overlay/app-mock.js"></script>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>我的足迹 - 心飞外卖</title>
     <link rel="icon" href="./../images/favico.ico">
     <script src="./../js/base.js?v=20260930"></script>
-    <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/vant/index.css?v=3001001">
+    <link rel="stylesheet" href="/demo/admin/plugins/vant/index.css?v=3001001">
     <link rel="stylesheet" href="../styles/index.css?v=20260930b" />
-    <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/remixicon/remixicon.css" />
+    <link rel="stylesheet" href="/demo/admin/plugins/remixicon/remixicon.css" />
     <script src="../js/icon-fallback.js?v=20260917"></script>
     <style>
         /* 仅本页足迹卡片布局，不另建文件 */
@@ -26,7 +26,7 @@
         .bh-empty { text-align:center; color:var(--c-gray-5); padding:60px 0; font-size:13px; }
         .bh-empty i { font-size:40px; display:block; margin-bottom:10px; color:var(--c-gray-3); }
     </style>
-<script src="../../assets/gate/demo-gate.js" data-demo-project="itxinfei-takeout" data-demo-title="心飞外卖 · 用户端" data-demo-code="itxinfei" data-demo-qrcode="../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/itxinfei-takeout/demo/app/page/login.html"></script>
+<script src="../../assets/gate/demo-gate.js" data-demo-project="itxinfei-takeout" data-demo-title="心飞外卖 · 用户端" data-demo-code="itxinfei" data-demo-qrcode="../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/demo/app/page/login.html"></script>
 </head>
 <body>
     <div id="app" class="app">
@@ -49,11 +49,11 @@
         </cend-shell>
     </div>
 
-    <script src="/itxinfei-takeout/demo/admin/plugins/vue3/vue.global.prod.js"></script>
-    <script src="/itxinfei-takeout/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
-    <script src="/itxinfei-takeout/demo/app/js/app-v3-vant.js?v=3001001"></script>
+    <script src="/demo/admin/plugins/vue3/vue.global.prod.js"></script>
+    <script src="/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
+    <script src="/demo/app/js/app-v3-vant.js?v=3001001"></script>
     <script src="./../js/components-cend-v3.js?v=3001001"></script>
-    <script src="/itxinfei-takeout/demo/admin/plugins/axios/axios.min.js"></script>
+    <script src="/demo/admin/plugins/axios/axios.min.js"></script>
 <script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
     <script src="./../js/request.js?v=20260930"></script>
     <script src="./../api/recommend.js?v=20260929"></script>
@@ -93,11 +93,11 @@
                 },
                 toHome: function () {
                     // 无独立菜品详情页，回到首页可重新浏览/下单
-                    window.location.href = '/itxinfei-takeout/demo/app/index.html';
+                    window.location.href = '/demo/app/index.html';
                 }
             }
         });
     </script>
-<script src="/itxinfei-takeout/demo/overlay/watermark.js"></script>
+<script src="/demo/overlay/watermark.js"></script>
 </body>
 </html>

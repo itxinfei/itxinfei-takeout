@@ -2,16 +2,16 @@
 <html lang="zh-CN">
 <head>
   <script>try{if(!sessionStorage.getItem("riderId")){location.replace("login.html");}}catch(e){location.replace("login.html");}</script>
-<script src="/itxinfei-takeout/demo/overlay/mock-core.js"></script>
-<script src="/itxinfei-takeout/demo/overlay/rider-mock.js"></script>
+<script src="/demo/overlay/mock-core.js"></script>
+<script src="/demo/overlay/rider-mock.js"></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>骑手工作台</title>
-  <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/vant/index.css?v=3001001">
-  <link rel="stylesheet" href="/itxinfei-takeout/demo/shared/styles/tokens.css?v=20260930b">
-  <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/remixicon/remixicon.css">
-  <link rel="stylesheet" href="/itxinfei-takeout/demo/rider/css/rider.css?v=20260930e">
-<script src="../assets/gate/demo-gate.js" data-demo-project="itxinfei-takeout" data-demo-title="心飞外卖" data-demo-code="itxinfei" data-demo-qrcode="../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/itxinfei-takeout/demo/rider/login.html"></script>
+  <link rel="stylesheet" href="/demo/admin/plugins/vant/index.css?v=3001001">
+  <link rel="stylesheet" href="/demo/shared/styles/tokens.css?v=20260930b">
+  <link rel="stylesheet" href="/demo/admin/plugins/remixicon/remixicon.css">
+  <link rel="stylesheet" href="/demo/rider/css/rider.css?v=20260930e">
+<script src="../assets/gate/demo-gate.js" data-demo-project="itxinfei-takeout" data-demo-title="心飞外卖" data-demo-code="itxinfei" data-demo-qrcode="../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/demo/rider/login.html"></script>
 </head>
 <body>
   <div id="app">
@@ -84,15 +84,15 @@
   </main>
   </div>
 
-  <script src="/itxinfei-takeout/demo/admin/plugins/vue3/vue.global.prod.js"></script>
-  <script src="/itxinfei-takeout/demo/admin/plugins/axios/axios.min.js"></script>
+  <script src="/demo/admin/plugins/vue3/vue.global.prod.js"></script>
+  <script src="/demo/admin/plugins/axios/axios.min.js"></script>
 <script>window.DemoMock&&DemoMock.installGlobal(window.axios,'rider');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('rider');</script>
-  <script src="/itxinfei-takeout/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
-  <script src="/itxinfei-takeout/demo/app/js/app-v3-vant.js?v=3001001"></script>
-  <script src="/itxinfei-takeout/demo/rider/js/request.js?v=20260930"></script>
-  <script src="/itxinfei-takeout/demo/rider/js/api.js"></script>
-  <script src="/itxinfei-takeout/demo/rider/js/util.js?v=20260930"></script>
-  <script src="/itxinfei-takeout/demo/rider/js/location.js"></script>
+  <script src="/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
+  <script src="/demo/app/js/app-v3-vant.js?v=3001001"></script>
+  <script src="/demo/rider/js/request.js?v=20260930"></script>
+  <script src="/demo/rider/js/api.js"></script>
+  <script src="/demo/rider/js/util.js?v=20260930"></script>
+  <script src="/demo/rider/js/location.js"></script>
   <script>RiderLocation.start();</script>
   <script>
     createVantApp({
@@ -166,7 +166,7 @@
           this.loadList();
         },
         openDetail: function (t) {
-          window.location.href = '/itxinfei-takeout/demo/rider/detail.html?id=' + t.id;
+          window.location.href = '/demo/rider/detail.html?id=' + t.id;
         },
         onAccept: function (t) {
           var vm = this;
@@ -217,24 +217,24 @@
           vant.showConfirmDialog({ title: '提示', message: '确定退出登录吗？' }).then(function () {
             RiderApi.logout().catch(function () { /* 忽略 */ }).then(function () {
               try { sessionStorage.clear(); } catch (e) { /* 忽略 */ }
-              window.location.href = '/itxinfei-takeout/demo/rider/login.html';
+              window.location.href = '/demo/rider/login.html';
             });
           }).catch(function () { /* 取消 */ });
         },
         goHall: function () {
-          window.location.href = '/itxinfei-takeout/demo/rider/hall.html';
+          window.location.href = '/demo/rider/hall.html';
         },
         goIncome: function () {
-          window.location.href = '/itxinfei-takeout/demo/rider/income.html';
+          window.location.href = '/demo/rider/income.html';
         },
         goEvaluation: function () {
-          window.location.href = '/itxinfei-takeout/demo/rider/evaluation.html';
+          window.location.href = '/demo/rider/evaluation.html';
         },
         goException: function () {
-          window.location.href = '/itxinfei-takeout/demo/rider/exception.html';
+          window.location.href = '/demo/rider/exception.html';
         },
         goMessage: function () {
-          window.location.href = '/itxinfei-takeout/demo/rider/message.html';
+          window.location.href = '/demo/rider/message.html';
         },
         // 修改点(P0-4)：未读消息数（失败静默，不影响工作台）
         loadUnread: function () {
@@ -247,7 +247,7 @@
       }
     }).mount('#app');
   </script>
-<script src="/itxinfei-takeout/demo/overlay/watermark.js"></script>
+<script src="/demo/overlay/watermark.js"></script>
 </body>
 </html>
 

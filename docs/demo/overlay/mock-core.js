@@ -163,7 +163,7 @@
     var wrapped = function (input, init) {
       var url = typeof input === 'string' ? input : ((input && input.url) || '');
       var path = normalize(url);
-      if (path.indexOf('/itxinfei-takeout/demo/') === 0 || staticRe.test(path) || path.indexOf('./') === 0 || path.indexOf('../') === 0) {
+      if (path.indexOf('/demo/') === 0 || staticRe.test(path) || path.indexOf('./') === 0 || path.indexOf('../') === 0) {
         return orig.apply(win, arguments);
       }
       var method = String((init && init.method) || (input && input.method) || 'get').toLowerCase();
@@ -242,7 +242,7 @@
     DemoXHR.prototype.send = function (body) {
       var self = this;
       var path = normalize(this._url);
-      if (path.indexOf('/itxinfei-takeout/demo/') === 0 || staticRe.test(path)) {
+      if (path.indexOf('/demo/') === 0 || staticRe.test(path)) {
         return this._passThrough(body);
       }
       var route = find(this._method, path);

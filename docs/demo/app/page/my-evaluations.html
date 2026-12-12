@@ -1,22 +1,22 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<script src="/itxinfei-takeout/demo/overlay/mock-core.js"></script>
-<script src="/itxinfei-takeout/demo/overlay/app-mock.js"></script>
+<script src="/demo/overlay/mock-core.js"></script>
+<script src="/demo/overlay/app-mock.js"></script>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>我的评价 - 心飞外卖</title>
     <link rel="icon" href="./../images/favico.ico">
     <script src="./../js/base.js?v=20260930"></script>
-    <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/vant/index.css?v=3001001">
+    <link rel="stylesheet" href="/demo/admin/plugins/vant/index.css?v=3001001">
     <link rel="stylesheet" href="../styles/index.css?v=20260930b" />
     <link rel="stylesheet" href="../styles/skeleton.css?v=20260930" />
     <!-- 修改点：加载 RemixIcon 真字体（emoji 兜底改由 js/icon-fallback.js 按需注入） -->
-    <link rel="stylesheet" href="/itxinfei-takeout/demo/admin/plugins/remixicon/remixicon.css" />
+    <link rel="stylesheet" href="/demo/admin/plugins/remixicon/remixicon.css" />
     <script src="./../js/icon-fallback.js?v=20260917"></script>
     <link rel="stylesheet" href="./../styles/evaluation.css?v=20260930" />
-<script src="../../assets/gate/demo-gate.js" data-demo-project="itxinfei-takeout" data-demo-title="心飞外卖 · 用户端" data-demo-code="itxinfei" data-demo-qrcode="../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/itxinfei-takeout/demo/app/page/login.html"></script>
+<script src="../../assets/gate/demo-gate.js" data-demo-project="itxinfei-takeout" data-demo-title="心飞外卖 · 用户端" data-demo-code="itxinfei" data-demo-qrcode="../../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="/demo/app/page/login.html"></script>
 </head>
 <body>
     <div id="eval-app" class="app">
@@ -196,10 +196,10 @@
       </cend-shell>
     </div>
 
-    <script src="/itxinfei-takeout/demo/admin/plugins/vue3/vue.global.prod.js"></script>
-    <script src="/itxinfei-takeout/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
-    <script src="/itxinfei-takeout/demo/app/js/app-v3-vant.js?v=3001001"></script>
-    <script src="/itxinfei-takeout/demo/admin/plugins/axios/axios.min.js"></script>
+    <script src="/demo/admin/plugins/vue3/vue.global.prod.js"></script>
+    <script src="/demo/admin/plugins/vant/vant.min.js?v=3001001"></script>
+    <script src="/demo/app/js/app-v3-vant.js?v=3001001"></script>
+    <script src="/demo/admin/plugins/axios/axios.min.js"></script>
 <script>window.DemoMock&&DemoMock.installGlobal(window.axios,'app');window.DemoMock&&DemoMock.installFetch&&DemoMock.installFetch('app');</script>
     <script src="./../js/request.js?v=20260930"></script>
     <script src="./../js/common.js?v=20260930b"></script>
@@ -358,7 +358,7 @@
                                 confirmButtonText: '去评价',
                                 cancelButtonText: '留在本页'
                             }).then(function() {
-                                window.location.href = '/itxinfei-takeout/demo/app/page/order.html';
+                                window.location.href = '/demo/app/page/order.html';
                             }).catch(function() { /* 用户选择留在本页 */ });
                         } else {
                             vant.showFailToast((res && res.msg) || '删除失败');
@@ -477,13 +477,13 @@
                 goBack() {
                     // 深链直接进入无历史记录时 history.back() 无反应，兜底回首页
                     if (window.history.length > 1) { window.history.back() }
-                    else { window.location.href = '/itxinfei-takeout/demo/app/index.html' }
+                    else { window.location.href = '/demo/app/index.html' }
                 },
                 goHome() {
-                    window.location.href = '/itxinfei-takeout/demo/app/index.html'
+                    window.location.href = '/demo/app/index.html'
                 },
                 goToOrder() {
-                    window.location.href = '/itxinfei-takeout/demo/app/page/order.html'
+                    window.location.href = '/demo/app/page/order.html'
                 },
                 // 提取订单中可评价的纯菜品条目（后端按 dishId 校验，套餐不可评价）
                 // 评价去重 key：菜品保持 orderId_dishId 旧格式（兼容历史评价），
@@ -717,6 +717,6 @@
             }
         })
     </script>
-<script src="/itxinfei-takeout/demo/overlay/watermark.js"></script>
+<script src="/demo/overlay/watermark.js"></script>
 </body>
 </html>

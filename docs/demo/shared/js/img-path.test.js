@@ -1,4 +1,4 @@
-// img-path 行为断言（node src/main/resources/itxinfei-takeout/demo/shared/js/img-path.test.js）
+// img-path 行为断言（node src/main/resources/demo/shared/js/img-path.test.js）
 var assert = require('assert');
 var fs = require('fs');
 var path = require('path');
@@ -11,9 +11,9 @@ vm.runInContext(src, sandbox);
 var imgPath = sandbox.imgPath;
 
 // 1. 空值 → 占位图（node 无 location，回退 front 默认）
-assert.strictEqual(imgPath(''), '/itxinfei-takeout/demo/app/images/noImg.png');
-assert.strictEqual(imgPath(null), '/itxinfei-takeout/demo/app/images/noImg.png');
-assert.strictEqual(imgPath(undefined), '/itxinfei-takeout/demo/app/images/noImg.png');
+assert.strictEqual(imgPath(''), '/demo/app/images/noImg.png');
+assert.strictEqual(imgPath(null), '/demo/app/images/noImg.png');
+assert.strictEqual(imgPath(undefined), '/demo/app/images/noImg.png');
 
 // 2. 外链原样返回
 assert.strictEqual(imgPath('https://cdn.example.com/a.jpg'), 'https://cdn.example.com/a.jpg');
@@ -26,7 +26,7 @@ assert.strictEqual(
 );
 
 // 4. 站内绝对路径原样返回
-assert.strictEqual(imgPath('/itxinfei-takeout/demo/app/images/logo.png'), '/itxinfei-takeout/demo/app/images/logo.png');
+assert.strictEqual(imgPath('/demo/app/images/logo.png'), '/demo/app/images/logo.png');
 
 // 5. public 前缀 → 静态直出
 assert.strictEqual(

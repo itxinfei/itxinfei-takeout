@@ -1,5 +1,5 @@
 // 三端共享 imgPath（单一真源，幂等注入）：必须先于下方 mixin 装配
-document.write('<script src="/itxinfei-takeout/demo/shared/js/img-path.js?v=20260924"><\/script>');
+document.write('<script src="/demo/shared/js/img-path.js?v=20260924"><\/script>');
 
 // 读取 :root 上的 CSS 自定义属性值。JS 配置无法直接消费 CSS 变量的场景
 // （如 Vant Dialog 的 confirmButtonColor）用它取令牌，保持单一事实来源
@@ -10,7 +10,7 @@ function cssVar(name){
 // 跳登录页并携带回跳地址（当前路径含查询串），登录成功后由 login.html 跳回原页面，保留操作意图
 // 2026-09-26：去掉"先提示再延迟1.2s跳转"，未登录立即跳转（打开页面必须是登录态）
 function goLogin(){
-    window.location.replace('/itxinfei-takeout/demo/app/page/login.html?redirect='
+    window.location.replace('/demo/app/page/login.html?redirect='
         + encodeURIComponent(window.location.pathname + window.location.search));
 }
 
@@ -54,7 +54,7 @@ function imgFallback(e) {
     var el = e && e.target;
     if (!el || el.dataset.imgFallback) return;
     el.dataset.imgFallback = '1';
-    el.src = '/itxinfei-takeout/demo/app/images/noImg.png';
+    el.src = '/demo/app/images/noImg.png';
 }
 
 // 地址统一拼接：省/市/区去重（直辖市省市同名）+ 剥离 detail 中已自带的行政区划前缀。
@@ -250,7 +250,7 @@ function goBack() {
     if (history.length > 1) {
         history.go(-1);
     } else {
-        window.location.href = '/itxinfei-takeout/demo/app/index.html';
+        window.location.href = '/demo/app/index.html';
     }
 }
 
