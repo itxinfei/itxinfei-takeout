@@ -25,7 +25,7 @@
 </p>
 
 <p>
-<a href="https://itxinfei-xfwm.pages.dev/itxinfei-takeout/"><img src="docs/badges/shield-39.svg" alt="项目官网"></a>&nbsp;
+<a href="https://itxinfei-takeout.pages.dev/itxinfei-takeout/"><img src="docs/badges/shield-39.svg" alt="项目官网"></a>&nbsp;
 <a href="https://gitee.com/itxinfei/takeout"><img src="docs/badges/shield-40.svg" alt="Gitee 仓库"></a>&nbsp;
 <a href="https://gitee.com/itxinfei/takeout"><img src="docs/badges/shield-41.svg" alt="立即 Star"></a>&nbsp;
 <a href="https://github.com/itxinfei/itxinfei-takeout"><img src="docs/badges/shield-github.svg" alt="GitHub 镜像"></a>
@@ -42,11 +42,11 @@
 
 <p align="center">
   <b>Cloudflare</b>　
-  <a href="https://itxinfei-xfwm.pages.dev/itxinfei-takeout/"><b>🌐 官网</b></a> ·
-  <a href="https://itxinfei-xfwm.pages.dev/itxinfei-takeout/demo/admin/"><b>🖥 后台演示</b></a> ·
-  <a href="https://itxinfei-xfwm.pages.dev/itxinfei-takeout/demo/app/"><b>📱 点餐端 H5</b></a> ·
-  <a href="https://itxinfei-xfwm.pages.dev/itxinfei-takeout/demo/rider/login"><b>🛵 骑手端</b></a> ·
-  <a href="https://itxinfei-xfwm.pages.dev/itxinfei-takeout/demo/miniapp/"><b>🧩 微信点餐演示</b></a>
+  <a href="https://itxinfei-takeout.pages.dev/itxinfei-takeout/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei-takeout.pages.dev/itxinfei-takeout/demo/admin/"><b>🖥 后台演示</b></a> ·
+  <a href="https://itxinfei-takeout.pages.dev/itxinfei-takeout/demo/app/"><b>📱 点餐端 H5</b></a> ·
+  <a href="https://itxinfei-takeout.pages.dev/itxinfei-takeout/demo/rider/login"><b>🛵 骑手端</b></a> ·
+  <a href="https://itxinfei-takeout.pages.dev/itxinfei-takeout/demo/miniapp/"><b>🧩 微信点餐演示</b></a>
 </p>
 
 <sub>
@@ -588,8 +588,8 @@ mvn clean compile
 <br>
 
 仓库：[gitee.com/itxinfei/takeout](https://gitee.com/itxinfei/takeout)　·　[github.com/itxinfei/itxinfei-takeout](https://github.com/itxinfei/itxinfei-takeout)<br>
-官网：[itxinfei.github.io/itxinfei-takeout](https://itxinfei.github.io/itxinfei-takeout/)　·　[itxinfei-xfwm.pages.dev/itxinfei-takeout](https://itxinfei-xfwm.pages.dev/itxinfei-takeout/)<br>
-API 文档：[GitHub Pages](https://itxinfei.github.io/itxinfei-takeout/api.html)　·　[Cloudflare](https://itxinfei-xfwm.pages.dev/itxinfei-takeout/api.html)　·　文档站：[GitHub Pages](https://itxinfei.github.io/itxinfei-takeout/doc.html)　·　[Cloudflare](https://itxinfei-xfwm.pages.dev/itxinfei-takeout/doc.html)
+官网：[itxinfei.github.io/itxinfei-takeout](https://itxinfei.github.io/itxinfei-takeout/)　·　[itxinfei-takeout.pages.dev/itxinfei-takeout](https://itxinfei-takeout.pages.dev/itxinfei-takeout/)<br>
+API 文档：[GitHub Pages](https://itxinfei.github.io/itxinfei-takeout/api.html)　·　[Cloudflare](https://itxinfei-takeout.pages.dev/itxinfei-takeout/api.html)　·　文档站：[GitHub Pages](https://itxinfei.github.io/itxinfei-takeout/doc.html)　·　[Cloudflare](https://itxinfei-takeout.pages.dev/itxinfei-takeout/doc.html)
 
 </td>
 </tr>
