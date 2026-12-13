@@ -254,7 +254,7 @@ public class OpenApiConfig {
                         .version("1.0.0")
                         .contact(new Contact()
                                 .name("itxinfei")
-                                .email("747011882@qq.com")
+                                .email("itxinfei@gmail.com")
                                 .url("https://gitee.com/itxinfei"))
                         .license(new License()
                                 .name("Apache 2.0")
