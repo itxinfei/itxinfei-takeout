@@ -26,8 +26,8 @@
 
 <p>
 <a href="https://itxinfei-takeout.pages.dev/itxinfei-takeout/"><img src="docs/badges/shield-39.svg" alt="项目官网"></a>&nbsp;
-<a href="https://gitee.com/itxinfei/takeout"><img src="docs/badges/shield-40.svg" alt="Gitee 仓库"></a>&nbsp;
-<a href="https://gitee.com/itxinfei/takeout"><img src="docs/badges/shield-41.svg" alt="立即 Star"></a>&nbsp;
+<a href="https://gitee.com/itxinfei/itxinfei-takeout"><img src="docs/badges/shield-40.svg" alt="Gitee 仓库"></a>&nbsp;
+<a href="https://gitee.com/itxinfei/itxinfei-takeout"><img src="docs/badges/shield-41.svg" alt="立即 Star"></a>&nbsp;
 <a href="https://github.com/itxinfei/itxinfei-takeout"><img src="docs/badges/shield-github.svg" alt="GitHub 镜像"></a>
 </p>
 
@@ -276,7 +276,7 @@ Session + HttpOnly Cookie 鉴权（HttpSession 落 Redis，多副本共享登录
 
 ```bash
 # 1. 克隆项目
-git clone https://gitee.com/itxinfei/takeout.git
+git clone https://gitee.com/itxinfei/itxinfei-takeout.git
 cd xinfei
 
 # 2. 创建数据库（务必指定 utf8mb4，否则中文数据乱码）
@@ -587,7 +587,7 @@ mvn clean compile
 
 <br>
 
-仓库：[gitee.com/itxinfei/takeout](https://gitee.com/itxinfei/takeout)　·　[github.com/itxinfei/itxinfei-takeout](https://github.com/itxinfei/itxinfei-takeout)<br>
+仓库：[gitee.com/itxinfei/itxinfei-takeout](https://gitee.com/itxinfei/itxinfei-takeout)　·　[github.com/itxinfei/itxinfei-takeout](https://github.com/itxinfei/itxinfei-takeout)<br>
 官网：[itxinfei.github.io/itxinfei-takeout](https://itxinfei.github.io/itxinfei-takeout/)　·　[itxinfei-takeout.pages.dev/itxinfei-takeout](https://itxinfei-takeout.pages.dev/itxinfei-takeout/)<br>
 API 文档：[GitHub Pages](https://itxinfei.github.io/itxinfei-takeout/api.html)　·　[Cloudflare](https://itxinfei-takeout.pages.dev/itxinfei-takeout/api.html)　·　文档站：[GitHub Pages](https://itxinfei.github.io/itxinfei-takeout/doc.html)　·　[Cloudflare](https://itxinfei-takeout.pages.dev/itxinfei-takeout/doc.html)
 
@@ -599,7 +599,7 @@ API 文档：[GitHub Pages](https://itxinfei.github.io/itxinfei-takeout/api.html
 
 ### 如果这个项目对你有帮助，欢迎点个 Star
 
-<a href="https://gitee.com/itxinfei/takeout"><img src="docs/badges/shield-41.svg" alt="Star"></a>
+<a href="https://gitee.com/itxinfei/itxinfei-takeout"><img src="docs/badges/shield-41.svg" alt="Star"></a>
 
 <br>
 
