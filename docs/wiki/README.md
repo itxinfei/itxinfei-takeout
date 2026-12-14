@@ -10,7 +10,7 @@
 
 其它常用入口：
 
-- [发行版下载](https://gitee.com/itxinfei/takeout/releases) — 部署工具包 + 版本说明
+- [发行版下载](https://gitee.com/itxinfei/itxinfei-takeout/releases) — 部署工具包 + 版本说明
 - [项目官网 · Cloudflare](https://itxinfei-takeout.pages.dev/)
 - [项目官网 · GitHub Pages](https://itxinfei.github.io/itxinfei-takeout/)
 - [API 文档](https://itxinfei-takeout.pages.dev/api.html) — 按模块分组的接口清单
