@@ -1,50 +1,62 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>心飞外卖 · 在线演示</title>
+<meta name="description" content="心飞外卖 在线演示：外卖平台：后台管店铺与订单，用户端下单，小程序扫码点餐，骑手端抢单配送，四端串成一条线。 数据为本地虚构，不对接后端。">
+<meta name="robots" content="noindex,nofollow">
+<script src="./assets/gate/demo-gate.js" data-demo-project="itxinfei-takeout" data-demo-title="心飞外卖 · 在线演示" data-demo-code="itxinfei" data-demo-qrcode="./assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞"></script>
 <style>
-  :root { color-scheme: light; }
-  body { margin:0; padding:56px 24px 64px; font:15px/1.7 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; color:#1f2937; background:#f7f8fa; }
-  .wrap { max-width:880px; margin:0 auto; }
-  h1 { margin:0 0 8px; font-size:26px; letter-spacing:-.01em; }
-  p.lead { margin:0 0 32px; color:#6b7280; }
-  .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
-  a.card { display:block; padding:20px 22px; background:#fff; border:1px solid #e5e7eb; border-radius:10px; color:#1f2937; text-decoration:none; transition:border-color .15s, box-shadow .15s; }
-  a.card:hover { border-color:#ffc200; box-shadow:0 4px 14px rgba(15,23,42,.06); }
-  .card.is-off { opacity:.55; cursor:default; }
-  .kicker { display:block; font-size:12px; color:#9ca3af; letter-spacing:.04em; margin-bottom:6px; }
-  .title { display:block; font-size:17px; font-weight:600; }
-  .desc { display:block; margin-top:6px; font-size:13px; color:#6b7280; }
-  footer { margin-top:32px; font-size:12px; color:#9ca3af; }
-  @media (max-width:760px) { .grid { grid-template-columns:1fr; } }
+:root{--brand:#FF7A00;--ink:#0f172a;--muted:#5b6472;--line:rgb(15 23 42/10%);--bg:#f5f6f9}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.65 "PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:1080px;margin:0 auto;padding:56px 20px 72px}
+.head{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.glyph{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--brand);color:#fff;font-weight:700;font-size:13px;letter-spacing:.02em}
+h1{font-size:24px;margin:0}
+.sub{color:var(--muted);margin:6px 0 32px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(268px,1fr))}
+.card{display:flex;flex-direction:column;gap:8px;padding:22px 20px;border-radius:14px;background:#fff;border:1px solid var(--line);text-decoration:none;color:inherit;transition:transform .16s,border-color .16s}
+.card:hover{transform:translateY(-2px);border-color:var(--brand)}
+.card h2{font-size:17px;margin:0}
+.card p{margin:0;color:var(--muted);font-size:13px}
+.tag{align-self:flex-start;font-size:11px;letter-spacing:.08em;color:var(--brand);border:1px solid var(--brand);border-radius:999px;padding:2px 9px}
+.go{margin-top:6px;font-size:13px;font-weight:600;color:var(--brand)}
+.foot{margin-top:30px;font-size:12px;color:var(--muted)}
 </style>
-<script src="./assets/gate/demo-gate.js" data-demo-project="itxinfei-takeout" data-demo-title="心飞外卖" data-demo-code="itxinfei" data-demo-qrcode="./assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-scaffold="1"></script>
 </head>
-<body>
+<body data-demo-standalone="1">
 <div class="wrap">
-  <h1>心飞外卖 · 在线演示</h1>
-  <p class="lead">三端都已上线，跑的是静态页面 + 本地假数据，不连服务器。后台演示账号 admin / 123456；骑手端手机号 13800000000 / 123456。</p>
+  <div class="head"><div class="glyph">TKO</div><h1>心飞外卖 · 在线演示</h1></div>
+  <p class="sub">外卖平台：后台管店铺与订单，用户端下单，小程序扫码点餐，骑手端抢单配送，四端串成一条线。</p>
   <div class="grid">
-    <a class="card" href="/demo/admin/page/login/login.html">
-      <span class="kicker">ADMIN</span>
-      <span class="title">管理后台</span>
-      <span class="desc">订单、菜品、库存、会员、报表</span>
+    <a class="card" href="./admin/">
+      <span class="tag">平台侧</span>
+      <h2>管理后台</h2>
+      <p>订单、菜品、库存、会员与报表（admin / 123456）</p>
+      <span class="go">进入演示 →</span>
     </a>
-    <a class="card" href="/demo/app/index.html">
-      <span class="kicker">H5</span>
-      <span class="title">点餐端</span>
-      <span class="desc">门店首页、扫码点餐、订单与我的</span>
+    <a class="card" href="./app/">
+      <span class="tag">用户侧</span>
+      <h2>点餐端 H5</h2>
+      <p>门店首页、扫码点餐、订单与我的</p>
+      <span class="go">进入演示 →</span>
     </a>
-    <a class="card" href="/demo/rider/login.html">
-      <span class="kicker">H5 · RIDER</span>
-      <span class="title">骑手端</span>
-      <span class="desc">抢单大厅、配送进度、收入结算</span>
+    <a class="card" href="./miniapp/">
+      <span class="tag">堂食侧</span>
+      <h2>微信点餐</h2>
+      <p>扫码点单、加菜、结账与评价</p>
+      <span class="go">进入演示 →</span>
+    </a>
+    <a class="card" href="./rider/">
+      <span class="tag">配送侧</span>
+      <h2>骑手端</h2>
+      <p>抢单大厅、配送进度、收入结算（13800000000 / 123456）</p>
+      <span class="go">进入演示 →</span>
     </a>
   </div>
-  <footer>演示环境 · 心飞软件　数据全部虚构，与真实经营无关</footer>
+  <p class="foot">访问码 itxinfei · 账号 admin / 密码 123456 · 全部为模拟数据，不对接后端</p>
 </div>
-<script src="/demo/overlay/watermark.js"></script>
 </body>
 </html>
