@@ -1,5 +1,18 @@
 package com.itxinfei.takeout.module.payment.channel.real;
 
+import com.github.binarywang.wxpay.bean.notify.SignatureHeader;
+import com.github.binarywang.wxpay.bean.notify.WxPayNotifyV3Result;
+import com.github.binarywang.wxpay.v3.util.SignUtils;
+import com.github.binarywang.wxpay.bean.notify.WxPayRefundNotifyV3Result;
+import com.github.binarywang.wxpay.bean.request.WxPayRefundV3Request;
+import com.github.binarywang.wxpay.bean.request.WxPayUnifiedOrderV3Request;
+import com.github.binarywang.wxpay.bean.request.WxPayOrderQueryV3Request;
+import com.github.binarywang.wxpay.bean.result.WxPayOrderQueryV3Result;
+import com.github.binarywang.wxpay.bean.result.WxPayRefundQueryV3Result;
+import com.github.binarywang.wxpay.bean.result.WxPayRefundV3Result;
+import com.github.binarywang.wxpay.bean.result.WxPayUnifiedOrderV3Result;
+import com.github.binarywang.wxpay.bean.result.enums.TradeTypeEnum;
+import com.github.binarywang.wxpay.service.WxPayService;
 import com.itxinfei.takeout.module.payment.channel.PayRequest;
 import com.itxinfei.takeout.module.payment.channel.PayResponse;
 import com.itxinfei.takeout.module.payment.channel.PaymentChannel;
@@ -14,32 +27,22 @@ import com.itxinfei.takeout.module.payment.channel.notify.RefundNotifyResult;
 import com.itxinfei.takeout.module.payment.channel.sdk.WechatSdkClients;
 import com.itxinfei.takeout.module.payment.model.PaymentChannelConfig;
 import com.itxinfei.takeout.utils.QRCodeUtil;
-import com.wechat.pay.java.core.notification.NotificationConfig;
-import com.wechat.pay.java.core.notification.NotificationParser;
-import com.wechat.pay.java.core.notification.RequestParam;
-import com.wechat.pay.java.service.payments.model.Transaction;
-import com.wechat.pay.java.service.payments.nativepay.model.Amount;
-import com.wechat.pay.java.service.payments.nativepay.model.PrepayRequest;
-import com.wechat.pay.java.service.payments.nativepay.model.PrepayResponse;
-import com.wechat.pay.java.service.payments.nativepay.model.QueryOrderByIdRequest;
-import com.wechat.pay.java.service.payments.nativepay.model.QueryOrderByOutTradeNoRequest;
-import com.wechat.pay.java.service.refund.model.AmountReq;
-import com.wechat.pay.java.service.refund.model.CreateRequest;
-import com.wechat.pay.java.service.refund.model.QueryByOutRefundNoRequest;
-import com.wechat.pay.java.service.refund.model.Refund;
-import com.wechat.pay.java.service.refund.model.RefundNotification;
 import lombok.extern.slf4j.Slf4j;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.UUID;
 
 /**
- * 微信支付 APIv3 真实渠道。
+ * 微信支付 APIv3 真实渠道（WxJava 4.8.0）。
  * <p>
- * 通过 {@code WechatSdkBuilder} 构建的官方 SDK 客户端实现：
- * NATIVE 扫码下单（返回 code_url 并渲染为二维码）、H5 跳转下单、按商户单号查询、申请退款。
+ * 通过 {@code WechatSdkBuilder} 构建的 {@link WxPayService} 实现：
+ * NATIVE 扫码下单（返回 code_url 并渲染为二维码）、H5 跳转下单、JSAPI 小程序内支付、
+ * 按商户单号查询、申请退款、按退款单号查退款终态、支付/退款回调验签解析。
  * 实例由 {@code PaymentChannelFactory} 在非 mock 模式下按「租户 + 渠道」创建并缓存，
- * 故本身不是 Spring Bean，构造时注入复用的 SDK 客户端、配置与二维码工具。
+ * 故本身不是 Spring Bean，构造时注入复用的 SDK 服务、配置与二维码工具。
  * </p>
  *
  * @author xinfei
@@ -50,6 +53,7 @@ public class WechatV3PayChannel implements PaymentChannel, RealNotifyCapable, Re
 
     private static final String CURRENCY_CNY = "CNY";
     private static final String H5_TYPE_WAP = "Wap";
+    private static final String STATE_SUCCESS = "SUCCESS";
 
     private final WechatSdkClients clients;
     private final PaymentChannelConfig config;
@@ -60,6 +64,10 @@ public class WechatV3PayChannel implements PaymentChannel, RealNotifyCapable, Re
         this.clients = clients;
         this.config = config;
         this.qrCodeUtil = qrCodeUtil;
+    }
+
+    private WxPayService wxPayService() {
+        return clients.getWxPayService();
     }
 
     @Override
@@ -85,45 +93,45 @@ public class WechatV3PayChannel implements PaymentChannel, RealNotifyCapable, Re
     /**
      * JSAPI 小程序下单：返回 wx.requestPayment 调起五参（appId/timeStamp/nonceStr/package/signType/paySign）。
      * <p>openid 由控制器从当前登录用户档案取（PayRequest.openid），缺失直接失败；
-     * 调起签名由本项目按微信规范（SHA256withRSA，Config#createSigner）组装。</p>
+     * 调起签名由 {@code WechatSdkClients#getSigner}（SHA256withRSA）组装。</p>
      */
     private PayResponse createJsapiOrder(PayRequest request) {
         if (request.getOpenid() == null || request.getOpenid().isBlank()) {
             log.warn("[微信支付] JSAPI 下单缺少 openid tradeNo={}", request.getTradeNo());
             return payFail("当前账号未绑定微信，请先使用微信登录绑定后再支付");
         }
-        com.wechat.pay.java.service.payments.jsapi.model.PrepayRequest jsapiRequest =
-                new com.wechat.pay.java.service.payments.jsapi.model.PrepayRequest();
-        jsapiRequest.setAppid(config.getWxAppId());
-        jsapiRequest.setMchid(config.getWxMchId());
+        WxPayUnifiedOrderV3Request jsapiRequest = new WxPayUnifiedOrderV3Request();
         jsapiRequest.setDescription(resolveDescription(request));
         jsapiRequest.setOutTradeNo(request.getTradeNo());
         jsapiRequest.setNotifyUrl(NotifyUrlRouter.withTenant(config.getPayNotifyUrl(), config.getTenantId()));
-        com.wechat.pay.java.service.payments.jsapi.model.Amount jsapiAmount =
-                new com.wechat.pay.java.service.payments.jsapi.model.Amount();
-        jsapiAmount.setTotal(toFen(request.getAmount()));
-        jsapiAmount.setCurrency(CURRENCY_CNY);
-        jsapiRequest.setAmount(jsapiAmount);
-        com.wechat.pay.java.service.payments.jsapi.model.Payer payer =
-                new com.wechat.pay.java.service.payments.jsapi.model.Payer();
+        jsapiRequest.setAmount(amountOf(request.getAmount()));
+        WxPayUnifiedOrderV3Request.Payer payer = new WxPayUnifiedOrderV3Request.Payer();
         payer.setOpenid(request.getOpenid());
         jsapiRequest.setPayer(payer);
 
-        // 本地 SDK（0.2.14）的 JsapiService 只提供 prepay 返回 prepay_id，
-        // wx.requestPayment 调起五参由本项目按微信规范（SHA256withRSA）自行签名组装
-        com.wechat.pay.java.service.payments.jsapi.model.PrepayResponse prepayResponse =
-                clients.getJsapiService().prepay(jsapiRequest);
-        String packageVal = "prepay_id=" + prepayResponse.getPrepayId();
+        WxPayUnifiedOrderV3Result jsapiResponse;
+        try {
+            jsapiResponse = wxPayService().createOrderV3(TradeTypeEnum.JSAPI, jsapiRequest);
+        } catch (com.github.binarywang.wxpay.exception.WxPayException e) {
+            throw new RuntimeException("JSAPI 下单失败 tradeNo=" + request.getTradeNo(), e);
+        }
+        String prepayId = jsapiResponse.getPrepayId();
+        String packageVal = "prepay_id=" + prepayId;
 
         String appId = config.getWxAppId();
         String timeStamp = String.valueOf(System.currentTimeMillis() / 1000);
-        String nonceStr = java.util.UUID.randomUUID().toString().replace("-", "");
+        String nonceStr = UUID.randomUUID().toString().replace("-", "");
         // 签名串：appId\n timeStamp\n nonceStr\n package\n（微信支付 JSAPI 调起签名规范）
         String message = appId + "\n" + timeStamp + "\n" + nonceStr + "\n" + packageVal + "\n";
-        String paySign = clients.getConfig().createSigner().sign(message).getSign();
+        String paySign;
+        try {
+            paySign = SignUtils.sign(message, wxPayService().getConfig().getPrivateKey());
+        } catch (Exception e) {
+            throw new RuntimeException("JSAPI 调起签名失败 tradeNo=" + request.getTradeNo(), e);
+        }
 
         // 字段名对齐 wx.requestPayment 入参
-        java.util.Map<String, String> params = new java.util.HashMap<>();
+        Map<String, String> params = new HashMap<>();
         params.put("appId", appId);
         params.put("timeStamp", timeStamp);
         params.put("nonceStr", nonceStr);
@@ -141,19 +149,19 @@ public class WechatV3PayChannel implements PaymentChannel, RealNotifyCapable, Re
      * NATIVE 扫码下单：返回 code_url，并渲染为 PNG 二维码 Data URI。
      */
     private PayResponse createNativeOrder(PayRequest request) {
-        PrepayRequest prepayRequest = new PrepayRequest();
-        prepayRequest.setAppid(config.getWxAppId());
-        prepayRequest.setMchid(config.getWxMchId());
+        WxPayUnifiedOrderV3Request prepayRequest = new WxPayUnifiedOrderV3Request();
         prepayRequest.setDescription(resolveDescription(request));
         prepayRequest.setOutTradeNo(request.getTradeNo());
         prepayRequest.setNotifyUrl(NotifyUrlRouter.withTenant(config.getPayNotifyUrl(), config.getTenantId()));
-        Amount amount = new Amount();
-        amount.setTotal(toFen(request.getAmount()));
-        amount.setCurrency(CURRENCY_CNY);
-        prepayRequest.setAmount(amount);
+        prepayRequest.setAmount(amountOf(request.getAmount()));
 
-        PrepayResponse prepayResponse = clients.getNativePayService().prepay(prepayRequest);
-        String codeUrl = prepayResponse.getCodeUrl();
+        WxPayUnifiedOrderV3Result nativeResponse;
+        try {
+            nativeResponse = wxPayService().createOrderV3(TradeTypeEnum.NATIVE, prepayRequest);
+        } catch (com.github.binarywang.wxpay.exception.WxPayException e) {
+            throw new RuntimeException("NATIVE 下单失败 tradeNo=" + request.getTradeNo(), e);
+        }
+        String codeUrl = nativeResponse.getCodeUrl();
 
         PayResponse response = successResponse("NATIVE");
         response.setPayUrl(codeUrl);
@@ -166,32 +174,26 @@ public class WechatV3PayChannel implements PaymentChannel, RealNotifyCapable, Re
      * H5 跳转下单：返回 h5_url，前端直接 location.href 拉起微信客户端。
      */
     private PayResponse createH5Order(PayRequest request) {
-        com.wechat.pay.java.service.payments.h5.model.PrepayRequest h5Request =
-                new com.wechat.pay.java.service.payments.h5.model.PrepayRequest();
-        h5Request.setAppid(config.getWxAppId());
-        h5Request.setMchid(config.getWxMchId());
+        WxPayUnifiedOrderV3Request h5Request = new WxPayUnifiedOrderV3Request();
         h5Request.setDescription(resolveDescription(request));
         h5Request.setOutTradeNo(request.getTradeNo());
         h5Request.setNotifyUrl(NotifyUrlRouter.withTenant(config.getPayNotifyUrl(), config.getTenantId()));
-
-        com.wechat.pay.java.service.payments.h5.model.Amount h5Amount =
-                new com.wechat.pay.java.service.payments.h5.model.Amount();
-        h5Amount.setTotal(toFen(request.getAmount()));
-        h5Amount.setCurrency(CURRENCY_CNY);
-        h5Request.setAmount(h5Amount);
+        h5Request.setAmount(amountOf(request.getAmount()));
 
         // H5 支付必须提供场景信息：用户终端 IP 与 H5 场景类型，否则微信拒绝下单
-        com.wechat.pay.java.service.payments.h5.model.SceneInfo sceneInfo =
-                new com.wechat.pay.java.service.payments.h5.model.SceneInfo();
+        WxPayUnifiedOrderV3Request.SceneInfo sceneInfo = new WxPayUnifiedOrderV3Request.SceneInfo();
         sceneInfo.setPayerClientIp(resolveClientIp(request));
-        com.wechat.pay.java.service.payments.h5.model.H5Info h5Info =
-                new com.wechat.pay.java.service.payments.h5.model.H5Info();
+        WxPayUnifiedOrderV3Request.H5Info h5Info = new WxPayUnifiedOrderV3Request.H5Info();
         h5Info.setType(H5_TYPE_WAP);
         sceneInfo.setH5Info(h5Info);
         h5Request.setSceneInfo(sceneInfo);
 
-        com.wechat.pay.java.service.payments.h5.model.PrepayResponse h5Response =
-                clients.getH5Service().prepay(h5Request);
+        WxPayUnifiedOrderV3Result h5Response;
+        try {
+            h5Response = wxPayService().createOrderV3(TradeTypeEnum.H5, h5Request);
+        } catch (com.github.binarywang.wxpay.exception.WxPayException e) {
+            throw new RuntimeException("H5 下单失败 tradeNo=" + request.getTradeNo(), e);
+        }
         String h5Url = h5Response.getH5Url();
 
         PayResponse response = successResponse("H5");
@@ -204,21 +206,20 @@ public class WechatV3PayChannel implements PaymentChannel, RealNotifyCapable, Re
     public PayResponse queryOrder(String tradeNo) {
         log.info("[微信支付] 查询订单 tradeNo={}", tradeNo);
         try {
-            QueryOrderByOutTradeNoRequest queryRequest = new QueryOrderByOutTradeNoRequest();
-            queryRequest.setMchid(config.getWxMchId());
+            WxPayOrderQueryV3Request queryRequest = new WxPayOrderQueryV3Request();
             queryRequest.setOutTradeNo(tradeNo);
-            Transaction transaction = clients.getNativePayService().queryOrderByOutTradeNo(queryRequest);
+            WxPayOrderQueryV3Result transaction = wxPayService().queryOrderV3(queryRequest);
 
             PayResponse response = new PayResponse();
-            Transaction.TradeStateEnum state = transaction.getTradeState();
-            response.setRawResponse(state == null ? null : state.name());
-            if (state == Transaction.TradeStateEnum.SUCCESS) {
+            String state = transaction.getTradeState();
+            response.setRawResponse(state);
+            if (STATE_SUCCESS.equals(state)) {
                 response.setSuccess(true);
                 response.setChannelTradeNo(transaction.getTransactionId());
             } else {
                 // 未支付/支付中/已关闭/已撤销/退款等均非成功，不触发支付成功回流
                 response.setSuccess(false);
-                response.setErrorMsg("微信订单当前状态: " + (state == null ? "UNKNOWN" : state.name()));
+                response.setErrorMsg("微信订单当前状态: " + (state == null ? "UNKNOWN" : state));
             }
             return response;
         } catch (Exception e) {
@@ -240,9 +241,9 @@ public class WechatV3PayChannel implements PaymentChannel, RealNotifyCapable, Re
         }
         try {
             // 微信退款金额模型的 total 为「原订单总金额」，按 transaction_id 反查得到
-            Long totalFen = queryTotalFen(request.getChannelTradeNo());
+            Long totalFen = queryTotalByTransactionId(request.getChannelTradeNo());
 
-            CreateRequest createRequest = new CreateRequest();
+            WxPayRefundV3Request createRequest = new WxPayRefundV3Request();
             createRequest.setTransactionId(request.getChannelTradeNo());
             createRequest.setOutRefundNo(request.getOutRequestNo());
             if (!isBlank(request.getReason())) {
@@ -254,15 +255,15 @@ public class WechatV3PayChannel implements PaymentChannel, RealNotifyCapable, Re
                 createRequest.setNotifyUrl(
                         NotifyUrlRouter.withTenant(config.getRefundNotifyUrl(), config.getTenantId()));
             }
-            AmountReq amountReq = new AmountReq();
-            amountReq.setRefund((long) toFen(request.getAmount()));
-            amountReq.setTotal(totalFen);
-            amountReq.setCurrency(CURRENCY_CNY);
-            createRequest.setAmount(amountReq);
+            WxPayRefundV3Request.Amount reqAmount = new WxPayRefundV3Request.Amount();
+            reqAmount.setRefund(toFen(request.getAmount()));
+            reqAmount.setTotal(totalFen.intValue());
+            reqAmount.setCurrency(CURRENCY_CNY);
+            createRequest.setAmount(reqAmount);
 
-            Refund refund = clients.getRefundService().create(createRequest);
-            String status = refund.getStatus() == null ? null : refund.getStatus().name();
-            if ("SUCCESS".equals(status)) {
+            WxPayRefundV3Result refund = wxPayService().refundV3(createRequest);
+            String status = refund.getStatus();
+            if (STATE_SUCCESS.equals(status)) {
                 response.setSuccess(true);
                 response.setRefundChannelTradeNo(refund.getRefundId());
             } else if ("PROCESSING".equals(status)) {
@@ -296,11 +297,9 @@ public class WechatV3PayChannel implements PaymentChannel, RealNotifyCapable, Re
         RefundNotifyResult result = new RefundNotifyResult();
         result.setOutRefundNo(outRefundNo);
         try {
-            QueryByOutRefundNoRequest request = new QueryByOutRefundNoRequest();
-            request.setOutRefundNo(outRefundNo);
-            Refund refund = clients.getRefundService().queryByOutRefundNo(request);
+            WxPayRefundQueryV3Result refund = wxPayService().refundQueryV3(outRefundNo);
             result.setSuccess(true);
-            result.setStatus(refund.getStatus() == null ? null : refund.getStatus().name());
+            result.setStatus(refund.getStatus());
             result.setRefundId(refund.getRefundId());
             return result;
         } catch (Exception e) {
@@ -314,12 +313,17 @@ public class WechatV3PayChannel implements PaymentChannel, RealNotifyCapable, Re
     /**
      * 按微信交易号反查原订单总金额（分）。
      */
-    private Long queryTotalFen(String transactionId) {
-        QueryOrderByIdRequest request = new QueryOrderByIdRequest();
-        request.setMchid(config.getWxMchId());
-        request.setTransactionId(transactionId);
-        Transaction transaction = clients.getNativePayService().queryOrderById(request);
-        if (transaction.getAmount() == null || transaction.getAmount().getTotal() == null) {
+    private Long queryTotalByTransactionId(String transactionId) {
+        WxPayOrderQueryV3Request queryRequest = new WxPayOrderQueryV3Request();
+        queryRequest.setTransactionId(transactionId);
+        WxPayOrderQueryV3Result transaction;
+        try {
+            transaction = wxPayService().queryOrderV3(queryRequest);
+        } catch (com.github.binarywang.wxpay.exception.WxPayException e) {
+            throw new RuntimeException("反查原订单失败 transactionId=" + transactionId, e);
+        }
+        if (transaction == null || transaction.getAmount() == null
+                || transaction.getAmount().getTotal() == null) {
             throw new IllegalStateException("反查原订单金额为空 transactionId=" + transactionId);
         }
         return transaction.getAmount().getTotal().longValue();
@@ -329,10 +333,9 @@ public class WechatV3PayChannel implements PaymentChannel, RealNotifyCapable, Re
     public NotifyResult parsePayment(NotifyRequest request) {
         NotifyResult result = new NotifyResult();
         try {
-            RequestParam requestParam = buildRequestParam(request);
-            NotificationParser parser =
-                    new NotificationParser((NotificationConfig) clients.getConfig());
-            Transaction transaction = parser.parse(requestParam, Transaction.class);
+            WxPayNotifyV3Result notify = wxPayService().parseOrderNotifyV3Result(
+                    request.getBody(), buildSignatureHeader(request));
+            WxPayNotifyV3Result.DecryptNotifyResult transaction = notify.getResult();
 
             result.setTradeNo(transaction.getOutTradeNo());
             result.setChannelTradeNo(transaction.getTransactionId());
@@ -341,7 +344,7 @@ public class WechatV3PayChannel implements PaymentChannel, RealNotifyCapable, Re
                 result.setAmount(new BigDecimal(totalFen)
                         .divide(new BigDecimal("100"), 2, RoundingMode.HALF_UP));
             }
-            if (transaction.getTradeState() == Transaction.TradeStateEnum.SUCCESS) {
+            if (STATE_SUCCESS.equals(transaction.getTradeState())) {
                 result.setSuccess(true);
             } else {
                 result.setSuccess(false);
@@ -360,16 +363,14 @@ public class WechatV3PayChannel implements PaymentChannel, RealNotifyCapable, Re
     public RefundNotifyResult parseRefund(NotifyRequest request) {
         RefundNotifyResult result = new RefundNotifyResult();
         try {
-            RequestParam requestParam = buildRequestParam(request);
-            NotificationParser parser =
-                    new NotificationParser((NotificationConfig) clients.getConfig());
-            RefundNotification notification = parser.parse(requestParam, RefundNotification.class);
+            WxPayRefundNotifyV3Result notification = wxPayService().parseRefundNotifyV3Result(
+                    request.getBody(), buildSignatureHeader(request));
+            WxPayRefundNotifyV3Result.DecryptNotifyResult refundResult = notification.getResult();
 
             result.setSuccess(true);
-            result.setOutRefundNo(notification.getOutRefundNo());
-            result.setRefundId(notification.getRefundId());
-            result.setStatus(notification.getRefundStatus() == null
-                    ? null : notification.getRefundStatus().name());
+            result.setOutRefundNo(refundResult.getOutRefundNo());
+            result.setRefundId(refundResult.getRefundId());
+            result.setStatus(refundResult.getRefundStatus());
         } catch (Exception e) {
             log.warn("[微信支付] 退款回调解析失败 err={}", errOf(e));
             result.setSuccess(false);
@@ -378,20 +379,26 @@ public class WechatV3PayChannel implements PaymentChannel, RealNotifyCapable, Re
         return result;
     }
 
-    /** 组装微信回调验签所需的头与 body 参数。 */
-    private RequestParam buildRequestParam(NotifyRequest request) {
-        return new RequestParam.Builder()
-                .serialNumber(request.header("Wechatpay-Serial"))
+    /** 组装微信回调验签所需的头（SignatureHeader）。 */
+    private SignatureHeader buildSignatureHeader(NotifyRequest request) {
+        return SignatureHeader.builder()
+                .serial(request.header("Wechatpay-Serial"))
                 .nonce(request.header("Wechatpay-Nonce"))
                 .signature(request.header("Wechatpay-Signature"))
-                .timestamp(request.header("Wechatpay-TimeStamp"))
-                .signType(request.header("Wechatpay-Signature-Type"))
-                .body(request.getBody())
+                .timeStamp(request.header("Wechatpay-TimeStamp"))
                 .build();
     }
 
+    /** 组装下单金额模型（元 → 分）。 */
+    private WxPayUnifiedOrderV3Request.Amount amountOf(BigDecimal yuan) {
+        WxPayUnifiedOrderV3Request.Amount amount = new WxPayUnifiedOrderV3Request.Amount();
+        amount.setTotal(toFen(yuan));
+        amount.setCurrency(CURRENCY_CNY);
+        return amount;
+    }
+
     /**
-     * 解析支付方式：仅 NATIVE / H5，默认 NATIVE（PC 也走扫码）。
+     * 解析支付方式：仅 NATIVE / H5 / JSAPI，默认 NATIVE（PC 也走扫码）。
      */
     private String resolvePayType(String payType) {
         if (payType != null && "H5".equalsIgnoreCase(payType.trim())) {

@@ -241,11 +241,11 @@
             <version>1.15.0</version>
         </dependency>
 
-        <!-- 微信支付官方 SDK（APIv3，支持 JDK 1.8+）：下单/查询/退款/回调验签与 AEAD 解密 -->
+        <!-- 微信支付 SDK：WxJava（部署手册 §2.1 定版 4.8.0，手动构建 WxPayService，不引 starter 自动配置） -->
         <dependency>
-            <groupId>com.github.wechatpay-apiv3</groupId>
-            <artifactId>wechatpay-java</artifactId>
-            <version>0.2.17</version>
+            <groupId>com.github.binarywang</groupId>
+            <artifactId>weixin-java-pay</artifactId>
+            <version>4.8.0</version>
         </dependency>
 
         <!-- 支付宝官方 SDK（RSA2，支持 JDK 1.6+）：电脑/手机网站/当面付/查询/退款/回调验签 -->

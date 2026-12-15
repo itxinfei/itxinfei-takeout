@@ -1,9 +1,10 @@
 package com.itxinfei.takeout.module.payment;
 
-import com.wechat.pay.java.core.cipher.SignatureResult;
-import com.wechat.pay.java.service.payments.jsapi.JsapiService;
-import com.wechat.pay.java.service.payments.jsapi.model.PrepayRequest;
-import com.wechat.pay.java.service.payments.jsapi.model.PrepayResponse;
+import com.github.binarywang.wxpay.bean.request.WxPayUnifiedOrderV3Request;
+import com.github.binarywang.wxpay.bean.result.WxPayUnifiedOrderV3Result;
+import com.github.binarywang.wxpay.bean.result.enums.TradeTypeEnum;
+import com.github.binarywang.wxpay.config.WxPayConfig;
+import com.github.binarywang.wxpay.service.WxPayService;
 import com.itxinfei.takeout.module.payment.channel.PayRequest;
 import com.itxinfei.takeout.module.payment.channel.PayResponse;
 import com.itxinfei.takeout.module.payment.channel.real.WechatV3PayChannel;
@@ -12,6 +13,10 @@ import com.itxinfei.takeout.module.payment.model.PaymentChannelConfig;
 import com.itxinfei.takeout.utils.QRCodeUtil;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+
+import java.math.BigDecimal;
+import java.security.KeyPair;
+import java.security.KeyPairGenerator;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
@@ -22,11 +27,11 @@ import static org.mockito.Mockito.when;
 
 /**
  * 微信 JSAPI（小程序）下单分支单元测试（miniapp 前置改造 5.3）。
- * <p>Mockito 模拟 SDK 客户端与签名器，验证：</p>
+ * <p>Mockito 模拟 {@link WxPayService} 与测试 RSA 私钥，验证：</p>
  * <ol>
  *   <li>openid 齐全：返回 wx.requestPayment 五参（appId/timeStamp/nonceStr/package/signType=RSA/paySign）；</li>
  *   <li>openid 缺失：fail-closed，不下发任何调起参数；</li>
- *   <li>payer.openid 正确透传给 SDK prepay 请求。</li>
+ *   <li>payer.openid 正确透传给 SDK prepay 请求（appid/mchid 由构建配置注入）。</li>
  * </ol>
  *
  * @author xinfei
@@ -38,27 +43,29 @@ class WechatJsapiChannelTest {
     private static final String PREPAY_ID = "wx201410272009395522657a690389285100";
 
     private WechatV3PayChannel channel;
-    private JsapiService jsapiService;
+    private WxPayService wxPayService;
 
-    private PrepayRequest capturedPrepay;
+    private WxPayUnifiedOrderV3Request capturedPrepay;
 
     @BeforeEach
-    void setUp() {
-        jsapiService = mock(JsapiService.class);
-        com.wechat.pay.java.core.Config wxConfig = mock(com.wechat.pay.java.core.Config.class);
-        com.wechat.pay.java.core.cipher.Signer signer = mock(com.wechat.pay.java.core.cipher.Signer.class);
-        when(signer.sign(any(String.class)))
-                .thenReturn(new SignatureResult("mock-pay-sign", "mock-serial-no"));
-        when(wxConfig.createSigner()).thenReturn(signer);
+    void setUp() throws Exception {
+        wxPayService = mock(WxPayService.class);
+        WxPayConfig wxConfig = mock(WxPayConfig.class);
+        KeyPairGenerator kpg = KeyPairGenerator.getInstance("RSA");
+        kpg.initialize(2048);
+        KeyPair keyPair = kpg.generateKeyPair();
+        when(wxConfig.getPrivateKey()).thenReturn(keyPair.getPrivate());
+        when(wxPayService.getConfig()).thenReturn(wxConfig);
+
         WechatSdkClients clients = mock(WechatSdkClients.class);
-        when(clients.getJsapiService()).thenReturn(jsapiService);
-        when(clients.getConfig()).thenReturn(wxConfig);
-        when(jsapiService.prepay(any(PrepayRequest.class))).thenAnswer(inv -> {
-            capturedPrepay = inv.getArgument(0);
-            PrepayResponse resp = new PrepayResponse();
-            resp.setPrepayId(PREPAY_ID);
-            return resp;
-        });
+        when(clients.getWxPayService()).thenReturn(wxPayService);
+        when(wxPayService.createOrderV3(org.mockito.ArgumentMatchers.eq(TradeTypeEnum.JSAPI), any(WxPayUnifiedOrderV3Request.class)))
+                .thenAnswer(inv -> {
+                    capturedPrepay = inv.getArgument(1);
+                    WxPayUnifiedOrderV3Result resp = new WxPayUnifiedOrderV3Result();
+                    resp.setPrepayId(PREPAY_ID);
+                    return resp;
+                });
 
         PaymentChannelConfig config = new PaymentChannelConfig();
         config.setWxAppId("wx-test-appid");
@@ -72,7 +79,7 @@ class WechatJsapiChannelTest {
     private PayRequest jsapiRequest(String openid) {
         PayRequest request = new PayRequest();
         request.setTradeNo("TRD20261022001");
-        request.setAmount(new java.math.BigDecimal("18.80"));
+        request.setAmount(new BigDecimal("18.80"));
         request.setSubject("心飞外卖-订单1");
         request.setPayType("JSAPI");
         request.setOpenid(openid);
@@ -89,12 +96,13 @@ class WechatJsapiChannelTest {
         assertEquals("wx-test-appid", response.getJsapiParams().get("appId"));
         assertEquals("prepay_id=" + PREPAY_ID, response.getJsapiParams().get("package"));
         assertEquals("RSA", response.getJsapiParams().get("signType"));
-        assertEquals("mock-pay-sign", response.getJsapiParams().get("paySign"));
+        // paySign 由真实 RSA 私钥签名（WxJava SignUtils），非空即通过
+        assertNotNull(response.getJsapiParams().get("paySign"));
+        assertTrue(response.getJsapiParams().get("paySign").length() > 0);
         assertNotNull(response.getJsapiParams().get("timeStamp"));
         assertNotNull(response.getJsapiParams().get("nonceStr"));
         // payer.openid 透传给微信下单请求
         assertEquals(OPENID, capturedPrepay.getPayer().getOpenid());
-        assertEquals("wx-test-appid", capturedPrepay.getAppid());
     }
 
     @Test
