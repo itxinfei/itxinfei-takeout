@@ -24,6 +24,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 @ActiveProfiles("test")
 @DirtiesContext(classMode = DirtiesContext.ClassMode.AFTER_CLASS)
 public class TenantControllerTest {
+private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(TenantControllerTest.class);
 
     @Autowired
     private MockMvc mockMvc;
@@ -61,7 +62,7 @@ public class TenantControllerTest {
                 .getContentAsString();
 
         // 打印响应用于调试
-        System.out.println("租户注册响应: " + response);
+        log.info("租户注册响应: {}", response);
 
         // 注册可能因为各种原因失败（验证码、数据库等），这里只验证接口可调用
         mockMvc.perform(post("/tenant/register")

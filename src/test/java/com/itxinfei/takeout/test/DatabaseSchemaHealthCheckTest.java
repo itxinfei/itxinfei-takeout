@@ -40,6 +40,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 @ActiveProfiles("test")
 @TestInstance(TestInstance.Lifecycle.PER_CLASS)
 public class DatabaseSchemaHealthCheckTest {
+private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(DatabaseSchemaHealthCheckTest.class);
 
     @Autowired
     private JdbcTemplate jdbcTemplate;
@@ -109,7 +110,7 @@ public class DatabaseSchemaHealthCheckTest {
                             + "AND column_name = ? AND non_unique = 0",
                     Integer.class, table, column);
             if (n == null || n == 0) {
-                System.out.println("[健康检查-告警] " + table + "." + column + " 上未发现唯一索引");
+                log.info("[健康检查-告警] {}", table + "." + column + " 上未发现唯一索引");
             }
         } catch (Exception ignored) {
             // 告警项不影响结论

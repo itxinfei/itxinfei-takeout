@@ -51,6 +51,7 @@ import java.util.regex.Pattern;
  * @since 2026-09-27
  */
 public class DbAuditProbe {
+private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(DbAuditProbe.class);
 
     private static final int MIN_ROWS = 10;
     private static final long DEV_TENANT = 1L;
@@ -131,7 +132,7 @@ public class DbAuditProbe {
 
     /** 同时输出到控制台与 UTF-8 报告文件 */
     private void say(String line) {
-        System.out.println(line);
+        log.info("{}", line);
         if (report != null) {
             report.println(line);
         }

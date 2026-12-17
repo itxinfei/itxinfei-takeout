@@ -20,6 +20,7 @@ import java.util.concurrent.atomic.AtomicLong;
 @SpringBootTest(classes = XinfeiApplication.class, webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
 @ActiveProfiles("test")
 public class ConcurrentLoadTest {
+private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(ConcurrentLoadTest.class);
 
     @LocalServerPort
     private int port;
@@ -60,7 +61,7 @@ public class ConcurrentLoadTest {
                 return "test-session-token";
             }
         } catch (Exception e) {
-            System.err.println("登录失败: " + e.getMessage());
+            log.info("登录失败: {}", e.getMessage());
         }
         return null;
     }
@@ -69,11 +70,11 @@ public class ConcurrentLoadTest {
     public void testConcurrentLoad() throws Exception {
         String baseUrl = "http://localhost:" + port;
 
-        System.out.println("\n========== 300用户并发负载测试开始 ==========");
-        System.out.println("并发用户数: " + CONCURRENCY);
-        System.out.println("总请求数: " + TOTAL_REQUESTS);
-        System.out.println("服务地址: " + baseUrl);
-        System.out.println("==========================================\n");
+        log.info("\n========== 300用户并发负载测试开始 ==========");
+        log.info("并发用户数: {}", CONCURRENCY);
+        log.info("总请求数: {}", TOTAL_REQUESTS);
+        log.info("服务地址: {}", baseUrl);
+        log.info("==========================================\n");
 
         ThreadPoolExecutor executor = new ThreadPoolExecutor(
                 CONCURRENCY, CONCURRENCY,
@@ -118,7 +119,7 @@ public class ConcurrentLoadTest {
                         successCount.incrementAndGet();
                     } else {
                         failCount.incrementAndGet();
-                        System.err.println("请求 " + requestId + " 返回状态: " + response.getStatusCode());
+                        log.info("请求 {} 返回状态: {}", requestId, response.getStatusCode());
                     }
 
                     totalResponseTime.addAndGet(responseTime);
@@ -126,7 +127,7 @@ public class ConcurrentLoadTest {
 
                 } catch (Exception e) {
                     failCount.incrementAndGet();
-                    System.err.println("请求 " + requestId + " 异常: " + e.getMessage());
+                    log.info("请求 {}", requestId + " 异常: " + e.getMessage());
                 } finally {
                     endLatch.countDown();
                 }
@@ -144,20 +145,20 @@ public class ConcurrentLoadTest {
     }
 
     private void printResults(long totalDurationMs, boolean completed) {
-        System.out.println("\n========== 测试结果 ==========");
-        System.out.println("总耗时: " + (totalDurationMs / 1000) + " 秒");
-        System.out.println("并发用户数: " + CONCURRENCY);
-        System.out.println("总请求数: " + TOTAL_REQUESTS);
-        System.out.println("成功请求数: " + successCount.get());
-        System.out.println("失败请求数: " + failCount.get());
-        System.out.println("成功率: " + String.format("%.2f%%",
+        log.info());
+        log.info("总耗时: {}", (totalDurationMs / 1000) + " 秒");
+        log.info("并发用户数: {}", CONCURRENCY);
+        log.info("总请求数: {}", TOTAL_REQUESTS);
+        log.info("成功请求数: {}", successCount.get());
+        log.info("失败请求数: {}", failCount.get());
+        log.info("成功率: " + String.format("%.2f%%",
                 (double) successCount.get() / TOTAL_REQUESTS * 100));
-        System.out.println("测试是否完成: " + (completed ? "是" : "否（超时）"));
+        log.info("测试是否完成: {}", (completed ? "是" : "否（超时）"));
 
         if (TOTAL_REQUESTS > 0) {
             double avgResponseTime = (double) totalResponseTime.get() / TOTAL_REQUESTS;
-            System.out.println("平均响应时间: " + String.format("%.2f ms", avgResponseTime));
-            System.out.println("吞吐量: " + String.format("%.2f req/s",
+            log.info("平均响应时间: {}", String.format("%.2f ms", avgResponseTime));
+            log.info("吞吐量: " + String.format("%.2f req/s",
                     (double) TOTAL_REQUESTS / (totalDurationMs / 1000.0)));
         }
 
@@ -167,15 +168,15 @@ public class ConcurrentLoadTest {
                     .sorted()
                     .toArray();
 
-            System.out.println("\n响应时间分布:");
-            System.out.println("  最小: " + times[0] + " ms");
-            System.out.println("  最大: " + times[times.length - 1] + " ms");
-            System.out.println("  P50:  " + times[times.length / 2] + " ms");
-            System.out.println("  P90:  " + times[(int) (times.length * 0.9)] + " ms");
-            System.out.println("  P95:  " + times[(int) (times.length * 0.95)] + " ms");
-            System.out.println("  P99:  " + times[(int) (times.length * 0.99)] + " ms");
+            log.info());
+            log.info("  最小: {}", times[0] + " ms");
+            log.info("  最大: {}", times[times.length - 1] + " ms");
+            log.info("  P50:  {}", times[times.length / 2] + " ms");
+            log.info("  P90:  {}", times[(int) (times.length * 0.9)] + " ms");
+            log.info("  P95:  {}", times[(int) (times.length * 0.95)] + " ms");
+            log.info("  P99:  {}", times[(int) (times.length * 0.99)] + " ms");
         }
 
-        System.out.println("\n================================\n");
+        log.info());
     }
 }
