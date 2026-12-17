@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/brand/banner.png" alt="心飞外卖 · Xinfei Takeout" width="100%">
+  <img src="docs/brand/banner.png" alt="心飞外卖 · ITXINFEI TAKEOUT" width="100%">
 </p>
 
 <div align="center">
@@ -54,6 +54,10 @@
 <br>
 <a href="#七快速开始">快速开始</a> · <a href="#八ai-配置">AI 配置</a> · <a href="#九测试">测试</a> · <a href="#十项目结构">项目结构</a> · <a href="#十二常见问题">常见问题</a>
 </sub>
+
+<p align="center"><b>简体中文</b> · <a href="README.en.md">English</a></p>
+
+<p align="center"><sub>演示站为静态 mock 数据，不对接真实后端；入口访问码 <code>itxinfei</code>（Cloudflare 与 GitHub Pages 一致），演示账号 <code>admin / 123456</code> 已预填，各端登录页直接点「登录」即可。完整后端需按「七、快速开始」本地部署。GitHub Pages 为备用镜像。</sub></p>
 
 </div>
 
