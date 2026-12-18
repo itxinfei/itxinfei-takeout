@@ -250,3 +250,7 @@ tmp-verify/
 *.tmp/
 shots/
 dist-demo/
+
+# 商业交付文档需入库（2026-12-18）
+!/docs/paid/
+!/docs/paid/**
