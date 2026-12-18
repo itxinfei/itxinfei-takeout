@@ -11,7 +11,7 @@
     </parent>
 
     <groupId>com.itxinfei</groupId>
-    <artifactId>xinfei_takeout</artifactId>
+    <artifactId>itxinfei-takeout</artifactId>
     <version>1.0.0</version>
     <description>心飞外卖</description>
 
