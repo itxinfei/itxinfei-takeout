@@ -1,628 +1,273 @@
+<p align="center"><img src="docs/brand/banner.png" alt="心飞外卖 · ITXINFEI TAKEOUT" width="100%"/></p>
+
+<h1 align="center">心飞外卖 · itxinfei-takeout</h1>
+
 <p align="center">
-  <img src="docs/brand/banner.png" alt="心飞外卖 · ITXINFEI TAKEOUT" width="100%">
-</p>
-
-<div align="center">
-
-<h3>覆盖堂食、外卖、进销存与配送的餐饮全栈系统，后端接了 AI 大模型</h3>
-
-管理后台、用户点餐 H5、骑手配送 H5，三个前端共用一套后端与数据库，打成一个 Jar 部署
-
-<p>
-<img src="docs/badges/shield-01.svg" alt="JDK 25">&nbsp;
-<img src="docs/badges/shield-02.svg" alt="Spring Boot 4.0.10">&nbsp;
-<img src="docs/badges/shield-13.svg" alt="Vue 3.5.44">&nbsp;
-<img src="docs/badges/shield-07.svg" alt="MySQL 8.4.13">&nbsp;
-<img src="docs/badges/shield-08.svg" alt="Redis 8.10.3">&nbsp;
-<img src="docs/badges/shield-32.svg" alt="AGPL-3.0">
-</p>
-
-<p>
-<img src="docs/badges/shield-34.svg" alt="41 个业务模块">&nbsp;
-<img src="docs/badges/shield-35.svg" alt="136 张数据表">&nbsp;
-<img src="docs/badges/shield-36.svg" alt="1160 个自动化测试">&nbsp;
-<img src="docs/badges/shield-37.svg" alt="104 个三端页面">
-</p>
-
-<p>
-<a href="https://itxinfei-takeout.pages.dev/"><img src="docs/badges/shield-39.svg" alt="项目官网"></a>&nbsp;
-<a href="https://gitee.com/itxinfei/itxinfei-takeout"><img src="docs/badges/shield-40.svg" alt="Gitee 仓库"></a>&nbsp;
-<a href="https://gitee.com/itxinfei/itxinfei-takeout"><img src="docs/badges/shield-41.svg" alt="立即 Star"></a>&nbsp;
-<a href="https://github.com/itxinfei/itxinfei-takeout"><img src="docs/badges/shield-github.svg" alt="GitHub 镜像"></a>
+  <b>覆盖堂食、外卖、进销存与配送的餐饮全栈系统，后端内置 AI 助手模块</b><br/>
+  Spring Boot 4.0.10 · JDK 25 · MyBatis-Plus · MySQL · Redis · Flyway · UniApp 多端 · AGPL-3.0 + 商业双许可
 </p>
 
 <p align="center">
   <b>GitHub Pages</b>　
   <a href="https://itxinfei.github.io/itxinfei-takeout/"><b>🌐 官网</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-takeout/demo/admin/"><b>🖥 后台演示</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-takeout/demo/app/"><b>📱 点餐端 H5</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-takeout/demo/admin/"><b>🖥️ 后台演示</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-takeout/demo/app/"><b>📱 点餐 H5</b></a> ·
   <a href="https://itxinfei.github.io/itxinfei-takeout/demo/rider/login"><b>🛵 骑手端</b></a> ·
   <a href="https://itxinfei.github.io/itxinfei-takeout/demo/miniapp/"><b>🧩 微信点餐演示</b></a>
 </p>
 
 <p align="center">
-  <b>Cloudflare</b>　
+  <b>Cloudflare Pages</b>　
   <a href="https://itxinfei-takeout.pages.dev/"><b>🌐 官网</b></a> ·
-  <a href="https://itxinfei-takeout.pages.dev/demo/admin/"><b>🖥 后台演示</b></a> ·
-  <a href="https://itxinfei-takeout.pages.dev/demo/app/"><b>📱 点餐端 H5</b></a> ·
+  <a href="https://itxinfei-takeout.pages.dev/demo/admin/"><b>🖥️ 后台演示</b></a> ·
+  <a href="https://itxinfei-takeout.pages.dev/demo/app/"><b>📱 点餐 H5</b></a> ·
   <a href="https://itxinfei-takeout.pages.dev/demo/rider/login"><b>🛵 骑手端</b></a> ·
   <a href="https://itxinfei-takeout.pages.dev/demo/miniapp/"><b>🧩 微信点餐演示</b></a>
 </p>
 
-<sub>
-<a href="#一项目介绍">项目介绍</a> · <a href="#二核心优势">核心优势</a> · <a href="#三界面预览">界面预览</a> · <a href="#四功能清单">功能清单</a> · <a href="#六技术栈">技术栈</a>
-<br>
-<a href="#七快速开始">快速开始</a> · <a href="#八ai-配置">AI 配置</a> · <a href="#九测试">测试</a> · <a href="#十项目结构">项目结构</a> · <a href="#十二常见问题">常见问题</a>
-</sub>
+<p align="center">
+  <a href="https://gitee.com/itxinfei/itxinfei-takeout" target="_blank">Gitee</a> ·
+  <a href="https://github.com/itxinfei/itxinfei-takeout" target="_blank">GitHub</a> ·
+  <a href="https://gitee.com/itxinfei/itxinfei-takeout/releases">版本发布</a>
+</p>
+
+<p align="center">
+  <a href="https://gitee.com/itxinfei/itxinfei-takeout/stargazers"><img src="https://gitee.com/itxinfei/itxinfei-takeout/badge/star.svg?theme=gvp" alt="star"></a>
+  <a href="https://gitee.com/itxinfei/itxinfei-takeout/members"><img src="https://gitee.com/itxinfei/itxinfei-takeout/badge/fork.svg?theme=gvp" alt="fork"></a>
+</p>
+
+<p align="center">
+  <img src="docs/badges/shield-01.svg" alt="JDK 25"/>
+  <img src="docs/badges/shield-02.svg" alt="Spring Boot 4.0.10"/>
+  <img src="docs/badges/shield-07.svg" alt="MySQL 8.4.13"/>
+  <img src="docs/badges/shield-08.svg" alt="Redis 8.10.3"/>
+  <img src="docs/badges/shield-32.svg" alt="AGPL-3.0"/>
+</p>
 
 <p align="center"><b>简体中文</b> · <a href="README.en.md">English</a></p>
 
-<p align="center"><sub>演示站为静态 mock 数据，不对接真实后端；入口访问码 <code>itxinfei</code>（Cloudflare 与 GitHub Pages 一致），演示账号 <code>admin / 123456</code> 已预填，各端登录页直接点「登录」即可。完整后端需按「七、快速开始」本地部署。GitHub Pages 为备用镜像。</sub></p>
-
-</div>
-
-<table align="center">
-<tr>
-<td align="center" width="100%">
-<b>本项目以 AGPL-3.0 授权（双许可）：可免费使用、修改、分发，包括商业用途；对外提供服务须公开修改后的源码，闭源商用可购买商业许可</b><br>
-另提供商业授权、二次开发、私有化部署、功能定制与项目讲解服务，联系方式见文末「联系作者」
-</td>
-</tr>
-</table>
+<p align="center"><sub>在线演示为静态 mock 数据，不对接真实后端；入口访问码 <code>itxinfei</code>（Cloudflare 与 GitHub Pages 一致），演示账号 <code>admin / 123456</code> 已预填，各端登录页直接点「登录」即可。完整后端需按「快速启动」本地部署。GitHub Pages 为备用镜像。</sub></p>
 
 ---
 
-## 一、项目介绍
+## 60 秒看懂
 
-**心飞外卖**是一套从实际餐饮门店的经营需求里做出来的全栈管理系统，基于 **Spring Boot + Vue 单体架构**。同一套实例、一个 Jar，同时承载管理后台、用户点餐和骑手配送三个前端，业务覆盖堂食、外卖、进销存、会员营销、多渠道支付、票据打印和经营报表。
+心飞外卖（itxinfei-takeout）是一套覆盖**堂食、外卖、进销存与配送**的餐饮全栈教学系统：管理后台、用户点餐 H5、骑手配送 H5 与微信小程序共用一套后端与数据库，打成一个 Jar 部署；后端内置 AI 助手模块（OpenAI 兼容与百度适配器，支持多模态图片附件）。移动端采用 UniApp monorepo（顾客 / 骑手 / 员工三端 + 共享包），管理后台与 H5 由 Spring Boot 静态资源托管。项目采用 **AGPL-3.0 + 商业双许可**。
 
-- **管理后台**：Vue 3 + Element Plus，70 个页面，员工日常经营的主要操作都在这里
-- **用户点餐 H5**：Vue 3 + Vant 4，26 个页面，扫码点餐、外卖到家、会员中心
-- **骑手配送 H5**：Vue 3 + Vant 4，8 个页面，抢单派单与 GPS 实时追踪
+| 维度 | 说明 |
+| --- | --- |
+| 定位 | 餐饮外卖 / 堂食 / 进销存 / 配送全栈教学与二次开发骨架，含 AI 助手 |
+| 后端 | Spring Boot 4.0.10 + JDK 25 单体应用，约 1118 个 Java 文件、174 个 Controller、132 个 Mapper，端口 8080 |
+| 前端 | 后台 / 点餐 H5 / 骑手 H5 由 Jar 静态托管（`src/main/resources/backend|front|rider`）；`miniapp/` 为 UniApp monorepo（顾客 / 骑手 / 员工），Node 24.16.0 |
+| 数据 | MySQL + Redis + Flyway 迁移，SQL 脚本 43 个（主库 `xinfei.sql` 与 V1/V10/V12/V13 等迁移） |
+| 许可 | AGPL-3.0（默认）+ [商业许可](LICENSE-COMMERCIAL.md) 双授权 |
 
-三个前端都是免构建的原生 JS 静态资源，由 Spring Boot 直接伺服，改完刷新就生效。
+> **合规提示**：本仓为教学与技术演示，**不接真实资金、不提供支付清算 / 资金池 / 二清，也不提供餐饮经营资质**；支付、提现、外卖平台对接与 AI 输出的生产合规由使用方负责，详见「边界与限制」。
 
-数据层用 **MyBatis-Plus 行级租户插件**自动注入 `tenant_id`，拿不到租户上下文时直接拒绝查询，不降级放行。一套系统可以服务多个品牌和多门店，各自的数据不会串到一起。另外预留了美团、京东、饿了么、抖音四个外卖平台的对接骨架（工厂 + 适配器，默认关闭），协议层按各平台官方文档补即可。
+## 三条主线
 
-> ### 规模
->
-> **41 个模块（40 业务 + 1 演示）· 136 张数据表 · 1160 个 @Test · 954 个 Java 文件**。多租户隔离、资金安全、库存成本、履约配送、并发下单、幂等退款这些容易出问题的地方，都是按真实业务的路径实现的。克隆下来建好库就能跑，步骤见「快速开始」。
+1. **餐饮交易主线**：堂食 / 外卖下单、购物车、订单、优惠券、会员与微信小程序登录（`wechat-miniapp` 配置，未配置时登录 fail-closed），覆盖顾客点餐 H5 与小程序顾客端。
+2. **履约与进销存主线**：骑手配送（骑手 H5 与小程序骑手端）、员工端、采购 / 库存 / 进销存、员工提成（V12 迁移）与财务 / 提现模块（finance 领域），形成下单到配送、采购到结算的闭环教学链路。
+3. **平台与智能主线**：管理后台（`/backend/index.html`）统一运营，内置 AI 模块（`module/ai`：OpenAI 兼容 + 百度适配器、多模态附件、线程池与配置属性），并含多租户隔离、CSRF、限流、BCrypt、Jasypt 加密等安全实现。
 
----
+## 关键数字
 
-## 二、核心优势
+以下为 2026-12-19 对当前工作区的结构统计（非压测数据）：
 
-<table>
-<tr>
-<td width="50%">
+- **后端结构**：根 POM 为**单体**（无 `<modules>`、无 Spring Cloud），约 **1118 个 Java 文件**、**174 个 Controller**、**132 个 Mapper**；主启动类为 `com.itxinfei.takeout.XinfeiApplication`（`src/main/java/com/itxinfei/takeout/XinfeiApplication.java`），服务端口 **8080**（`application.yml` / `application-dev.yml` / 测试配置一致）。
+- **版本基线**：Spring Boot **4.0.10**、JDK **25**（根 POM 继承 `spring-boot-starter-parent`）；持久层 MyBatis-Plus、MySQL、Redis、Flyway，支付侧含支付宝 SDK（`alipay` 依赖）。
+- **前端形态**：`src/main/resources/` 下 `backend`（管理后台，访问 `/backend/index.html`）、`front`（用户点餐 H5）、`rider`（骑手 H5）、`shared` 等静态资源目录，由后端 Jar 托管，**无独立 npm 构建工程**；`miniapp/` 为 UniApp monorepo：`apps/customer`（`@itxinfei/mini-customer`）、`apps/rider`（`@itxinfei/mini-rider`）、`apps/staff`（`@itxinfei/mini-staff`）、`packages/shared`（`@itxinfei/mini-shared`），另有 `tests/`（`itxinfei-takeout-e2e`）；根与 `miniapp/` 的 `.nvmrc` 均为 **24.16.0**。
+- **AI 模块**：`module/ai` 下含 `adapter/AiModelAdapter`、`OpenAICompatibleAdapter`、`BaiduAdapter`、`BaseModelAdapter`、`config/AIConfigProperties`、`AIThreadPoolConfig`、`constant/AiPromptDefaults` 与 `controller/AiAttachmentController`（多模态图片附件）；通过 HTTP 客户端对接模型，**未引入 spring-ai 依赖**，模型与密钥由配置 / 环境变量注入。
+- **数据脚本**：共 **43 个 `.sql`**，主库 `xinfei.sql`（约 124 张表 / 92 条 INSERT）、`V1__baseline_schema.sql`（约 129 张表纯 DDL）、`seed-minimal.sql`（最小种子）、`V10__add_user_openid.sql`、`V12__add_employee_commission.sql`、`V13__add_coupon_package.sql` 等 Flyway 迁移，以及 `scan-mojibake-*.sql` 编码扫描脚本；Flyway 开关 `flyway.enabled=${FLYWAY_ENABLED:false}`（当前 `application.yml` **默认关闭**，dev / 部署可经环境变量开启，约定见 `docs/FLYWAY_MIGRATION.md`）。
+- **演示与素材**：`docs/demo/` 含 **admin / app / miniapp / rider / overlay / shared / assets** 七组静态演示；`docs/screenshots/` 共 **32 张**截图；`docs/paid/` 附商业交付方案（md + docx）；`docs/brand/banner.png` 为 Banner，`docs/心飞为你飞.jpg` 为公众号二维码，`docs/demo/assets/gate/qrcode.jpg` 为演示门禁二维码。
+- **安全实现（项目自述，供参考）**：行级租户隔离（上下文缺失 fail-closed）、CSRF Token、Redis 滑动窗口限流（Redis 故障降级本地内存且仍拒绝）、BCrypt 密码（兼容历史 MD5 并在登录时升级）、`#{}` 预编译、XSS 转义、日志脱敏、Jasypt 配置加密、HttpSession 落 Redis 多副本共享；支付回调在生产须配置真实密钥与签名校验（密钥缺失拒绝回调，fail-closed）。
+- **测试**：项目文档称包含千余个自动化测试（旧 README 提及约 1160 个 `@Test`，配置注释另提约 1019 个，口径随版本变化）；本轮**未执行测试**，实际数量与通过率以 `tests/` 与 `mvn test` 为准。
+- **编译验证**：2026-12-19 在本机 JDK 25 环境执行 `mvn -DskipTests compile` **EXIT=0**。
+- **许可**：默认 **AGPL-3.0**（见 [LICENSE](LICENSE)），并提供 [商业许可说明](LICENSE-COMMERCIAL.md)。
 
-### AI 能力
+## 为什么选它
 
-接了 DeepSeek、通义千问、OpenAI、智谱 GLM 等几家大模型，用 SSE 做流式输出，落在智能点餐推荐、菜品文案生成、经营分析和多轮对话、用户画像几个场景上。多家供应商之间可以故障转移，后台也能热切换；首个 Token 超时会熔断，没配任何供应商时自动走 Mock。
+- **餐饮业务闭环完整**：堂食 / 外卖、点餐、订单、配送、骑手、员工、进销存、库存、优惠券、会员、提成与财务均有对应领域模块，适合学习餐饮 SaaS 全链路。
+- **一套后端多端交付**：管理后台、点餐 H5、骑手 H5 由同一个 Jar 静态托管，移动端另有 UniApp monorepo 覆盖顾客 / 骑手 / 员工与微信小程序，部署形态简单。
+- **内置 AI 助手**：自实现 OpenAI 兼容与百度模型适配器，支持多模态图片附件与提示词默认值，便于接入餐饮问答、图片识别等场景。
+- **工程化与安全意识较强**：Flyway 版本化迁移、多租户隔离、限流降级、密码升级、配置加密与支付回调 fail-closed 等教学实现，便于二次开发时参考。
+- **演示与交付材料齐全**：七组静态演示、32 张截图、商业交付方案与公众号素材，便于产品演示与方案沟通。
+- **双许可灵活授权**：默认 AGPL-3.0 开源，闭源商用可购买商业许可（见 [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md)）。
 
-### 多租户
+## 界面预览
 
-MyBatis-Plus 行级租户插件自动注入 `tenant_id`，租户信息存在 `ThreadLocal` 里，取不到就拒绝查询。一套系统服务多个商家或品牌，可以直接按 SaaS 方式交付。
+仓库自带截图位于 [docs/screenshots/](docs/screenshots/)（共 32 张，文件名以仓库实际文件为准），覆盖管理后台、点餐 H5、骑手端与小程序等界面。
 
-### 骑手配送
+在线静态演示（访问码 `itxinfei`，`admin / 123456`）：
 
-配送不依赖第三方平台。骑手可以抢单，店长可以手动派单，接单、取餐、送达的状态都能流转；骑手位置走 GPS 实时上报，配送费按围栏和距离分档，完成后自动入账。
+- [后台演示（GitHub Pages）](https://itxinfei.github.io/itxinfei-takeout/demo/admin/) · [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/demo/admin/)
+- [点餐 H5（GitHub Pages）](https://itxinfei.github.io/itxinfei-takeout/demo/app/) · [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/demo/app/)
+- [骑手端（GitHub Pages）](https://itxinfei.github.io/itxinfei-takeout/demo/rider/login) · [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/demo/rider/login)
+- [微信点餐演示（GitHub Pages）](https://itxinfei.github.io/itxinfei-takeout/demo/miniapp/) · [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/demo/miniapp/)
 
-</td>
-<td width="50%">
+> 在线演示为静态 mock，不连接真实后端、支付或 AI 服务；完整功能以本地启动的 Jar 与前端资源为准。
 
-### 资金链路
+## 系统架构
 
-微信支付 V3、支付宝、货到付款三条通道，支付回调走状态机；退款做了幂等，全退会自动回补库存，也支持部分退款。收银日结、线下收款凭证、商家提现和发票管理都记在同一套账上，这条链路上的问题在实际使用中已经修过一轮。
+后端为 Spring Boot 单体（无 Spring Cloud 模块），按业务领域在 `com.itxinfei.takeout.module.*` 下组织；后台与 H5 静态资源由 Jar 托管，移动端为 UniApp monorepo。
 
-### 进销存
-
-原料档案支持 BOM 配方，供应商、采购入库、盘点、库存流水和成本核算串成一条链。菜品卖出去按配方自动扣原料，退款再补回来。经营报表和财务利润分析读的是同一套库存成本数据。
-
-### 安全与质量
-
-行级租户隔离、CSRF Token、Redis 滑动窗口限流、BCrypt 密码（兼容历史 MD5 并在登录时升级）、`#{}` 预编译、XSS 转义、日志脱敏、Jasypt 配置加密。限流在 Redis 挂掉时降级到本地内存，仍然拒绝而不是放行。**1160 个 @Test 和 JaCoCo 覆盖率报告**，改完跑一遍就知道有没有碰坏东西。
-
-</td>
-</tr>
-</table>
-
----
-
-## 三、界面预览
-
-### 管理后台
-
-<p align="center">
-  <img src="docs/screenshots/02-dashboard.png" width="90%" alt="工作台"
-       style="border-radius:10px; border:1px solid #e5e7eb; box-shadow:0 2px 8px rgba(0,0,0,.06);">
-  <br><sub>工作台：今日订单、营业额、待办、近 7 日趋势、热销菜品、状态分布</sub>
-</p>
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><img src="docs/screenshots/01-login.png" width="96%" alt="登录页" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>登录页</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/03-orders.png" width="96%" alt="订单管理" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>订单管理</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/04-dishes.png" width="96%" alt="菜品管理" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>菜品管理</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/05-setmeals.png" width="96%" alt="套餐管理" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>套餐管理</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="25%"><img src="docs/screenshots/06-categories.png" width="96%" alt="分类管理" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>分类管理</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/07-employees.png" width="96%" alt="员工管理" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>员工管理</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/08-dining.png" width="96%" alt="桌台管理" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>桌台管理</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/09-cashier.png" width="96%" alt="收银台" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>收银台</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="25%"><img src="docs/screenshots/10-inventory.png" width="96%" alt="采购入库" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>采购入库</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/11-reports.png" width="96%" alt="经营报表" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>经营报表</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/13-ai.png" width="96%" alt="AI 助手" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>AI 助手</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/15-marketing.png" width="96%" alt="营销活动" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>营销活动</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="25%"><img src="docs/screenshots/12-evaluations.png" width="96%" alt="评价管理" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>评价管理</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/14-roles.png" width="96%" alt="角色权限" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>角色权限</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/16-payment.png" width="96%" alt="支付配置" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>支付配置</sub></td>
-    <td align="center" width="25%"><sub>后台共 <b>70</b> 个页面<br>（此处为代表页面）</sub></td>
-  </tr>
-</table>
-
-### 用户点餐 H5
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><img src="docs/screenshots/c-02-home.png" width="96%" alt="首页" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>首页</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/c-03-menu.png" width="96%" alt="点餐" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>点餐</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/c-04-orders.png" width="96%" alt="订单" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>订单</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/c-06-member.png" width="96%" alt="会员中心" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>会员中心</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="25%"><img src="docs/screenshots/c-07-ai.png" width="96%" alt="AI 助手" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>AI 助手</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/c-05-profile.png" width="96%" alt="个人中心" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>个人中心</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/c-10-qrcode.png" width="96%" alt="扫码点餐" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>扫码点餐</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/c-12-message.png" width="96%" alt="消息中心" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>消息中心</sub></td>
-  </tr>
-</table>
-
-### 骑手配送 H5
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><img src="docs/screenshots/rider-02-hall.png" width="96%" alt="接单大厅" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>接单大厅</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/rider-03-my-tasks.png" width="96%" alt="我的任务" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>我的任务</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/rider-04-detail.png" width="96%" alt="任务详情" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>任务详情</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/rider-01-login.png" width="96%" alt="骑手登录" style="border-radius:8px;border:1px solid #e5e7eb;"><br><sub>骑手登录</sub></td>
-  </tr>
-</table>
-
----
-
-## 四、功能清单
-
-| 分类 | 功能模块 |
-|------|------|
-| 交易主链路 | 菜品分类、菜品管理（多口味、多规格、图片、BOM 配方）、套餐组合、购物车、收货地址、下单、订单状态机、订单备注、催单、用户评价、再来一单 |
-| 履约配送 | 配送围栏校验、阶梯 / 按距离配送费、自有骑手体系（抢单大厅、店长派单、GPS 实时追踪）、到店堂食、桌台开台、后厨出餐大屏 KDS、收银 / 后厨小票打印、自提核销 |
-| 收银支付 | 微信支付 V3、支付宝、货到付款、多渠道后台配置、支付回调对账、全额 / 部分退款（幂等）、收银台、收银日结、线下收款凭证上传、发票抬头 / 开票记录、商家提现 |
-| 进销存成本 | 原料档案、供应商管理、采购入库、库存盘点、库存流水台账、菜品 BOM 自动扣料、成本核算、退款自动回补库存 |
-| 会员营销 | 会员等级、积分、余额储值、优惠券（满减 / 折扣 / 无门槛）、秒杀、满减、买赠、新客立减、拼团团购、推荐有礼、用户收藏、用户画像 |
-| 经营管理 | 数据工作台、经营报表（营业额 / 订单 / 客单价 / 热销）、财务利润分析、多门店管理、员工考勤、排班、催单超时预警、Excel / PDF 数据导出 |
-| 平台与系统 | AI 智能引擎、多平台外卖对接骨架（美团 / 京东 / 饿了么 / 抖音）、消息通知（短信 / 站内 / SSE 推送）、RBAC 角色权限、操作日志审计、定时任务调度、行政区域、数据字典 |
-
-### 安全防护
-
-Session + HttpOnly Cookie 鉴权（HttpSession 落 Redis，多副本共享登录态）· MyBatis-Plus 行级租户隔离（上下文缺失 fail-closed）· CSRF Token · Redis 滑动窗口限流 `@RateLimit`（Redis 故障自动降级本地内存，仍拒绝放行）· 全部 SQL 走 `#{}` 预编译防注入 · XSS 输出转义 · 安全响应头 · BCrypt 密码加密（兼容历史 MD5 并在登录时自动升级）· 登录 / 关键操作日志审计 · 日志敏感信息脱敏 · 配置项 Jasypt `ENC()` 加密。
-
----
-
-## 五、适用人群
-
-| 你是… | 心飞能给你 |
-|---|---|
-| 计算机专业学生 | 三端、AI、多租户、真实支付都在一个项目里，适合拿来读源码、做毕业设计，也能写进简历 |
-| 餐饮商家 / 创业者 | 取得商业授权后可私有化部署，数据留在自己机器上，一套系统管门店，不用按年买 SaaS |
-| 全栈开发者 | 分层、多租户、支付和 1160 个 @Test 都在，可以直接二开，也可以拆出来当脚手架 |
-| 外包 / 技术团队 | 可申请商业授权用于客户交付，起步阶段不必从零搭架子 |
-
----
-
-## 六、技术栈
-
-### 后端技术
-
-| 分类 | 技术选型 |
-|---|---|
-| 核心框架 | JDK 25 · Spring Boot 4.0.10 · Spring Framework 7 · Spring MVC · Spring AOP（AspectJ）· Jakarta EE 11 |
-| 持久层 | MyBatis-Plus 3.5.18.1（spring-boot4-starter + jsqlparser）· MySQL Connector/J 9.7.0 · HikariCP 7.0.2 连接池 |
-| 缓存 & 锁 | Redis · Spring Data Redis · Spring Session Redis（HttpSession 落 Redis，多副本共享登录态）· Commons Pool2 · 分布式锁 · 滑动窗口限流 |
-| 数据迁移 | Flyway 12.4.0（spring-boot-flyway + flyway-mysql） |
-| 业务工具 | Hutool 5.8.48 · Commons Lang3 · Commons Text 1.15.0 · Lombok 1.18.48 · Bean Validation |
-| 支付集成 | 微信支付 V3（wechatpay-java 0.2.17）· 支付宝 SDK 4.40.1044.ALL · 货到付款 |
-| 消息 & 实时 | 阿里云短信 SDK 4.7.10 · SSE（SseEmitter）· WebSocket · Spring 异步线程池 |
-| 文档 & 导出 | SpringDoc OpenAPI 3.1.1 · Apache POI 5.5.1（Excel）· iText 5.5.13.6 + 亚洲字体 5.2.0（PDF）· ZXing 3.5.4（二维码） |
-| 序列化 | Jackson 3（`tools.jackson`，全量替换 Jackson 2） |
-| 安全 & 运维 | Jasypt 4.0.4 配置加密 · Spring Security Crypto · Actuator 监控 · 全局异常处理 · 链路追踪 TraceId |
-
-### 前端技术
-
-| 端 | 技术选型 |
-|---|---|
-| 管理后台 | Vue 3.5.44 · Element Plus 2.14.7 · Axios · ECharts 5 · 原生 JS（免构建） |
-| 用户点餐 H5 | Vue 3.5.44 · Vant 4.10.2 · Remix Icon · Axios · 原生 JS（免构建） |
-| 骑手配送 H5 | Vue 3.5.44 · Vant 4.10.2 · Remix Icon · GPS 定位 · Axios |
-| 设计体系 | 三端共享样式令牌（Design Tokens）· 统一的 `crud-table` / `crud-dialog` 组件规范 |
-
-### AI & 测试
-
-| 分类 | 技术选型 |
-|---|---|
-| AI 引擎 | DeepSeek · 通义千问 Qwen · OpenAI · 智谱 GLM；适配器 + 工厂模式，多供应商故障转移，后台热切换 |
-| 测试框架 | JUnit 5 · Mockito 5.23 · Spring Boot Test · MockMvc · 真实 MySQL + Redis 集成测试 |
-| 质量度量 | JaCoCo 0.8.13 覆盖率 · maven-surefire 3.5.6（复用 JVM，JaCoCo agent 只加载一次） |
-
----
-
-## 七、快速开始
-
-### 环境要求
-
-| 依赖 | 版本 |
-|---|---|
-| JDK | **25**（pom 里 `java.version=25`，编译走 `release=25`；构建前确认 `JAVA_HOME` 指向 JDK 25，用 21 及以下会直接编译失败） |
-| MySQL | 8.0 |
-| Redis | 8.10.3（Docker 镜像 `redis:8.10.3-alpine`） |
-| Maven | 3.9+（Boot 4 最低 3.6.3，实测 3.9.16） |
-
-> 三端前端都是免构建的静态资源（Vue 3 全局引入 + 浏览器原生 JS），跑起来不需要 Node.js。只有执行 UI 规范 pre-commit 门禁（`scripts/lint-ui-conventions.js`）时才要装 Node。Playwright E2E 套件放在本地 `tests/` 目录，按 `.gitignore` 不随仓库发布。
-
-> 参与贡献的话，建议执行一次 `bash hooks/install.sh` 装上 UI 规范 pre-commit 门禁：ERROR 级别的违规会阻断提交，规则和豁免清单在 `scripts/lint-ui-conventions.js` 头部。
-
-### 启动步骤
-
-```bash
-# 1. 克隆项目
-git clone https://gitee.com/itxinfei/itxinfei-takeout.git
-cd xinfei
-
-# 2. 创建数据库（务必指定 utf8mb4，否则中文数据乱码）
-mysql -uroot -p -e "CREATE DATABASE IF NOT EXISTS xinfei CHARACTER SET utf8mb4;"
-
-# 3. 启动：dev 环境由 Flyway 自动建表 + 写入最小种子（V1 全量表结构 129 张表、
-#    V2 租户/门店/超管账号，V3 起为增量迁移，目前到 V17），首次启动即可完成初始化
-mvn spring-boot:run
-```
-
-> **迁移机制**：结构脚本在 `src/main/resources/db/migration/`，`V1`=全量表结构基线（129 张表）、`V2`=最小可登录数据，新变更从 `V3` 起递增，当前最新是 `V17`；加上后续迁移新增的 7 张表，全库共 136 张。约定、既有结构漂移清单见 `docs/FLYWAY_MIGRATION.md`。
-> 已有库（例如从全量演示库 `db/xinfei.sql` 恢复的库）首次启动只会记一条 version=2 的基线行，**不会重放 V1/V2、不会覆盖你已有的数据**。
->
-> 也可以走旧的手工建表路径（`src/test/resources/schema*.sql` + `db/seed-minimal.sql`，`CREATE TABLE IF NOT EXISTS` 可重复执行）：先手工建完表再启动，Flyway 同样只记基线。这套夹具 2026-10-16 起已与 V1 基线结构核验一致（129 张表，列、索引、排序规则零漂移），两条路径任选；核验方法见 `docs/FLYWAY_MIGRATION.md` 第 7 节。
->
-> 想要带演示数据的完整环境：含全部表结构和各端演示数据的全量建库脚本没随仓库发布（体积大，也含本地定制），需要的话走文末「联系作者」。导入空库后启动，应用只会记基线。
-
-启动后访问：
-
-| 应用 | 地址 | 默认账号 |
-|---|---|---|
-| 管理后台 | http://localhost:8080/backend/index.html | `admin` / `123456` |
-| 用户点餐 | http://localhost:8080/front/index.html | 手机号验证码登录（新号自动注册，dev 模式验证码见日志） |
-| 骑手端 | http://localhost:8080/rider/login.html | 自建库没有骑手数据，需管理员先在后台创建骑手 |
-| 接口文档 | http://localhost:8080/swagger-ui.html | — |
-
-> **首次登录后请立即修改默认密码。**
-
-### Docker 一键部署（免装 JDK/MySQL/Redis）
-
-适合自用服务器，或者小店收银机旁的主机（需已安装 Docker，含 compose 插件）：
-
-```bash
-cp .env.example .env        # 按需改：数据库密码 / 端口 / 对外访问地址（手机扫码填局域网 IP）
-bash docker/up.sh   # 构建镜像 + 拉起 MySQL 8 / Redis 7 / 应用 + 自动建库
-```
-
-- 首启 `docker/db-init.sh` 只确保 `xinfei` 库存在；建 136 张表 + 最小种子数据（`admin`/`123456`）由应用启动期的 Flyway 完成（`FLYWAY_ENABLED` 默认 true，见 `.env.example`）。已有库只记一条基线行，不重放、不动业务数据。
-- 默认 `prod` profile，短信和支付 mock 开着（验证码只打日志、下单走模拟支付）。接真实微信/支付宝后通过环境变量关掉。
-- 数据持久化：`mysql-data` / `redis-data` / `app-uploads` 三个 Docker 卷；上传的图片在 `app-uploads`。
-- 日常运维：
-
-```bash
-bash docker/backup.sh                                     # 备份全库到 backups/
-bash docker/restore.sh backups/xinfei-xxx.sql.gz          # 恢复（会覆盖现有数据，有确认）
-docker compose logs -f app                                        # 看日志
-docker compose down                                               # 停止（保留数据卷）
-```
-
-<details>
-<summary><b>前端改完不生效？</b></summary>
-
-`spring-boot:run` 从 `target/classes` 伺服静态资源，改完 HTML/JS/CSS 后需要同步一次，再硬刷新（`Ctrl + Shift + R`）：
-
-```bash
-mvn process-resources
-```
-
-</details>
-
-### 生产部署
-
-```bash
-mvn clean package -DskipTests
-java -jar target/xinfei_takeout-1.0-SNAPSHOT.jar --spring.profiles.active=prod
-```
-
-生产参数走 `application-prod.yml`（环境变量注入，敏感值支持 Jasypt `ENC(...)` 加密）。
-
----
-
-## 八、AI 配置
-
-- **零配置也能跑**：不配任何 AI 供应商时，AI 能力自动走 Mock 模式，系统照常运行。
-- **接真实模型（推荐）**：在后台「AI 供应商管理」里填供应商和 API Key（存于 `ai_provider_config` 表）。多家供应商之间可以故障转移，切换不用重启。
-- 支持 DeepSeek、通义千问（Qwen）、OpenAI、智谱 GLM 等；能力覆盖智能点餐推荐、菜品文案、经营分析、多轮对话与用户画像。
-- 短信、推送同样默认 `mock-mode=true`（只打印日志不真发），接真实通道见 `application.yml` 配置项。
-
----
-
-## 九、测试
-
-> **测试与开发共用本地 `xinfei` 单库**，靠「租户 + 命名空间」隔离：演示数据挂租户 1，自动化测试数据挂租户 999（高 ID 防冲突）。
-> **红线：严禁把测试指向公网 / 生产库。** 测试清理（`TestDatabaseCleaner` 与 `@Sql`）只会删除**租户 999 的数据或 `test:` 命名空间**，不影响租户 1 演示数据；新增测试的显式主键请选用 **990000+ 高位段**（`TestIdGuard` 会在撞库时 fail-fast）。
-
-```bash
-# 全量测试（需先启动本地 MySQL + Redis）
-mvn test
-
-# 编译校验（改完 Java 必做）
-mvn clean compile
-```
-
-后端有 **157 个可执行测试类（另有 1 个抽象基类 `BaseControllerTest`）、1160 个 `@Test` 方法**，包括单元测试、Spring 集成测试和并发负载测试，JaCoCo 产出覆盖率报告。Surefire 复用 JVM 并把堆固定在 4096m，避免多次 fork 时 JaCoCo agent 和 Spring 上下文叠加导致的崩溃。
-
----
-
-## 十、项目结构
-
-```
-xinfei/
-├── src/main/java/com/xinfei/
-│   ├── XinfeiApplication.java     # 启动类
-│   ├── common/                    # 公共组件
-│   │   ├── R.java                 #   统一响应结构
-│   │   ├── BaseContext.java       #   ThreadLocal 用户/租户上下文
-│   │   ├── GlobalExceptionHandler.java   # 全局异常处理
-│   │   ├── RateLimit(+Aspect).java       # Redis 滑动窗口限流
-│   │   ├── MyMetaObjectHandler.java      # 自动填充 createTime/updateUser
-│   │   ├── PasswordUtils / CsrfTokenUtil / LogMaskUtils
-│   │   ├── annotation/            #   自定义注解
-│   │   ├── aspect/ event/ validation/ utils/
-│   ├── config/                    # 配置类（WebMvc / MyBatis / Redis / Session Redis / Jackson /
-│   │   │                          #   OpenAPI / CORS / 异步 / 调度 / 过滤器注册 / Jasypt / WebSocket）
-│   ├── filter/                    # 过滤器（登录校验、安全头、链路追踪）
-│   ├── dto/  enums/  utils/
-│   └── module/                    # 41 个业务模块，各含 controller/service/mapper/model/dto
-│       │
-│       ├── 【交易主链路】
-│       │   ├── order/             #   订单（状态机）
-│       │   ├── dish/              #   菜品（口味/规格/BOM）
-│       │   ├── setmeal/           #   套餐
-│       │   ├── category/          #   分类
-│       │   ├── shopping/          #   购物车
-│       │   ├── address/           #   收货地址
-│       │   ├── payment/           #   支付渠道与回调
-│       │   └── groupbuy/          #   拼团团购
-│       │
-│       ├── 【履约配送】
-│       │   ├── delivery/          #   骑手配送（抢单/派单/GPS）
-│       │   ├── platform/          #   第三方外卖平台适配
-│       │   ├── dining/            #   堂食桌台
-│       │   ├── printer/           #   小票打印引擎
-│       │   └── kds/               #   后厨出餐大屏
-│       │
-│       ├── 【经营管理】
-│       │   ├── store/             #   门店
-│       │   ├── dashboard/         #   工作台
-│       │   ├── report/            #   经营报表
-│       │   ├── cost/              #   成本核算
-│       │   ├── finance/           #   财务利润
-│       │   ├── withdraw/          #   商家提现
-│       │   ├── cashier/           #   收银台/日结
-│       │   ├── attendance/        #   考勤
-│       │   ├── schedule/          #   排班
-│       │   └── urgency/           #   催单预警
-│       │
-│       ├── 【会员营销】
-│       │   ├── member/            #   会员等级/积分/余额
-│       │   ├── user/              #   C 端用户
-│       │   ├── customer/          #   客户/画像
-│       │   ├── marketing/         #   优惠券/秒杀/满减/买赠
-│       │   ├── recommend/         #   推荐有礼
-│       │   ├── notification/      #   短信/站内/SSE 消息
-│       │   ├── invoice/           #   发票
-│       │   ├── favorite/          #   用户收藏
-│       │   └── subsidy/           #   企业餐补
-│       │
-│       └── 【平台与系统】
-│           ├── ai/                #   AI 引擎（多模型适配/故障转移）
-│           ├── auth/              #   认证授权
-│           ├── sys/               #   系统/字典
-│           ├── tenant/            #   租户管理
-│           ├── region/            #   行政区域
-│           ├── common/            #   模块公共能力
-│           ├── export/            #   Excel/PDF 导出
-│           ├── inventory/         #   进销存（原料/供应商/采购/盘点）
-│           └── concurrency/       #   JDK 25 特性演示（非业务，端点 /demo/threads/**）
-│
+```text
+itxinfei-takeout/
+├── pom.xml                                  Boot 4.0.10 / JDK25 单体（无 modules、无 Spring Cloud）
+├── src/main/java/com/itxinfei/takeout/
+│   ├── XinfeiApplication.java               主启动类（端口 8080）
+│   └── module/                              餐饮业务领域（订单/配送/库存/会员/财务/AI 等）
+│       └── ai/                              AI 模块：adapter(OpenAI 兼容/百度)、config、controller
 ├── src/main/resources/
-│   ├── backend/                   # 管理后台（Element Plus，70 页，api/page/js/styles）
-│   ├── front/                     # 用户点餐 H5（Vant 4，26 页）
-│   ├── rider/                     # 骑手配送 H5（Vant 4，8 页）
-│   ├── shared/                    # 三端共享（CSRF 核心、状态字典、样式令牌）
-│   ├── scripts/rate_limit.lua     # Redis 限流 Lua 脚本
-│   └── application.yml / application-dev.yml / application-prod.yml
-│
-├── src/main/resources/db/migration/   # Flyway 迁移脚本（V1 全量表结构基线 / V2 最小种子 / V3~V17 增量）
-│
-├── src/test/                      # JUnit 5 测试（157 个可执行测试类 / 1160 个 @Test）
-│   └── resources/schema*.sql      # 测试建表夹具（@Sql 使用；结构以 src/main/resources/db/migration/ 为准）
-│
-├── db/
-│   └── seed-minimal.sql           # 最小初始化数据（旧手工路径留档；Flyway 路径已并入 V2）
-├── docs/                          # 架构 / 数据模型 / 模块 API 文档 + screenshots/
-├── scripts/                       # 仅发布 lint-ui-conventions.js（UI 规范门禁）；其余本地工具脚本不入库
-└── pom.xml
+│   ├── application.yml / application-dev.yml   端口 8080、Flyway、微信小程序、支付等配置
+│   ├── backend/                             管理后台静态资源（/backend/index.html）
+│   ├── front/                               用户点餐 H5 静态资源
+│   ├── rider/                               骑手 H5 静态资源
+│   └── shared/                              前后端共享静态资源
+├── miniapp/                                 UniApp monorepo（Node 24.16.0）
+│   ├── apps/customer/                       顾客端 @itxinfei/mini-customer
+│   ├── apps/rider/                          骑手端 @itxinfei/mini-rider
+│   ├── apps/staff/                          员工端 @itxinfei/mini-staff
+│   └── packages/shared/                     共享包 @itxinfei/mini-shared
+├── tests/                                   E2E 测试工程 itxinfei-takeout-e2e
+├── db/ · docker/ · scripts/ · docs/         数据库脚本、Docker、初始化脚本与文档
+├── docs/demo/                               admin/app/miniapp/rider/overlay/shared/assets 静态演示
+└── .github/workflows/deploy-cf-pages.yml    演示站部署到 GitHub Pages / Cloudflare Pages
 ```
 
----
+- **请求链路**：浏览器 / 小程序请求统一进入 8080 端口的 Spring Boot 应用，Controller（174 个）处理请求，Service + MyBatis-Plus Mapper（132 个）访问 MySQL，Redis 承担会话、缓存与限流；静态前端（backend / front / rider）由资源处理器直接托管。
+- **AI 链路**：`AiAttachmentController` 接收文本 / 图片附件，经 `AIThreadPoolConfig` 与 `AIConfigProperties` 选择 `OpenAICompatibleAdapter` 或 `BaiduAdapter` 调用外部模型，`AiPromptDefaults` 提供默认提示词；模型密钥通过配置 / 环境变量注入。
+- **移动端**：`miniapp/` 为 pnpm / npm workspace 风格 monorepo，顾客、骑手、员工三端共用 `packages/shared`，可构建 H5 与微信小程序等目标平台（具体脚本以各 `package.json` 为准）。
+- **数据迁移**：Flyway 管理版本化迁移（V1、V10、V12、V13 等），`FLYWAY_ENABLED` 控制启动期是否自动迁移；`xinfei.sql` 为完整主库脚本，可手动导入。
+- **演示部署**：`docs/demo/` 为纯静态站，由 `deploy-cf-pages.yml` 部署到 GitHub Pages / Cloudflare Pages。
 
-## 十一、延伸文档
+## 技术栈
 
-| 文档 | 说明 |
-|---|---|
-| [项目总览](docs/项目总览.md) | 业务背景与整体设计 |
-| [模块与接口](docs/模块与接口.md) | 各模块接口清单 |
-| [数据模型](docs/数据模型.md) | 136 张数据表与关系设计 |
-| [架构设计](docs/架构设计.md) | 关键技术选型与决策记录 |
-| [后台页面清单](docs/后台页面清单.md) | 管理后台全部页面索引 |
-| [Wiki 文档](docs/wiki/) | 上手三条主线：快速开始、部署运维、二次开发 |
+| 类别 | 选型（以根 POM、application.yml 与各 package.json 实际声明为准） |
+| --- | --- |
+| 后端框架 | Spring Boot **4.0.10**、JDK **25**（单体，无 Spring Cloud） |
+| 持久层 / 缓存 | MyBatis-Plus、MySQL、Redis、Flyway |
+| 支付 / 登录 | 支付宝 SDK（教学骨架）、微信小程序登录（`wechat-miniapp` 配置）；支付回调生产须验签 |
+| AI | 自实现 HTTP 适配器：OpenAI 兼容、百度文心；多模态图片附件；未使用 spring-ai |
+| 后台 / H5 前端 | 后端托管静态资源 `backend` / `front` / `rider`（无独立 npm 工程，页面技术以资源实际为准） |
+| 移动端 | UniApp（Vue 3.4.x）monorepo：顾客 / 骑手 / 员工 + shared，Node **24.16.0** |
+| 安全 | 行级租户隔离、CSRF、Redis 滑动窗口限流、BCrypt（兼容 MD5 升级）、XSS 转义、Jasypt、HttpSession 落 Redis |
+| 演示与部署 | GitHub Pages + Cloudflare Pages、GitHub Actions（deploy-cf-pages.yml）、Docker / 初始化脚本（见 `docker/`、`scripts/`） |
 
-> 仓库还带了一个自研文档站（零依赖的 GFM 渲染器），本地启动后可以浏览模块接口和通用文档。
+## 快速启动
 
----
+### 1. 准备环境
 
-## 十二、常见问题
+- JDK **25**、Maven 3.9+；MySQL 8.x（部署手册基线 8.4.13）、Redis 8.x（基线 8.10.3）。
+- 移动端构建需 Node **24.16.0**（根与 `miniapp/` 的 `.nvmrc` 已锁定）。
+- 按需准备微信小程序 AppID / Secret、支付宝 / 微信支付密钥、AI 模型 API Key（均通过环境变量或配置注入，勿提交真实密钥）。
 
-<details>
-<summary><b>导入 SQL 时中文乱码 / 建表报错？</b></summary>
+### 2. 初始化数据库
 
-1. 漏了 `--default-character-set=utf8mb4`（最常见）——不指定时 MySQL 客户端会按 GBK 解释脚本；
-2. 建库没指定字符集：`CREATE DATABASE xinfei CHARACTER SET utf8mb4;`（已有库可 `ALTER DATABASE xinfei CHARACTER SET utf8mb4;`）；
-3. 走 Flyway 路径（推荐）不会乱码：`spring.flyway.encoding=UTF-8` 已固定；如需重来，`DROP DATABASE xinfei;` 后重建即可，下次启动自动重放 V1/V2；
-4. 手工导 `schema*.sql` 可重复执行，报「表已存在」属正常。
-</details>
+- 方式一（推荐开发）：设置 `FLYWAY_ENABLED=true`，应用启动时由 Flyway 执行版本化迁移（当前 `application.yml` 默认 `false`，避免启动期 DDL 干扰测试）；迁移约定见 [docs/FLYWAY_MIGRATION.md](docs/FLYWAY_MIGRATION.md)。
+- 方式二：手动导入主库脚本 `xinfei.sql`（含表结构与最小种子数据），或使用 `docker/db-init.sh` 等初始化脚本（以 `docker/`、`scripts/` 实际内容为准）。
+- 种子管理员：`admin / 123456`（**首次登录后请立即修改默认密码**）。
 
-<details>
-<summary><b>建完表登录不了 / 提示用户名或密码错误？</b></summary>
-
-走 Flyway 路径不会有这个问题：V2 会写入租户、门店和 `admin`（口令 123456）。只有手工只导了 `schema*.sql` 而没导 `db/seed-minimal.sql` 时，`employee` 表才为空。
-</details>
-
-<details>
-<summary><b>如何重置管理员密码？</b></summary>
-
-密码统一用 BCrypt（强度 10）加密，兼容历史 MD5 并在登录时自动升级。忘记密码时可以直接改库（`password_type` 填 `BCRYPT`）：
-
-```sql
-UPDATE employee SET password = '<BCrypt哈希>', password_type = 'BCRYPT' WHERE username = 'admin';
-```
-
-已登录时也可以通过接口修改（需要旧密码，新密码至少 6 位）：
+### 3. 编译并启动后端
 
 ```bash
-curl -c c.txt -X POST http://localhost:8080/employee/login \
-  -H "Content-Type: application/json" -d '{"username":"admin","password":"原密码"}'
-curl -b c.txt -X PUT http://localhost:8080/employee/password \
-  -H "Content-Type: application/json" -d '{"oldPassword":"原密码","newPassword":"新密码"}'
+mvn -f pom.xml -DskipTests compile
+mvn -f pom.xml spring-boot:run
 ```
-</details>
 
-<details>
-<summary><b>AI 助手不工作 / 答得不对？</b></summary>
+2026-12-19 本机 JDK 25 环境全量编译 **EXIT=0**。启动后服务监听 **8080**：
 
-1. 未配置供应商时走 Mock 模式，返回的是占位内容，属于预期；
-2. 已配置的话，检查后台「AI 供应商管理」里供应商是否启用、API Key 是否有效且有余额；
-3. 看应用日志里的 AI 调用错误。短信、推送同样默认 `mock-mode=true`，需要真发要到 `application.yml` 里显式配置。
-</details>
+- 管理后台：<http://localhost:8080/backend/index.html>（`admin / 123456`）。
+- 用户点餐 H5、骑手 H5：由 `front` / `rider` 静态资源映射提供，具体入口以资源目录与路由配置为准。
 
-<details>
-<summary><b>平台外卖定时任务报 UnknownHostException？</b></summary>
-
-多平台对接目前只是占位骨架，默认受 `xinfei.platform.sync-enabled=false` 控制，不往外发请求。出现这个日志说明开关被打开了；没按官方文档实现协议层之前，保持 `false` 就行。
-</details>
-
-<details>
-<summary><b>接口报「表不存在」？</b></summary>
-
-结构以 Flyway 为准：新增表或列写 `src/main/resources/db/migration/V<n>__描述.sql`（dev 启动自动执行，prod 需人工注入 `FLYWAY_ENABLED=true`），并同步 `src/test/resources/schema*.sql` 供测试夹具使用。接口报「表不存在」，先查 `flyway_schema_history` 是否缺这个版本，再确认测试夹具有没有同步。
-</details>
-
-<details>
-<summary><b>mvn 编译报 JDK 版本相关错误？</b></summary>
-
-项目要求 JDK 25（pom 里 `java.version=25`，编译走 maven-compiler-plugin 的 `release`）。如果本机 PATH 上的 `java` 是旧版本、`JAVA_HOME` 又为空，会报 `release version 25 not supported` 或 `invalid target release: 25`。把 `JAVA_HOME` 指向 JDK 25 再构建：
+### 4. 启动移动端（UniApp monorepo）
 
 ```bash
-export JAVA_HOME=/path/to/jdk-25                    # Windows: set JAVA_HOME=D:\Program Files\Java\jdk-25
-mvn clean compile
+cd miniapp
+npm install
+# 各端在 miniapp/apps/customer、miniapp/apps/rider、miniapp/apps/staff 下
+# 按各自 package.json 的 scripts 启动（UniApp，如 dev:h5 / dev:mp-weixin）
 ```
-</details>
 
-<details>
-<summary><b>接口莫名 429 / Redis 报错？</b></summary>
+### 5. 在线演示
 
-限流基于 Redis 滑动窗口。Redis 不可用时会降级成本地内存滑动窗口（fail-closed，不会直接放行），日志里会有告警；Redis 恢复后自愈。开发期可以在 `application-dev.yml` 里调低对应接口的限流阈值。
-</details>
+访问 [GitHub Pages 演示站](https://itxinfei.github.io/itxinfei-takeout/) 或 [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/)，输入访问码 `itxinfei`，使用 `admin / 123456` 查看后台、点餐 H5、骑手端与微信点餐静态演示；在线页面不连接真实后端、支付或 AI 服务。
 
----
+## 文档与资源
 
-## 十三、商业服务与联系
+- [项目官网（GitHub Pages）](https://itxinfei.github.io/itxinfei-takeout/) · [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/)
+- [docs/demo/](docs/demo/)：admin / app / miniapp / rider / overlay / shared 静态演示；[docs/screenshots/](docs/screenshots/)：32 张界面截图。
+- [docs/paid/商业交付方案-takeout.md](docs/paid/商业交付方案-takeout.md) · [Word 版](docs/paid/商业交付方案-takeout.docx)。
+- [docs/FLYWAY_MIGRATION.md](docs/FLYWAY_MIGRATION.md)：Flyway 迁移约定与漂移清单。
+- [README.en.md](README.en.md)：English README；[LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md)：商业双许可说明。
+- 工程规范：[CONTRIBUTING.md](CONTRIBUTING.md)、[agents.md](agents.md)、[CLAUDE.md](CLAUDE.md)、[SECURITY.md](SECURITY.md)、[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)、[DESIGN.md](DESIGN.md)、[CHANGELOG.md](CHANGELOG.md)、[GEMINI.md](GEMINI.md)。
+- 仓库：[Gitee](https://gitee.com/itxinfei/itxinfei-takeout) · [GitHub](https://github.com/itxinfei/itxinfei-takeout) · [Releases](https://gitee.com/itxinfei/itxinfei-takeout/releases)。
 
-<div align="center">
+## 边界与限制
 
-<table>
-<tr>
-<td align="center" width="50%">
+- **教学 / 演示定位**：本仓用于学习餐饮全栈架构与二次开发，`docs/demo/` 为静态 mock，不连接真实后端；项目不提供餐饮经营资质、外卖平台入驻代理或运营服务。
+- **支付与资金合规**：支付、提现、退款与回调为教学骨架，**不接真实资金、不提供清算 / 资金池 / 二清**；生产收款与提现必须接入持牌支付机构，实现真实签名验签（当前回调在密钥缺失时 fail-closed）、幂等、对账、退款、风控与敏感数据加密，不得无证从事支付结算业务。
+- **餐饮经营合规**：堂食 / 外卖经营须依法取得食品经营许可、落实食品安全与卫生管理、骑手配送与劳动用工合规，并遵守美团 / 饿了么 / 京东等平台的入驻与接口规则；仓内平台对接注释仅为技术参考，不代表已获授权。
+- **AI 输出边界**：AI 助手（OpenAI 兼容 / 百度适配器）生成内容仅供开发与演示参考，不构成经营、营养、法律或医疗建议；模型服务由第三方提供，使用方须自行配置密钥、评估数据隐私与内容安全，并对输入输出负责。
+- **开源许可传染性**：默认 **AGPL-3.0** 要求网络服务场景下也向用户提供对应源代码；若需闭源商用或规避 AGPL 传染性，须按 [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md) 购买商业授权。
+- **安全为教学实现**：多租户隔离、CSRF、限流、BCrypt、Jasypt 等机制可作参考，但生产环境仍需安全加固、依赖漏洞治理、渗透测试、密钥管理与备份容灾；示例配置与默认密码（`admin/123456`）必须在首次部署时更换。
+- **数据与迁移**：`xinfei.sql` 与 Flyway 脚本口径随版本演进，表数量与种子数据以脚本实际内容为准；生产迁移前务必备份并在预发环境验证。
+- **无 SLA 承诺**：项目按 AGPL-3.0 / 商业许可条款提供，不附带可用性、安全性、资金安全或合规保证。
 
-### 付费技术服务
+## 开源版与商业交付
 
-本项目采用双许可：默认 [AGPL-3.0](./LICENSE)，可免费使用、修改、分发，包括商业用途；通过网络向用户提供服务时，须按协议第 13 条公开修改后的完整源码。闭源商用（私有化交付不公开源码、二次开发转售、闭源 SaaS）需购买商业许可，详见 [LICENSE-COMMERCIAL.md](./LICENSE-COMMERCIAL.md)。作者另外提供付费的技术支持：
+- 本仓默认以 **AGPL-3.0** 协议开源（见 [LICENSE](LICENSE)）；如需闭源商用、私有化交付或规避 AGPL 传染，可联系购买**商业授权**（见 [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md)）。
+- 若需要在开源版基础上提供**餐饮系统定制开发、外卖 / 支付对接、AI 助手接入、私有化部署、运维培训或商业授权**，可参考商业交付方案：
+  - [在线查看方案](docs/paid/商业交付方案-takeout.md)　·　[下载 Word 版](docs/paid/商业交付方案-takeout.docx)
+  - 咨询与报价：[itxinfei@gmail.com](mailto:itxinfei@gmail.com)（餐饮 / 支付类项目请先说明经营场景与合规要求）
 
-- 二次开发与功能定制（对接平台、新增业务、UI 调整）
-- 私有化部署交付（服务器、域名、支付商户配置）
-- 项目讲解与毕设答疑（架构、源码、面试考点）
-- 全量建库脚本和演示数据
-- 日常技术答疑与长期维护
+## 授权与联系
 
-</td>
-<td align="center" width="50%">
+- 开源协议：[AGPL-3.0](LICENSE)；商业授权：[LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md)。
+- 作者：心飞为你飞（itxinfei）。
+- 邮箱：[itxinfei@gmail.com](mailto:itxinfei@gmail.com)
+- Gitee：[gitee.com/itxinfei](https://gitee.com/itxinfei) · GitHub：[github.com/itxinfei](https://github.com/itxinfei)
+- 微信公众号「心飞为你飞」：
 
-### 加入社区
+<p align="center"><img src="docs/心飞为你飞.jpg" alt="心飞为你飞公众号" width="180"/></p>
 
-<img src="docs/心飞为你飞.jpg" width="170" alt="微信公众号二维码" style="border-radius:8px;border:1px solid #e5e7eb;">
+## 常见问题（FAQ）
 
-<sub>扫码关注微信公众号「心飞为你飞」</sub>
+**1. 为什么是 AGPL-3.0 又有商业许可？**
+项目采用双许可：默认 AGPL-3.0（开源、网络服务也需开源衍生作品）；若需闭源商用或规避 AGPL 传染性，可按 [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md) 购买商业授权。
 
-<br>
+**2. 管理后台在哪里？为什么没有 admin 的 npm 工程？**
+管理后台是后端托管的静态资源，启动后访问 <http://localhost:8080/backend/index.html>（`admin / 123456`），源码位于 `src/main/resources/backend`；`front`、`rider` 同理。仓库内的 npm 工程只有 `miniapp/` UniApp monorepo 与 `tests/` E2E 工程。
 
-仓库：[gitee.com/itxinfei/itxinfei-takeout](https://gitee.com/itxinfei/itxinfei-takeout)　·　[github.com/itxinfei/itxinfei-takeout](https://github.com/itxinfei/itxinfei-takeout)<br>
-官网：[itxinfei.github.io/itxinfei-takeout](https://itxinfei.github.io/itxinfei-takeout/)　·　[itxinfei-takeout.pages.dev](https://itxinfei-takeout.pages.dev/)<br>
-API 文档：[GitHub Pages](https://itxinfei.github.io/itxinfei-takeout/api.html)　·　[Cloudflare](https://itxinfei-takeout.pages.dev/api.html)　·　文档站：[GitHub Pages](https://itxinfei.github.io/itxinfei-takeout/doc.html)　·　[Cloudflare](https://itxinfei-takeout.pages.dev/doc.html)
+**3. `miniapp/` 为什么是 monorepo？**
+顾客、骑手、员工三端（`apps/customer`、`apps/rider`、`apps/staff`）共用 `packages/shared`，便于复用组件、接口与类型；各端按自身 `package.json` 的 scripts 构建 H5 / 小程序 / App。
 
-</td>
-</tr>
-</table>
+**4. Flyway 默认开启吗？表数量是多少？**
+当前 `application.yml` 中 `flyway.enabled=${FLYWAY_ENABLED:false}`，**默认关闭**，需要时通过环境变量 `FLYWAY_ENABLED=true` 开启；`xinfei.sql` 与 V1/V10/V12/V13 等迁移合计约百张表，具体以脚本为准，约定见 [docs/FLYWAY_MIGRATION.md](docs/FLYWAY_MIGRATION.md)。
 
-<br>
+**5. AI 助手用的是什么模型？**
+`module/ai` 自实现了 OpenAI 兼容适配器（`OpenAICompatibleAdapter`）与百度适配器（`BaiduAdapter`），通过 HTTP 调用，未引入 spring-ai；模型类型、Base URL 与 API Key 由配置 / 环境变量注入，支持多模态图片附件。
 
-### 如果这个项目对你有帮助，欢迎点个 Star
+**6. 可以直接接真实支付和提现吗？**
+当前为教学骨架，不接真实资金、不提供清算或资金池；生产收款 / 提现须接入持牌支付机构，配置真实密钥与签名校验（回调 fail-closed），并完善幂等、对账、退款、风控与加密。
 
-<a href="https://gitee.com/itxinfei/itxinfei-takeout"><img src="docs/badges/shield-41.svg" alt="Star"></a>
+**7. 在线演示怎么进？**
+访问 [GitHub Pages](https://itxinfei.github.io/itxinfei-takeout/) 或 [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/)，输入访问码 `itxinfei`，使用 `admin / 123456` 查看后台、点餐 H5、骑手端与微信点餐静态演示；在线页面不连接真实后端。
 
-<br>
+**8. 如何编译验证？测试有多少？**
+在仓库根目录执行 `mvn -DskipTests compile`，2026-12-19 本机 JDK 25 环境验证 EXIT=0；项目文档称包含千余个自动化测试（旧 README 约 1160 个 `@Test`，配置注释另提约 1019 个，口径随版本变化），本轮未执行测试，实际以 `mvn test` 与 `tests/` 为准。
 
-### 联系作者
+**9. 安全机制可以直接用于生产吗？**
+多租户、CSRF、限流、BCrypt、Jasypt、会话落 Redis 等为教学级实现，可作参考；生产仍需更换默认密码与密钥、开启支付验签、做依赖漏洞治理、渗透测试、备份容灾与最小权限配置。
 
-<p align="center">
-  <img src="docs/badges/contact-qq.svg" height="28" alt="QQ 747011882">　
-  <img src="docs/badges/contact-mail.svg" height="28" alt="邮箱 itxinfei@gmail.com">　
-  <a href="https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0"><img src="docs/badges/contact-group.svg" height="28" alt="QQ 群 661543188"></a>
-</p>
+## 参与贡献
 
-<p align="center"><sub>部署、二次开发、毕设答疑加 QQ 或发邮件，群内提问响应更快；商务合作直接加 QQ</sub></p>
-<p align="center"><sub>Gitee <a href="https://gitee.com/itxinfei">itxinfei</a> · GitHub <a href="https://github.com/itxinfei">itxinfei</a></sub></p>
+欢迎提交 Issue 与 Pull Request。提交前请阅读：
 
-</div>
+- [CONTRIBUTING.md](CONTRIBUTING.md)：贡献流程与提交规范；
+- [agents.md](agents.md)：仓库结构与协作约定；
+- [CLAUDE.md](CLAUDE.md)：AI 协作与构建约定；
+- [SECURITY.md](SECURITY.md)：安全问题披露；
+- [README.en.md](README.en.md)：English README。
 
-## 商业交付方案
-
-本仓源码以 Apache-2.0 协议开源，可自由修改与商用，不收授权费。若需要在此基础上部署上线、按你的业务改造，或由我方承担交付，请先看方案：
-
-- [在线查看方案](docs/paid/商业交付方案-takeout.md)　|　[下载 Word 版](docs/paid/商业交付方案-takeout.docx)
-- 咨询与报价：itxinfei@gmail.com
+所有仓库主分支统一为 `master`；提交邮箱使用 `itxinfei@gmail.com`。提交前请确保后端 `mvn -DskipTests compile` 通过、移动端构建通过，并避免提交 `target/`、`node_modules/`、`dist/` 等构建产物；涉及支付、提现、AI、租户与隐私的改动须附带说明与测试，不得提交真实密钥、支付凭据或用户隐私数据。
