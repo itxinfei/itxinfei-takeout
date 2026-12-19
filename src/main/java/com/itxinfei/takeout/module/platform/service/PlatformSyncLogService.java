@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * 平台同步日志服务
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 public interface PlatformSyncLogService extends IService<PlatformSyncLog> {

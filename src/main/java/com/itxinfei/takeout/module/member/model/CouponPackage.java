@@ -18,7 +18,7 @@ import java.util.List;
  * 付费券包实体（O-18）：多张优惠券打包售卖；一期口径：包内每模板限一张
  * （受 coupon_user.uk_member_template 约束，放开需迁移改造，未做）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @Data

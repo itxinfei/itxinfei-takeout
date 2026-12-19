@@ -20,7 +20,7 @@ import com.itxinfei.takeout.module.dish.mapper.DishMapper;
  *   <li>用户画像摘要缓存：减少重复计算</li>
  * </ul>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-20
  */
 @Slf4j

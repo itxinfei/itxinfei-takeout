@@ -10,7 +10,7 @@ import org.apache.ibatis.annotations.Select;
 /**
  * 支付渠道配置 Mapper
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Mapper

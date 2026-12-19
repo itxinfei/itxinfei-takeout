@@ -9,7 +9,7 @@ import java.util.Map;
  * 消除两套口径漂移的风险。</p>
  * <p>参数统一走原始字符串 Map（与 @RequestParam / params_json 同构），由实现负责解析与校验。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 public interface ExportDataService {

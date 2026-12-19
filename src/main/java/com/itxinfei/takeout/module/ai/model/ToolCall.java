@@ -11,7 +11,7 @@ import lombok.NoArgsConstructor;
  * OpenAI 协议中 id 为 tool_call_id，Anthropic 协议中 id 为 tool_use 块 id，
  * 均在适配器层归一化到本结构。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 @Data

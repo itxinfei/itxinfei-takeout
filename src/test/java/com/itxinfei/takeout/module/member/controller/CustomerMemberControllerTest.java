@@ -33,7 +33,7 @@ import static org.mockito.Mockito.when;
  * CustomerMemberController 纯 Mockito 单元测试。
  * 覆盖自助开通、发起充值、充值状态查询的正常路径与登录/归属/参数校验。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @ExtendWith(MockitoExtension.class)

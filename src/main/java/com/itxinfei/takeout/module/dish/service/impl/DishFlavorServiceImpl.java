@@ -14,7 +14,7 @@ import java.util.List;
 /**
  * 菜品口味服务实现类
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Service

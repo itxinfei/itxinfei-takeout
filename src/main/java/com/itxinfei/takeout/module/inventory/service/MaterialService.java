@@ -15,7 +15,7 @@ import java.util.Map;
  * </p>
  * <p>提供原料信息维护、分页查询、库存预警等功能</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface MaterialService extends IService<Material> {

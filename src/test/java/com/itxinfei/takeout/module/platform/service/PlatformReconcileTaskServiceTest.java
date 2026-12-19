@@ -15,7 +15,7 @@ import static org.junit.jupiter.api.Assertions.*;
 /**
  * 平台对账服务测试
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 @SpringBootTest

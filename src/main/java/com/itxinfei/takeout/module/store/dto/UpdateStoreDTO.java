@@ -12,7 +12,7 @@ import java.math.BigDecimal;
  * 白名单字段，防止 mass assignment 攻击
  * 注意：passwordType（Tenant）和 parentTenantId（StoreInfo）不在白名单中
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-23
  */
 @Data

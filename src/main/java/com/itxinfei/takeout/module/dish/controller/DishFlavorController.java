@@ -27,7 +27,7 @@ import java.util.List;
 /**
  * 菜品口味管理
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-14
  */
 @RestController

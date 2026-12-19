@@ -35,7 +35,7 @@ import java.util.concurrent.ConcurrentHashMap;
  * 精度低于 Redis 全局计数），仅作兜底；{@link #cleanExpiredLocalAttempts()} 定时清理过期条目
  * 避免内存泄漏。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-16
  */
 @Slf4j

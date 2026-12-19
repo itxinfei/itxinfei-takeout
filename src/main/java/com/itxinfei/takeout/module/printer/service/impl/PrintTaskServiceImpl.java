@@ -30,7 +30,7 @@ import org.springframework.transaction.annotation.Transactional;
  * <p>统计走自定义 {@code @InterceptorIgnore(tenantLine = "true")} 的 countBy，
  * 支持门店员工（tenantId 非空）与总部超管（tenantId 为空=跨门店全部）两种视角。</p>
  *
- * @author AI
+ * @author itxinfei
  * @since 2026-08-30
  */
 @Service

@@ -22,7 +22,7 @@ import org.springframework.web.bind.annotation.RestController;
 /**
  * 后厨出餐大屏（KDS）：工单拉取、制作状态流转、看板聚合。全部为后厨员工操作，类级鉴权。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-13
  */
 @Slf4j

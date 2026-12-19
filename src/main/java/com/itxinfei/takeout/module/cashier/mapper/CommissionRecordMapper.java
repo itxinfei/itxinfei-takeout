@@ -7,7 +7,7 @@ import org.apache.ibatis.annotations.Mapper;
 /**
  * 员工提成记录 Mapper
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @Mapper

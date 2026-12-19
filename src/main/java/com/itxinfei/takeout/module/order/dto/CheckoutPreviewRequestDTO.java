@@ -10,7 +10,7 @@ import java.io.Serializable;
  * 结算预览请求（C 端 /api/order/preview 入参）。
  * <p>金额一律不接收前端值，全部由服务端按购物车重核。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-24
  */
 @Data

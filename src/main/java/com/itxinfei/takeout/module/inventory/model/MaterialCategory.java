@@ -15,7 +15,7 @@ import java.time.LocalDateTime;
 /**
  * 物料分类
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

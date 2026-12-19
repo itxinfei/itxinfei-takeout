@@ -32,7 +32,7 @@ import java.util.List;
  * 经 FilterRegistrationBean 显式注册（order=0，原 @Order(0)，最先执行），
  * 确保安全头在所有响应中都能被设置（包括被 CsrfFilter(order=2) 拒绝的请求）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-27
  */
 @Slf4j

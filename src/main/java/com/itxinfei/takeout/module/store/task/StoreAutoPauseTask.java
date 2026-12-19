@@ -34,7 +34,7 @@ import java.util.List;
  * 多实例经 Redis 分布式锁保证单节点执行；BaseContext 按租户设置/恢复（租户插件注入）。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @Slf4j

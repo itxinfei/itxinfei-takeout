@@ -22,7 +22,7 @@ import java.util.Set;
  * MyBatis-Plus配置类，配置多租户插件和分页插件。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

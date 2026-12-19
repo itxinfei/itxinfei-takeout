@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
  * 门店每日经营汇总
  * 总部控制台聚合各门店经营数据的快照表
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

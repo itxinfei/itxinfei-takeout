@@ -19,7 +19,7 @@ import java.lang.annotation.Target;
  * 确保只有员工会话可以进入（门店店长 STORE_MANAGER 属员工会话，不受影响）。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-20
  */
 @Target({ElementType.METHOD, ElementType.TYPE})

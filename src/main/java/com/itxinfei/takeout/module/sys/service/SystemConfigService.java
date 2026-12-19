@@ -12,7 +12,7 @@ import java.util.Map;
  * </p>
  * <p>提供键值对配置的多租户支持（租户级/全局级）、批量查询等功能</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface SystemConfigService extends IService<SystemConfig> {

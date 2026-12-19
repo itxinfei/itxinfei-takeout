@@ -25,7 +25,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
  * {@code MybatisPlusConfig.IGNORE_TABLES} 里；一旦漏配，TenantLineInnerInterceptor 会给
  * 每条 SQL 追加 {@code WHERE tenant_id = ?}，CRUD 直接报 Unknown column 异常。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-27
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

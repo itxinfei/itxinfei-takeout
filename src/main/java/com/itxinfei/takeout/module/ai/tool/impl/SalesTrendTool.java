@@ -22,7 +22,7 @@ import static com.itxinfei.takeout.module.ai.tool.ToolSchemas.object;
  * <p>复用仪表盘单条聚合 SQL + Redis 30 分钟缓存，避免逐天 N+1 查询；
  * 每日营业额口径为已完成订单(status=4)。days 仅开放 7/14/30，与仪表盘口径一致。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 @Component

@@ -14,7 +14,7 @@ import java.time.LocalDateTime;
 /**
  * 采购订单明细实体类
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

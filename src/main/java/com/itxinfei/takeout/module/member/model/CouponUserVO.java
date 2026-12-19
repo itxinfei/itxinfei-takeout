@@ -13,7 +13,7 @@ import java.time.LocalDateTime;
  * 在用户领券记录 {@link CouponUser} 基础上，关联模板 {@link CouponTemplate}
  * 补充名称/类型/面额等展示字段，避免 C 端直接渲染裸 CouponUser 导致金额恒为 0、名称缺失。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-18
  */
 @Data

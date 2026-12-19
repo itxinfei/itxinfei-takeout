@@ -27,7 +27,7 @@ import java.util.List;
  * <p>2026-09-30：MAX_ROUNDS 3→4。对比类复合问题（"本月 vs 上月营业额+建议"）至少需要
  * 3-4 次工具调用，原 2 个工具轮容易撞上限后被迫用残缺数据作答。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 @Slf4j

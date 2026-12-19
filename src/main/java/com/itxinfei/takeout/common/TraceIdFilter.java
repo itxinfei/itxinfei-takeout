@@ -38,7 +38,7 @@ import java.util.UUID;
  * 统一改由 FilterRegistrationBean 显式注册（@WebFilter 机制下 @Order 本就不生效，
  * 顺序此前实际未定义）。
  *
- * @author AI
+ * @author itxinfei
  * @since 2026-08-22
  */
 @Slf4j

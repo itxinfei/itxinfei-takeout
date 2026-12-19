@@ -22,7 +22,7 @@ import jakarta.servlet.http.HttpSession;
  * <p>与 {@link RiderGuardAspect} 同理：生产环境 {@code LoginCheckFilter} 已写入上下文（同值幂等），
  * 本切面在其未生效的 MockMvc / 异步等场景下兜底，保证 Controller 能取到当前用户与其租户。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 @Slf4j

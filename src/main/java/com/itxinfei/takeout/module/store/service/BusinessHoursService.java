@@ -4,7 +4,7 @@ package com.itxinfei.takeout.module.store.service;
  * 营业时间与暂停接单服务
  * 校验当前时间是否在营业时间内，管理暂停接单状态
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-12
  */
 public interface BusinessHoursService {

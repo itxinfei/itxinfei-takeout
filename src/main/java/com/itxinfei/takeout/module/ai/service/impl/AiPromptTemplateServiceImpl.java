@@ -31,7 +31,7 @@ import java.util.concurrent.ConcurrentHashMap;
  * <p>P5 运营闭环：写操作前自动快照历史（版本递增可回滚）；findEffective 带 60s TTL
  * 缓存 + 写操作即时失效，消除每条消息的热点读；读取失败静默降级 yml。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Slf4j

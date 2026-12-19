@@ -15,7 +15,7 @@ import java.time.LocalDateTime;
 /**
  * 配送费阶梯规则实体
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @Data

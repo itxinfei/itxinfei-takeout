@@ -10,7 +10,7 @@ import com.itxinfei.takeout.module.dining.vo.QueueStatsVO;
  * </p>
  * <p>提供顾客取号、叫号、取消排队等功能</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface QueueService extends IService<QueueRecord> {

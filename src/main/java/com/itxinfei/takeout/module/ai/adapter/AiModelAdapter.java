@@ -13,7 +13,7 @@ import java.util.List;
  * AI模型适配器接口（策略模式）
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-10
  */
 public interface AiModelAdapter {

@@ -10,7 +10,7 @@ import java.time.LocalDateTime;
  * </p>
  * <p>提供桌台预订、确认、取消、到店签到等功能</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface ReservationService extends IService<Reservation> {

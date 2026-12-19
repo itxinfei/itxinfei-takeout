@@ -5,7 +5,7 @@ import org.springframework.context.ApplicationEvent;
 /**
  * 订单领域事件基类
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-17
  */
 public class OrderDomainEvent extends ApplicationEvent {

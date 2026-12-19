@@ -29,7 +29,7 @@ import java.util.concurrent.atomic.AtomicInteger;
  * 慢查询在驱动层被打断、worker 线程得以回收，避免「future.cancel(true) 打不断
  * JDBC socket 读 → 固定 4 线程被永久占满，工具调用降级到重启才恢复」。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 @Slf4j

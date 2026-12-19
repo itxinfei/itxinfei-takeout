@@ -51,7 +51,7 @@ import java.util.stream.Collectors;
 /**
  * 菜品管理
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @RestController

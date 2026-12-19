@@ -30,7 +30,7 @@ import java.util.TreeMap;
  * OpenAI兼容格式适配器，支持所有实现了OpenAI /v1/chat/completions接口的模型。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-10
  */
 @Slf4j

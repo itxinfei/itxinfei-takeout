@@ -12,7 +12,7 @@ import java.math.BigDecimal;
 /**
  * 菜品食材关联保存DTO
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-22
  */
 @Data

@@ -9,7 +9,7 @@ import org.apache.ibatis.annotations.Mapper;
  * <p>sms_send_log 无 tenant_id 列，已在 tenant-tables.yml 的 ignore-tables 白名单中，
  * 查询无需 {@code @InterceptorIgnore}（与 permission/region 等全局表同理）。</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-10-19
  */
 @Mapper

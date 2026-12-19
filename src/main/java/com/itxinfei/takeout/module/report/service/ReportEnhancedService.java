@@ -6,7 +6,7 @@ import java.util.Map;
 /**
  * Enhanced Report Service Interface
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 public interface ReportEnhancedService {

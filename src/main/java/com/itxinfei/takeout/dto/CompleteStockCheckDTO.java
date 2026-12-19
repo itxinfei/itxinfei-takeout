@@ -12,7 +12,7 @@ import java.util.List;
  * 完成盘点请求DTO
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 @Data

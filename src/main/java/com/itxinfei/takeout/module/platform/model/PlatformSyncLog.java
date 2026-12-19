@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
  * 记录每次与外卖平台交互的请求/响应，用于对账和异常追踪。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 @Data

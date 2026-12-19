@@ -23,7 +23,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * C 端积分兑换优惠券接口测试（P1-5）：POST /front/coupon/exchange/{templateId}。
  * 校验兑换成功后积分扣减、OUT 流水、coupon_user 落库；积分不足 / 券不支持积分兑换返回 422。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-29
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

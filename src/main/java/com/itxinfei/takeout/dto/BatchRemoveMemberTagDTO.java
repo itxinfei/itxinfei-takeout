@@ -11,7 +11,7 @@ import java.util.List;
  * 批量删除会员标签请求DTO
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 @Data

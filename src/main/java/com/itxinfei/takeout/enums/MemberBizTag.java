@@ -7,7 +7,7 @@ import lombok.Getter;
  * 会员业务标签枚举，用于会员画像和精准营销
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-10
  */
 @Getter

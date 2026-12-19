@@ -37,7 +37,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * O-11 集成测试：供应商未结清欠款回填（supplier_settlement 真实数据源）
  * + 套餐 BOM 成本试算（dish_cost 口径，缺成本按 0 计并标注）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

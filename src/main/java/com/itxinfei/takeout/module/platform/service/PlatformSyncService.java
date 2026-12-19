@@ -10,7 +10,7 @@ import java.util.List;
  * 编排各平台适配器的调用，实现订单拉取、状态回传、商品同步等核心流程。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 public interface PlatformSyncService {

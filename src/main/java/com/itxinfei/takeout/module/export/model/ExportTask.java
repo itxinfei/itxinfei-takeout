@@ -17,7 +17,7 @@ import java.time.LocalDateTime;
  * <p>导出中心各类型导出改为「提交即落库排队、后台异步生成文件、任务中心下载」：
  * status 走 0 排队中 → 1 生成中 → 2 已完成 / 3 失败 的单向流转。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @Data

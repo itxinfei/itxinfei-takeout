@@ -26,7 +26,7 @@ import java.util.Map;
 /**
  * 菜品评价服务实现类
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Service

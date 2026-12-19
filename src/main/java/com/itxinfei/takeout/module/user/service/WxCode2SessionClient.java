@@ -20,7 +20,7 @@ import java.util.Map;
  * 放本地 application-dev.yml（gitignore），application.yml 只留空占位。</p>
  * <p>测试可注入 {@code @MockitoBean} 替换本组件，规避真实外网调用。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-22
  */
 @Slf4j

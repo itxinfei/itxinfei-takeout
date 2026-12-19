@@ -11,7 +11,7 @@ import java.util.Map;
  * 会员标签服务接口
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface MemberTagService extends IService<MemberTag> {

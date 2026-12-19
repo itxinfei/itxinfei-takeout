@@ -25,7 +25,7 @@ import org.springframework.context.annotation.Configuration;
  * <p>过滤器自身"未登录→401 / CSRF 缺失→403"的拦截行为，由针对过滤器的独立单元测试覆盖，
  * 不依赖 MockMvc 全链路。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-02
  */
 @Configuration(proxyBeanMethods = false)

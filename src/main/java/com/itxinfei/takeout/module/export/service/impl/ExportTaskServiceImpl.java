@@ -35,7 +35,7 @@ import java.util.Map;
  * 由 taskId+格式确定性推导（下载/清扫共用同一函数，无需存路径列）；
  * 目录非静态伺服，读取只经带会话鉴权的下载端点。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @Slf4j

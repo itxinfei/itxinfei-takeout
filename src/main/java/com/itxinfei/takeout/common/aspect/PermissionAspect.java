@@ -40,7 +40,7 @@ import java.util.concurrent.TimeUnit;
  * 超级管理员（roleKey=admin）直接放行，无需权限校验。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 @Slf4j

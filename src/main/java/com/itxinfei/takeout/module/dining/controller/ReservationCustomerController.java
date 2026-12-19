@@ -29,7 +29,7 @@ import java.util.List;
  * 与员工端 {@link ReservationController}（/api/dining/reservation，@RequireEmployee）分离：
  * 本控制器只暴露创建预订 / 查本人预订 / 本人取消。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-29
  */
 @Slf4j

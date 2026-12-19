@@ -9,7 +9,7 @@ import java.util.Map;
  * </p>
  * <p>提供日报、菜品排行、时段分析、支付分析及报表导出等功能</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface ReportService {

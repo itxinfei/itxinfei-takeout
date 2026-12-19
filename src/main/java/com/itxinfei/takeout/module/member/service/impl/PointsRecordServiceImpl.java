@@ -26,7 +26,7 @@ import java.util.Map;
 /**
  * 积分记录服务实现
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

@@ -29,7 +29,7 @@ import java.io.IOException;
  * 2. 前端保存Token到Cookie/SessionStorage，后续POST/PUT/DELETE请求携带在X-CSRF-Token头部
  * 3. 后端验证请求头中的Token与Session中的Token是否一致
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-23
  */
 // 注册方式（2026-10-02 P0 修复）：原 @WebFilter + @Order(1) + @Profile("!dev") 经

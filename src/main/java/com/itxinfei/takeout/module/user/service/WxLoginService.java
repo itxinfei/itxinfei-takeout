@@ -18,7 +18,7 @@ import java.util.Base64;
  * 绑定完成后，下次 wxLogin 凭 openid 直接登录。</p>
  * <p>安全：ticket 一次性消费（消费即删）、短 TTL、高熵不可猜测；openid 不回传给前端。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-22
  */
 @Slf4j

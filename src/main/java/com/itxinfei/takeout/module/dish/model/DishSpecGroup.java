@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
  * 菜品规格组实体
  * 例如：份量、辣度、温度等
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @Data

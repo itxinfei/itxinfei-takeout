@@ -18,7 +18,7 @@ import java.time.LocalDateTime;
 /**
  * 优惠券模板
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

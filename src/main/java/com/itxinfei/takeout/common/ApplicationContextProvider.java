@@ -9,7 +9,7 @@ import org.springframework.stereotype.Component;
  * ApplicationContext 工具类
  * 用于在非Spring管理的对象中获取Bean
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Component

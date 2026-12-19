@@ -20,7 +20,7 @@ import java.time.LocalDateTime;
  * <p>状态枚举：{@code 0 待处理, 1 已处理, 2 已转单, 3 已关闭}；
  * 异常类型：{@code 1 联系不上顾客, 2 商品破损, 3 地址有误, 4 顾客拒收, 5 申请转单, 6 其他}。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 @Data

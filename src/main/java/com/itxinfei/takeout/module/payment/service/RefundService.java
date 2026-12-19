@@ -10,7 +10,7 @@ import java.math.BigDecimal;
  * 已成功支付的支付单并全额退款，无 SUCCESS 支付单时直接返回 false（未支付无需退款）。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-30
  */
 public interface RefundService {

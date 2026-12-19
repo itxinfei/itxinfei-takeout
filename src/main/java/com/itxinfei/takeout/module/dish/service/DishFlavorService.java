@@ -10,7 +10,7 @@ import java.util.List;
  * 菜品口味服务接口，提供菜品口味数据的增删改查功能
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface DishFlavorService extends IService<DishFlavor> {

@@ -12,7 +12,7 @@ import java.util.Map;
  * 沿用其原有验签逻辑；真实渠道（APIv3）的回调改由独立的通知解析器处理。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 public interface MapNotifyCapable {

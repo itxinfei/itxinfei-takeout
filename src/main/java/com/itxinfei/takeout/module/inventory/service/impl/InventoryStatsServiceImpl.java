@@ -57,7 +57,7 @@ import org.springframework.transaction.annotation.Transactional;
  * 进销存统计服务实现
  * <p>域4 改造：从 InventoryStatsController 下沉，封装所有跨 Mapper 聚合查询</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-22
  */
 @Slf4j

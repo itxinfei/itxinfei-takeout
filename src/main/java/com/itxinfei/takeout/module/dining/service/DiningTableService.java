@@ -19,7 +19,7 @@ import java.util.Map;
  * </p>
  * <p>提供桌台状态管理、分页查询等功能</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface DiningTableService extends IService<DiningTable> {

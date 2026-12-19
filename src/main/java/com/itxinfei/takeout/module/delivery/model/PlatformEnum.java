@@ -3,7 +3,7 @@ package com.itxinfei.takeout.module.delivery.model;
 /**
  * 配送平台枚举
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 public enum PlatformEnum {

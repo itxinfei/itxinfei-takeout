@@ -18,7 +18,7 @@ import java.util.Map;
  * 总部控制台Dashboard控制器
  * 提供跨门店经营数据汇总、排行等接口
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @RequiresAdmin

@@ -24,7 +24,7 @@ import java.util.List;
  * 删除恒带 {@code record_time < cutoff} 条件（符合无界 DELETE 红线）。留存天数与开关走配置，
  * 默认保留 30 天（{@code xinfei.delivery.location-retention-days}），无需改代码即可调整。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-19
  */
 @Slf4j

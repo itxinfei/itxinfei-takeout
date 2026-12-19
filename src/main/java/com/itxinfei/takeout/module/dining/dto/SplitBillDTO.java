@@ -13,7 +13,7 @@ import java.io.Serializable;
  * 将订单拆分为多份子订单分别结算，适用于多人 AA 场景。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-31
  */
 @Data

@@ -7,7 +7,7 @@ import java.util.List;
  * <p>三级降级：ngram FULLTEXT 预取候选 + 内存向量余弦 TopN → 无向量时 FULLTEXT 相关性排序 →
  * LIKE 兜底；任何异常返回空列表，绝不阻断聊天。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 public interface KnowledgeRetrievalService {

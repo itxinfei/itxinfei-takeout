@@ -44,7 +44,7 @@ import java.util.Map;
  * 通过适配器注册表将请求分发给对应格式的适配器。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-10
  */
 @Slf4j

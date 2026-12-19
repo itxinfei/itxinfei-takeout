@@ -57,7 +57,7 @@ import static com.itxinfei.takeout.module.payment.model.PaymentOrder.STATUS_SUCC
  * {@code @Transactional(REQUIRES_NEW)} 把整个方法（含 Redis 锁等待 + 渠道 HTTP）包进长事务的资损定性错误。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-30
  */
 @Slf4j

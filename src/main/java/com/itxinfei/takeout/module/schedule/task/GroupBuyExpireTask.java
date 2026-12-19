@@ -22,7 +22,7 @@ import java.util.List;
  * 1. Redis 分布式锁防多实例并发处理同一批活动
  * 2. 遍历活跃租户设置 BaseContext，确保 MyBatis-Plus 租户拦截器正确过滤
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-09-01
  */
 @Slf4j

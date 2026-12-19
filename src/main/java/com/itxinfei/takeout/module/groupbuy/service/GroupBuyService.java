@@ -10,7 +10,7 @@ import com.itxinfei.takeout.module.groupbuy.model.GroupBuyParticipation;
  * 拼团活动服务接口
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-01
  */
 public interface GroupBuyService extends IService<GroupBuyCampaign> {

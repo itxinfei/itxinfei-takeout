@@ -46,7 +46,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * - 写操作（POST/PUT/DELETE）通过 withCsrfToken 注入有效的 CSRF token
  * - 提现状态机：PENDING(0) → APPROVED(1) → PAID(2)；PENDING(0) 可 review/cancel
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-28
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

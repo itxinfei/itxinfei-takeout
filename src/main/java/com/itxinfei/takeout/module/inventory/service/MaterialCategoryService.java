@@ -10,7 +10,7 @@ import com.itxinfei.takeout.module.inventory.model.MaterialCategory;
  * </p>
  * <p>管理原料分类信息（如蔬菜、肉类、调料等）</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface MaterialCategoryService extends IService<MaterialCategory> {

@@ -13,7 +13,7 @@ import java.util.Map;
 /**
  * 营销活动服务接口
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 public interface MarketingService extends IService<FullReductionRule> {

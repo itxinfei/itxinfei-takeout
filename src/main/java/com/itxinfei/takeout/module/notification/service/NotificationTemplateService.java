@@ -13,7 +13,7 @@ import java.util.Map;
  * 封装通知模板的 CRUD 与状态切换，Controller 不再直接操作 Mapper，统一收敛到 Service 层。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-20
  */
 public interface NotificationTemplateService extends IService<NotificationTemplate> {

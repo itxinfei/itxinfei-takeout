@@ -6,7 +6,7 @@ import java.util.List;
  * 故障转移最终结果。
  *
  * @param <T> 成功时的值类型
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-26
  */
 public class FailoverResult<T> {

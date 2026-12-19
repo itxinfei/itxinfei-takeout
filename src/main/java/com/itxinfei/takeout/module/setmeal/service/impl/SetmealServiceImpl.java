@@ -32,7 +32,7 @@ import org.apache.commons.lang3.StringUtils;
 /**
  * 套餐服务实现类
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Service

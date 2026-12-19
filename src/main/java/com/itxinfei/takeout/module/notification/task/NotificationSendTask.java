@@ -25,7 +25,7 @@ import java.util.List;
  * 保证通知模板查询与租户上下文一致。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-04
  */
 @Slf4j

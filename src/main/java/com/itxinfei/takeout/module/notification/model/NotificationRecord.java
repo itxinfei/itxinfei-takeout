@@ -12,7 +12,7 @@ import java.time.LocalDateTime;
  * 通知发送记录实体
  * 记录每次短信/APP推送的发送详情与结果
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

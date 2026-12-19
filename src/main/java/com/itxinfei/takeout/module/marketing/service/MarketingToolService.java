@@ -16,7 +16,7 @@ import java.util.Map;
 /**
  * Marketing Tool Service Interface
  * 
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 public interface MarketingToolService extends IService<NewCustomerDiscount> {

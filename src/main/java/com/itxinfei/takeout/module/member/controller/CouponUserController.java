@@ -29,7 +29,7 @@ import org.springframework.web.bind.annotation.RequestParam;
  * 原先无权限注解导致任意 C 端登录用户可枚举他人券码/持券画像。类级 {@code @RequireEmployee} 收口；
  * C 端一律走 {@code /front/coupon/*}（session 绑定身份，归属安全）。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @RestController

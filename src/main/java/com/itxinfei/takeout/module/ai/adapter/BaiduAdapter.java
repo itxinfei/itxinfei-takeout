@@ -19,7 +19,7 @@ import java.util.Map;
  * 百度文心一言适配器，支持百度 ERNIE Bot 系列模型。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-10
  */
 @Slf4j

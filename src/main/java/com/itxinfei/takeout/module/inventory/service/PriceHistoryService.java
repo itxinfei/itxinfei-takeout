@@ -10,7 +10,7 @@ import java.util.List;
  * 价格历史服务接口
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-01
  */
 public interface PriceHistoryService extends IService<PriceHistory> {

@@ -73,7 +73,7 @@ import java.util.concurrent.TimeUnit;
  * 聚合支付控制器
  * 提供统一支付、退款、回调处理等接口
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

@@ -45,7 +45,7 @@ import java.util.UUID;
  * 故本身不是 Spring Bean，构造时注入复用的 SDK 服务、配置与二维码工具。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Slf4j

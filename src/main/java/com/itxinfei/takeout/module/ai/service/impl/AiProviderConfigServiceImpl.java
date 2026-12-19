@@ -40,7 +40,7 @@ import java.io.IOException;
  * AI供应商配置服务实现
  * <p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

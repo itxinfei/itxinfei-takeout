@@ -12,7 +12,7 @@ import java.io.Serializable;
  * 顾客换桌，订单与新桌台绑定，原桌台释放。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 @Data

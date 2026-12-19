@@ -13,7 +13,7 @@ import java.util.Map;
 /**
  * Finance Service Interface
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 public interface FinanceService extends IService<WithdrawalApplication> {

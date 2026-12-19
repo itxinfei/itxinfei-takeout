@@ -34,7 +34,7 @@ import java.util.stream.Collectors;
 /**
  * 后厨出餐（KDS）服务实现：从订单幂等拉单生成工单，驱动制作状态流转并聚合大屏看板。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-13
  */
 @Slf4j

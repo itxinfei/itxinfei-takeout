@@ -6,7 +6,7 @@ import jakarta.validation.ConstraintValidatorContext;
 /**
  * 枚举值校验器
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-15
  */
 public class EnumValueValidator implements ConstraintValidator<EnumValue, Integer> {

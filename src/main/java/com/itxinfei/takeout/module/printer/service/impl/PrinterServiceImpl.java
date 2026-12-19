@@ -28,7 +28,7 @@ import java.util.List;
  *
  * <p>注意：本类<b>禁止</b>类级 @Transactional。本方法为查询 + 单条记录插入，无需强事务。</p>
  *
- * @author AI
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Slf4j

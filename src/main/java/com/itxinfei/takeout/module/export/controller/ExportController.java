@@ -35,7 +35,7 @@ import java.util.Map;
  * <p>修改点（O-25）：数据构建逻辑整体抽取到 {@link ExportDataService}，
  * 本控制器只负责参数收集与文件响应构建；异步导出任务与同步端点共用同一数据口径。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

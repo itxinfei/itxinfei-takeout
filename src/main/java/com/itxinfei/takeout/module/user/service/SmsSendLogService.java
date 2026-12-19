@@ -7,7 +7,7 @@ import com.itxinfei.takeout.module.user.model.SmsSendLog;
  * 短信发送台账服务：落库一条记录 + 按日计数，作为 Redis 频控之外的 DB 权威兜底，
  * 防止 Redis 重启导致 sms:daily:* 计数键丢失而架空每日上限（见功能测试报告 §13）。
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-10-19
  */
 public interface SmsSendLogService extends IService<SmsSendLog> {

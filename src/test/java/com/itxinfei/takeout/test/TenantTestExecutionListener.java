@@ -14,7 +14,7 @@ import org.springframework.test.context.TestExecutionListener;
  * <p>通过 META-INF/spring.factories 注册，对全部 Spring 测试默认生效；
  * 需要跨租户的用例可在自身 @BeforeEach 显式 setCurrentTenantId 覆盖。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-25
  */
 public class TenantTestExecutionListener implements TestExecutionListener {

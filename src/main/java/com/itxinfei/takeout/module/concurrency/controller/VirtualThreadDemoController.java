@@ -33,7 +33,7 @@ import java.util.function.Supplier;
  *
  * <p>本类刻意使用 JDK 25 语法（record / var / ScopedValue）作为新特性示例。</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-10-20
  */
 @Tag(name = "JDK 25 并发特性演示", description = "虚拟线程与上下文传播的可观测演示端点")

@@ -10,7 +10,7 @@ import java.util.List;
  * 地址簿服务接口，提供地址簿的增删改查功能
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface AddressBookService extends IService<AddressBook> {

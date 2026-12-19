@@ -20,7 +20,7 @@ import java.util.Map;
  * 未配置时平台操作 fail-closed（返回 false），不再静默假成功。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-11
  */
 @Slf4j

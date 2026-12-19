@@ -16,7 +16,7 @@ import java.util.List;
 /**
  * 库存盘点
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

@@ -17,7 +17,7 @@ import java.util.UUID;
  * 微信支付渠道适配器，实现与微信支付平台的交互逻辑。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

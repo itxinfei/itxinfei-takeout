@@ -20,7 +20,7 @@ import java.util.List;
  * 每 10 分钟扫描一次，对预订时间已过宽限期仍为待确认/已确认的预订自动取消；
  * 已确认预订占用的桌台随之释放，避免店员忘记取消导致桌台长期停在预留态影响翻台。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-22
  */
 @Slf4j

@@ -37,7 +37,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * 1. 自提交单生成取餐码、source=SELF_PICKUP、收货地址为空；
  * 2. 外卖单不传地址仍被拒（回归，确保自提豁免不影响外卖必填）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-29
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

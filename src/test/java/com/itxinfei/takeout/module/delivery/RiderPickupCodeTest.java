@@ -28,7 +28,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * 取餐码核销测试（P0-6）：派单/抢单生成取餐码；取餐必须核销一致；
  * 错误码被拒；历史无码订单放行（避免存量数据被卡住）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

@@ -7,7 +7,7 @@ import lombok.Getter;
  * 外卖配送状态枚举
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Getter

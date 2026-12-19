@@ -15,7 +15,7 @@ import java.time.LocalDateTime;
  * <p>商家维护的知识条目（FAQ/长文本），保存后异步切块索引；
  * 按受众 audience 控制注入范围（C 端点餐场景仅见 CUSTOMER/BOTH，后台全场景见 MERCHANT/BOTH）。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Data

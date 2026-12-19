@@ -9,7 +9,7 @@ import java.util.Map;
  * <p>域4 改造：从 InventoryStatsController 下沉，Controller 不再直接操作 Mapper</p>
  * <p>封装进销存总览、采购趋势、库存趋势等聚合查询逻辑</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-22
  */
 public interface InventoryStatsService {

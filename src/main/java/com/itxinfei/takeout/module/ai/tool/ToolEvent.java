@@ -8,7 +8,7 @@ import lombok.Data;
  * <p>前端契约：{name, label, status, summary}，status ∈ running/done/error；
  * 同一次调用按 name 合并为状态条上的一条。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 @Data

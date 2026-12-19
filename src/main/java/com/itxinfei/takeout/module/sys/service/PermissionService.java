@@ -11,7 +11,7 @@ import java.util.Map;
  * </p>
  * <p>提供权限树构建、角色权限查询、菜单权限过滤等功能</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface PermissionService {

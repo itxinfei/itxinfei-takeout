@@ -33,7 +33,7 @@ import static org.mockito.Mockito.when;
  * <p>回归守卫：原实现把 LocalDateTime.toString()（ISO 带 T/毫秒）拼进平台 API，
  * 与拉单链路要求的 yyyy-MM-dd HH:mm:ss 不一致导致恢复实际拉不到单。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 class PlatformRecoveryTaskTest {

@@ -26,7 +26,7 @@ import java.util.concurrent.ConcurrentHashMap;
  * 配置变更时由 {@link #evict} / {@link #evictTenant} 驱逐后重建。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Component

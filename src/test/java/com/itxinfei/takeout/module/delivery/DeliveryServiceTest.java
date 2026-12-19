@@ -39,7 +39,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * BaseContext（防止线程复用串租户），因此连续两次 perform 的测试方法，
  * 必须在第二次 perform 前重新设置租户上下文。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

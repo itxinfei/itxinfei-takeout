@@ -15,7 +15,7 @@ import java.util.Map;
 /**
  * 浏览历史服务实现
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

@@ -8,7 +8,7 @@ import jakarta.validation.constraints.Min;
 /**
  * 叫号请求DTO
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

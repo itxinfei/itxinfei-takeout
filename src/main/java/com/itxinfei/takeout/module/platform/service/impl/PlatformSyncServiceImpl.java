@@ -39,7 +39,7 @@ import org.springframework.transaction.annotation.Transactional;
  * 支持重试机制和异常兜底，网络异常时自动重试最多 3 次。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 @Slf4j

@@ -24,7 +24,7 @@ import java.util.List;
  * {@code OrderStatusFlowServiceImpl} 的成熟实现，保证回补口径一致；
  * 仅依赖 order/dish/setmeal/inventory，不依赖 payment，避免循环依赖。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Service

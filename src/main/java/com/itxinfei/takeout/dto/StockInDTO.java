@@ -11,7 +11,7 @@ import java.math.BigDecimal;
 /**
  * 入库请求DTO
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

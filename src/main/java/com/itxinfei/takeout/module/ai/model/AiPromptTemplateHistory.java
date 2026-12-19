@@ -12,7 +12,7 @@ import java.time.LocalDateTime;
  * <p>模板每次更新/重置/回滚前自动把当前内容写入本表，支持运营回滚与变更追溯；
  * 与 {@link AiPromptTemplate} 同构但无 tenant_id（系统级表，已加入租户插件白名单）。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-30
  */
 @Data

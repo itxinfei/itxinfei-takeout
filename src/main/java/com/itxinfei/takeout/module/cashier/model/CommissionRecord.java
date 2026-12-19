@@ -18,7 +18,7 @@ import java.time.LocalDateTime;
  * <p>收银成功即按收银员当次比例快照落一条：基数 = 实收 - 找零，金额 = 基数 × 比例；
  * uk_commission_cashier（cashier_record_id 唯一）保证一单一提幂等。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @Data

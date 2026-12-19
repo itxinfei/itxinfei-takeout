@@ -6,7 +6,7 @@ import java.util.List;
 /**
  * 打印任务信息类
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

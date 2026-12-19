@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
 /**
  * 配送范围规则实体
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @Data

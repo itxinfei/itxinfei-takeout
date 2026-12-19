@@ -26,7 +26,7 @@ import java.util.TreeMap;
  * 并在各业务方法中调用 {@link #isMockOrUnconfigured(String)} / {@link #postPlatform(String, Map)}。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-15
  */
 @Slf4j

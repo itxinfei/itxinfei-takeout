@@ -17,7 +17,7 @@ import java.time.LocalDateTime;
 /**
  * 菜品评价实体类
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

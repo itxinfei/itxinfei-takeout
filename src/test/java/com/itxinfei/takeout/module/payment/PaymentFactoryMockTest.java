@@ -21,7 +21,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
  * 验证 mockMode=true 时工厂直接返回存量 mock 渠道（不触数据库/网络）、
  * 异常与可空语义，以及缓存驱逐方法在 mock 模式下安全无副作用。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 class PaymentFactoryMockTest {

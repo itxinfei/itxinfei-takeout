@@ -7,7 +7,7 @@ import lombok.Data;
  * 支付响应结果封装类。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

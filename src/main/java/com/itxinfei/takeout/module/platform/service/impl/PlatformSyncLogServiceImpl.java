@@ -27,7 +27,7 @@ import org.springframework.transaction.annotation.Transactional;
 /**
  * 平台同步日志服务实现
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 @Service

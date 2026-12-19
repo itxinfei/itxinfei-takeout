@@ -12,7 +12,7 @@ import java.time.LocalDateTime;
  * 通知模板实体
  * 支持短信和APP推送两种渠道的消息模板管理
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

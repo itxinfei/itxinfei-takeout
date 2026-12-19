@@ -31,7 +31,7 @@ import org.springframework.transaction.annotation.Transactional;
  * 通知发送记录服务实现
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-22
  */
 @Slf4j

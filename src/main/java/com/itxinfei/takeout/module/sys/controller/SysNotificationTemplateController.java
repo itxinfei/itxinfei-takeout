@@ -32,7 +32,7 @@ import java.util.List;
  * 现统一改为调用 NotificationTemplateService，数据库访问收敛到 Service 层。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @RequiresAdmin

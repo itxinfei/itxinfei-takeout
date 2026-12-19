@@ -3,7 +3,7 @@ package com.itxinfei.takeout.module.ai.tool;
 /**
  * 工具事件出口（由聊天会话实现，转为 SSE tool 事件推送）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 public interface ToolEventSink {

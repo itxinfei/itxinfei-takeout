@@ -20,7 +20,7 @@ import java.util.Map;
  * - newMemberDays: 新会员天数（createdTime >= now - N 天）
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-22
  */
 @Data

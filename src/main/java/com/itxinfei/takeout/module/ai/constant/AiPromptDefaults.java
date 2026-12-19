@@ -13,7 +13,7 @@ import java.util.Map;
  * <p>用途：①后台「重置默认」按 code 恢复原文；②内置模板落库脚本 db/20261002_ai_prompt_template_seed.sql
  * 由本类生成（启动期种子器 AiPromptTemplateSeeder 已于 2026-10-02 下线，应用启动不再写库）。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 public final class AiPromptDefaults {

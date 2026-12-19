@@ -27,7 +27,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * 覆盖：成功发起（生成 bizType=RECHARGE 支付单）、非本人/不存在统一文案、
  * 状态非 PENDING 拒绝、参数缺失 400、未登录 401。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-29
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

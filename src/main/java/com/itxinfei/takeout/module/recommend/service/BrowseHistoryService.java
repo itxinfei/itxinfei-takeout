@@ -12,7 +12,7 @@ import java.util.Map;
  * </p>
  * <p>记录和分析用户菜品浏览行为</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface BrowseHistoryService extends IService<BrowseHistory> {

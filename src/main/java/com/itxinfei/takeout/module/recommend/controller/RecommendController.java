@@ -40,7 +40,7 @@ import java.util.Map;
  * 智能推荐控制器
  * 提供菜品推荐、偏好分析、浏览记录等接口
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @RestController

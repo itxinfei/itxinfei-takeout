@@ -27,7 +27,7 @@ import java.util.Set;
  * <p>候选源按优先级合并去重：快捷问题(quick) > 菜品(dish) > 个人历史(mine) > 店铺热点(hot)。
  * 全部为本地数据查询（无 LLM 调用），保证联想响应在毫秒级且零 token 成本。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-30
  */
 @Slf4j

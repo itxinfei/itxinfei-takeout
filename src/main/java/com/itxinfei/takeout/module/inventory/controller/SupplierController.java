@@ -31,7 +31,7 @@ import java.util.List;
  * 供应商管理控制器
  * 提供供应商的增删改查接口
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @RequireEmployee

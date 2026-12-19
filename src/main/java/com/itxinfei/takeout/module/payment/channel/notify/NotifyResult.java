@@ -7,7 +7,7 @@ import java.math.BigDecimal;
 /**
  * 支付回调解析结果（验签 + 解密/解析之后）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Data

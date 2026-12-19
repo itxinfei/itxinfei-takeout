@@ -30,7 +30,7 @@ import java.util.Map;
  * 提供会员自助开通、在线发起充值（门店确认到账模式）、充值状态查询。
  * 不挂 @RequireEmployee：从登录态取 userId，禁止前端传 memberId/他人身份，配合归属校验防止越权。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Slf4j

@@ -18,7 +18,7 @@ import java.time.LocalDateTime;
  * 营销活动
  * 定义各类促销活动：满减、折扣、限时优惠等
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

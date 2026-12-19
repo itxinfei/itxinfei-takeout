@@ -15,7 +15,7 @@ import java.util.List;
 /**
  * Real-time Message Service (using in-memory store for polling)
  * 
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @Slf4j

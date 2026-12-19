@@ -14,7 +14,7 @@ import java.time.LocalDateTime;
  * AI用户画像
  * 基于历史对话、点单记录、反馈数据构建用户长期记忆
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-10
  */
 @Data

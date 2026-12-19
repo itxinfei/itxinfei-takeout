@@ -7,7 +7,7 @@ import lombok.Data;
  * <p>存入 ai_message.attachments 的 JSON 元素结构：
  * {@code [{attachmentId,type,mime,url,width,height}]}，前端历史渲染与后端重建共用此契约。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 @Data

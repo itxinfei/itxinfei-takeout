@@ -33,7 +33,7 @@ import java.util.Map;
  * bizType=COUPON_PACKAGE 的支付单并调起渠道；支付成功回调由
  * {@code handlePaymentSuccess} 联动 {@code CouponPackageService.deliverPaid} 拆包发券。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @Slf4j

@@ -13,7 +13,7 @@ import java.util.Map;
  * 蜂鸟配送平台适配器（mock 模式，仅打印日志）。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-01
  */
 @Slf4j

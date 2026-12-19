@@ -12,7 +12,7 @@ import java.util.List;
  * 不直接调用 OrderService.submit（那是顾客端下单流程），避免引入购物车/用户校验等耦合。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 public interface PlatformOrderPersistService {

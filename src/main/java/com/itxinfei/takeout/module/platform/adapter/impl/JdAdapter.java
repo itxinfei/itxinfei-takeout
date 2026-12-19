@@ -30,7 +30,7 @@ import java.lang.NumberFormatException;
  *    正式对接前必须入驻开放平台并按文档重写协议层，否则请求仍会被网关拒绝。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-12
  */
 @Slf4j

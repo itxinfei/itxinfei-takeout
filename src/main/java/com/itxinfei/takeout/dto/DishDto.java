@@ -12,7 +12,7 @@ import jakarta.validation.constraints.Size;
 /**
  * 菜品数据传输对象
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

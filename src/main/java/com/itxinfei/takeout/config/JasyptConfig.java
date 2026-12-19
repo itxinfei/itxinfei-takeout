@@ -33,7 +33,7 @@ import org.springframework.util.StringUtils;
  * 2026-10-02 安全修复（审查报告 P0 问题 2）：删除内置默认口令 "xinfei-intranet"，
  * 未配置 JASYPT_ENCRYPTOR_PASSWORD 时启动阶段 fail-fast 拒绝，不再静默使用公开默认口令。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-27
  */
 @Slf4j

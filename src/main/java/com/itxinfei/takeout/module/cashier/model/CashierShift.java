@@ -19,7 +19,7 @@ import java.time.LocalDateTime;
  * <p>员工点「确认交班」时把当时点的当日+本人收款聚合快照落一条（口径复用
  * shiftSummary），台账可查历史、跨日对账；金额均为收银记录的实收/找零口径。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @Data

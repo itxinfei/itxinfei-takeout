@@ -11,7 +11,7 @@ import java.time.LocalDateTime;
  * 骑手单笔收入明细视图对象。
  * <p>每一条对应一笔已完成配送订单的配送费收入与时效数据，供骑手端「我的收入」明细列表展示。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 @Data

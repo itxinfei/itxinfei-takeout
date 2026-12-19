@@ -9,7 +9,7 @@ import org.apache.ibatis.annotations.Mapper;
  * 菜品口味 Mapper 接口
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 @Mapper

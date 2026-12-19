@@ -9,7 +9,7 @@ import java.io.Serializable;
 /**
  * 安排入座请求 DTO
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-22
  */
 @Data

@@ -12,7 +12,7 @@ import java.util.List;
  * </p>
  * <p>管理退款申请及退款状态追踪</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface RefundRecordService extends IService<RefundRecord> {

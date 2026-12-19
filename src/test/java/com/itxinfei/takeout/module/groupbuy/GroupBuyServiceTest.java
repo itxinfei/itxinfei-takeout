@@ -25,7 +25,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * 拼团服务单元测试
  * <p>覆盖：创建/更新/删除活动、加入拼团、成团校验、支付回调幂等、定时到期关闭。</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-09-01
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

@@ -5,7 +5,7 @@ package com.itxinfei.takeout.module.ai.rag.service;
  * <p>文档保存/重建后提交异步任务：物理清旧切块 → 400 字/50 重叠切块 → embedding（失败降级无向量）
  * → 落库，状态 DRAFT → INDEXING → READY/FAILED。同一文档并发提交只执行一次。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 public interface KnowledgeIndexService {

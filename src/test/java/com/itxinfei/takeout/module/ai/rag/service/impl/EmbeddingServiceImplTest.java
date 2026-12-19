@@ -30,7 +30,7 @@ import static org.mockito.Mockito.when;
  * {@link EmbeddingServiceImpl} 单元测试：{@link HttpServer} 假上游验证按 index 归位、
  * 条数/缺项/越界/非 200/坏 JSON 的异常路径，以及能力探测。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 class EmbeddingServiceImplTest {

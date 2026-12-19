@@ -26,7 +26,7 @@ import java.util.List;
  * 用于去重：同一平台订单只落库一次，避免定时任务重复拉取导致重复订单。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 @Slf4j

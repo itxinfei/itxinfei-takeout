@@ -38,7 +38,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * 骑手评价测试：提交/幂等/校验、评分统计、商家回复，以及顾客/骑手/管理端 HTTP 端点。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 @SpringBootTest(classes = XinfeiApplication.class)

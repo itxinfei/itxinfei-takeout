@@ -31,7 +31,7 @@ import java.util.Map;
  *   <li>令牌随登出吊销，TTL 到期自动失效（默认 72h，{@code xinfei.auth-token.ttl-hours} 可配）。</li>
  * </ul>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-22
  */
 @Slf4j

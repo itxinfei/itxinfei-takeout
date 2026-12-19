@@ -9,7 +9,7 @@ import java.util.Map;
 /**
  * AI 知识库管理服务（P5 RAG）
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 public interface AiKnowledgeService {

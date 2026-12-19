@@ -23,7 +23,7 @@ import static org.junit.jupiter.api.Assertions.assertNull;
  * 原 SQL 用精确 tenant_id 匹配，导致非 tenant1 门店员工 DB 权限加载（PermissionAspect.loadPermissionsFromDb）
  * 查不到角色被拒（RBAC 失效）。修复后按「租户私有 → 公共(tenant_id IS NULL) → 全局 seed」三级兜底。
  *
- * @author SoftwareArchitect
+ * @author itxinfei
  * @since 2026-08-30
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

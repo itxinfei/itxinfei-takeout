@@ -6,7 +6,7 @@ import lombok.Data;
 /**
  * 发送短信验证码请求DTO
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

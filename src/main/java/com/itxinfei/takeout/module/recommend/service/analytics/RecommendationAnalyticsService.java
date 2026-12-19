@@ -10,7 +10,7 @@ import java.util.Map;
  * <p>从 RecommendServiceImpl 拆分出的独立职责：推荐效果、反馈分布、算法对比、浏览趋势等概览页统计</p>
  * <p>域4 结构优化：将 1117 行的 RecommendServiceImpl 拆分为"核心推荐算法"和"概览统计"两个内聚单元</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-08-22
  */
 public interface RecommendationAnalyticsService {

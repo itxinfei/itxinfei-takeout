@@ -17,7 +17,7 @@ import java.util.List;
  * 管理员可在「消息通知记录」页看到；带防抖间隔，避免高并发时反复落库。
  * 不触发短信/推送，纯后台留痕。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-26
  */
 @Slf4j

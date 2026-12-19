@@ -35,7 +35,7 @@ import java.util.Map;
 /**
  * 收银控制器
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-10
  */
 @Slf4j

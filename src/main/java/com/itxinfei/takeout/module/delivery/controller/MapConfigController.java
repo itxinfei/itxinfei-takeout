@@ -23,7 +23,7 @@ import java.util.Map;
  * 可暴露于前端）；<b>服务端 AK / SecretKey 绝不在此下发</b>，仅后端地理编码/路径规划自用（见 P3）。
  * AK 值走 {@code xinfei.map.baidu.browser-ak} 配置项，默认空，不入被 Git 跟踪的文件。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-19
  */
 @Slf4j

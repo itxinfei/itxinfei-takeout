@@ -29,7 +29,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
  * {@code OrderController.submit} 已是 @Valid @RequestBody，注解即生效。
  * 本测试直连 Validator，不起 Spring、不连库。</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  */
 class OrderSubmitDTOValidationTest {
 

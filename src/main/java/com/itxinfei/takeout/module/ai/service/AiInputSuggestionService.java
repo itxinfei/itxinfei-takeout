@@ -9,7 +9,7 @@ import java.util.Map;
  * 候选来源 = 场景快捷问题（运营配置）+ 菜品名（点餐场景）+ 个人历史提问 + 店铺热点提问，
  * 前端防抖调用，用户点选后回填输入框（不自动发送）。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-30
  */
 public interface AiInputSuggestionService {

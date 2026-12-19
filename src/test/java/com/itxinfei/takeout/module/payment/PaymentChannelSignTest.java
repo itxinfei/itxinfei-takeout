@@ -32,7 +32,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
  * </ul>
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-15
  */
 class PaymentChannelSignTest {

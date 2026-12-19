@@ -17,7 +17,7 @@ import static org.mockito.Mockito.when;
  * prod/production profile 与 delivery mock-mode=true 互斥（无 ALLOW_MOCK_IN_PROD 豁免即拒绝启动）；
  * 非 prod 或 mock 关闭时放行。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-16
  */
 class DeliveryMockSecurityCheckTest {

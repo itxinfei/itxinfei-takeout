@@ -18,7 +18,7 @@ import static org.junit.jupiter.api.Assertions.*;
 /**
  * 平台适配器订单解析单元测试（验证不同平台响应格式的正确解析与字段映射）
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 class PlatformAdapterParseTest {

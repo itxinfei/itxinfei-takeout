@@ -34,7 +34,7 @@ import java.util.function.Supplier;
  * <p>模板类型与各任务现用 {@code RedisTemplate<String, Object>}（RedisConfig 中定义）保持一致，
  * 确保存量锁 key/value 序列化行为等价。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-02
  */
 @Slf4j

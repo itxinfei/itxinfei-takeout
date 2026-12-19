@@ -19,7 +19,7 @@ import java.util.Map;
  * AI模型适配器抽象基类，封装通用的HTTP连接管理、错误处理、参数解析等逻辑。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-10
  */
 @Slf4j

@@ -11,7 +11,7 @@ import java.util.List;
 /**
  * 批量延期优惠券请求 DTO
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-22
  */
 @Data

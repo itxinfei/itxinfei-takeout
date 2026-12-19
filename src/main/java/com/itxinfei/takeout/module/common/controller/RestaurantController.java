@@ -30,7 +30,7 @@ import java.util.Map;
 /**
  * 商家信息接口
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @RestController

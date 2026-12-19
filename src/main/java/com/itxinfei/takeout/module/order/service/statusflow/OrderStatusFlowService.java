@@ -8,7 +8,7 @@ package com.itxinfei.takeout.module.order.service.statusflow;
  * 从 {@link com.itxinfei.takeout.module.order.service.OrderService} 中拆分，
  * 使父接口保持下单/查询/幂等性的单一职责。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-22
  */
 public interface OrderStatusFlowService {

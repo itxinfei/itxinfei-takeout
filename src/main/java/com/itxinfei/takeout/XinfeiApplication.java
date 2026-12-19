@@ -12,7 +12,7 @@ import org.springframework.transaction.annotation.EnableTransactionManagement;
  * 心飞外卖项目启动类
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-08-25
  */
 @Slf4j

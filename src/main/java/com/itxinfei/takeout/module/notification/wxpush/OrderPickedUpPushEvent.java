@@ -3,7 +3,7 @@ package com.itxinfei.takeout.module.notification.wxpush;
 /**
  * 骑手已取餐推送事件（P0-1）：pickupRiderTask 后发布。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-25
  */
 public class OrderPickedUpPushEvent extends OrderPushEvent {

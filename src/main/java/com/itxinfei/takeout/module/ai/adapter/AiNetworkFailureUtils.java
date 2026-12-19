@@ -11,7 +11,7 @@ package com.itxinfei.takeout.module.ai.adapter;
  * <p>
  * 约定：外部网络类失败 → WARN（仅打印简要信息，不打堆栈）；其余异常 → ERROR（保留堆栈）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-15
  */
 public final class AiNetworkFailureUtils {

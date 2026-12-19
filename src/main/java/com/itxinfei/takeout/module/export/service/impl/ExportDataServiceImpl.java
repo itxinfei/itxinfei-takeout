@@ -33,7 +33,7 @@ import java.util.Map;
  * 导出数据构建服务实现（O-25：逻辑自 ExportController 原样迁移，行为不变）
  * <p>同步端点与异步任务共用；查询一律 fail-closed 强制租户过滤 + LIMIT 防全量加载。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @Slf4j

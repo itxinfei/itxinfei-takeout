@@ -11,7 +11,7 @@ import java.time.LocalDateTime;
 /**
  * 桌台区域信息类
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

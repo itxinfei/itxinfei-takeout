@@ -28,7 +28,7 @@ import static org.mockito.Mockito.mock;
  * {@link RealAlipayChannel} 单元测试：用 Mockito 模拟支付宝客户端，
  * 验证 WAP 跳转、NATIVE 预下单二维码、查询状态映射、退款 code=10000 判定（不启动 Spring、不发网络）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 class RealAlipayChannelTest {

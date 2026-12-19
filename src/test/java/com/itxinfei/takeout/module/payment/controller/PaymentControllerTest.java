@@ -58,7 +58,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * 4. GET /api/payment/query/{tradeNo} — 查询支付单
  * 5. GET /api/payment/page — 分页查询
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-28
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

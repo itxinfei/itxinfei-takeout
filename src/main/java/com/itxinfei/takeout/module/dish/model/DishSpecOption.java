@@ -18,7 +18,7 @@ import java.time.LocalDateTime;
  * 菜品规格选项实体
  * 例如：大份、中份、小份、微辣、中辣等
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @Data

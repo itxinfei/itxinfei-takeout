@@ -11,7 +11,7 @@ import java.util.List;
  * 租户管理服务接口，提供租户注册、管理员创建及验证码管理功能
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface TenantService extends IService<Tenant> {

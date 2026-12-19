@@ -16,7 +16,7 @@ import java.util.concurrent.ThreadPoolExecutor;
  * 与 AI 模块线程池隔离，避免事件处理阻塞 AI 对话任务。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-17
  */
 @Slf4j

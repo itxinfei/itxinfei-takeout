@@ -22,7 +22,7 @@ import java.util.Map;
  * Anthropic Messages API 适配器，支持 Claude 系列模型。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-10
  */
 @Slf4j

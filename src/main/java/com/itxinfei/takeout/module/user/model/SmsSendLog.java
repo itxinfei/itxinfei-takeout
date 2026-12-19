@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
  * <p>全局表，不参与租户隔离：/user/sendMsg 是匿名公开端点，调用时无租户上下文，
  * 频控维度是手机号本身而非租户，故登记在 {@code tenant.ignore-tables} 白名单中。</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-10-19
  */
 @Data

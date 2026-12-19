@@ -7,7 +7,7 @@ import org.apache.ibatis.annotations.Mapper;
 /**
  * 骑手收入流水 Mapper（幂等入账）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 @Mapper

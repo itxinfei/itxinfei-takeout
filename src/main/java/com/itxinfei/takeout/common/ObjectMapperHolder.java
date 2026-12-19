@@ -13,7 +13,7 @@ import tools.jackson.databind.ObjectMapper;
  * </ul>
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-12
  */
 public final class ObjectMapperHolder {

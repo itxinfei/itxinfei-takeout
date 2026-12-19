@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * AI消息（用于对话历史）
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

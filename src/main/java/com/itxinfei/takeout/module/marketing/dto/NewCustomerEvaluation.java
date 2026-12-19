@@ -9,7 +9,7 @@ import java.math.BigDecimal;
 /**
  * 新客立减核价结果（内部核价对象）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-24
  */
 @Data

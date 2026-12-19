@@ -10,7 +10,7 @@ import java.util.List;
  * 套餐菜品关联服务接口，提供套餐与菜品关联关系的管理功能
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface SetmealDishService extends IService<SetmealDish> {

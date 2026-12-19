@@ -4,7 +4,7 @@ package com.itxinfei.takeout.common.event;
  * 订单取消事件
  * 在订单取消（超时/拒单/用户取消）时发布
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-17
  */
 public class OrderCancelledEvent extends OrderDomainEvent {

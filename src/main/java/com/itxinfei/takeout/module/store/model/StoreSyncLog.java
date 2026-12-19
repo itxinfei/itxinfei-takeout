@@ -14,7 +14,7 @@ import java.time.LocalDateTime;
  * 门店同步日志
  * 记录总部向分店同步菜品、分类、套餐、配置等数据的操作日志
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

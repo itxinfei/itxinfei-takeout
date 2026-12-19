@@ -28,7 +28,7 @@ import static org.mockito.Mockito.when;
  * 故过滤器自身"未登录→401 / 白名单放行 / 会话登录态校验"的行为在此独立覆盖。
  * 使用 spring-test 的 MockHttpServletRequest/Response + Mockito 模拟过滤器链。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-02
  */
 class LoginCheckFilterTest {

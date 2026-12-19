@@ -20,7 +20,7 @@ import static com.itxinfei.takeout.module.ai.tool.ToolSchemas.stringType;
  * 口径：2=微信、3=支付宝、现金/银行卡/储值/货到付款并入 balance；
  * 订单状态为仅已完成（{@link AiMetricsCaliber} 统一基线）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 @Component

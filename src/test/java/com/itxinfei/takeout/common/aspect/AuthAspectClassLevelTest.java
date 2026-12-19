@@ -26,7 +26,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * <p>使用 {@code @WebMvcTest} 仅加载 Web 切片 + 显式导入的两个切面，避免依赖 MySQL/Redis，
  * 直接断言「类级注解即触发鉴权」这一关键不变量。</p>
  *
- * @author SoftwareArchitect
+ * @author itxinfei
  * @since 2026-08-13
  */
 @WebMvcTest(controllers = {EmployeeTestController.class, AdminTestController.class})

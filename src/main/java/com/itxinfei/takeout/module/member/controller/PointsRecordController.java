@@ -42,7 +42,7 @@ import java.util.stream.Collectors;
  * 积分记录控制器
  * 提供会员积分记录的分页查询接口
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @RestController

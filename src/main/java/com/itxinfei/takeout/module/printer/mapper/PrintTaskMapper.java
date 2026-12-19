@@ -20,7 +20,7 @@ import java.util.List;
  * <p>代理端拉取/回执无登录会话，租户上下文为空，统一 {@code @InterceptorIgnore(tenantLine = "true")}
  * 并按 terminal_id 精确匹配（终端归属门店已由注册时 storeCode 解析写入）。</p>
  *
- * @author AI
+ * @author itxinfei
  * @since 2026-08-30
  */
 @Mapper

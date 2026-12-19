@@ -20,7 +20,7 @@ import static com.itxinfei.takeout.module.ai.tool.ToolSchemas.stringType;
  * 复购率工具（薄封装 {@link ReportService#getRepurchaseRate}）。
  * 口径：仅已完成订单(status=4)，窗口内同一下单用户下单 ≥2 次计为复购。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 @Component

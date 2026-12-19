@@ -8,7 +8,7 @@ import java.math.BigDecimal;
  * 当订单扣减菜品库存时，按 BOM 配方（dish_material 表）自动扣减原料库存；
  * 退款回退时同理恢复原料库存。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-12
  */
 public interface MaterialStockService {

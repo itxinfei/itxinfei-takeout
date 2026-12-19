@@ -9,7 +9,7 @@ import java.util.List;
 /**
  * 外卖平台接入配置服务接口
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 public interface PlatformConfigService extends IService<PlatformConfig> {

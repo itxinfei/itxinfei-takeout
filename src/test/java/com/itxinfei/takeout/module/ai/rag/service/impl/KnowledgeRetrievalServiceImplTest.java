@@ -26,7 +26,7 @@ import static org.mockito.Mockito.when;
  * {@link KnowledgeRetrievalServiceImpl} 单元测试：向量余弦重排、模型/维度失效过滤、
  * 无 embedding 走 FULLTEXT 顺序、候选空走 LIKE（长查询截断 50）、异常返空。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 class KnowledgeRetrievalServiceImplTest {

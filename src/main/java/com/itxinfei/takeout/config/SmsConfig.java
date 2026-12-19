@@ -12,7 +12,7 @@ import jakarta.annotation.PostConstruct;
  * 短信服务配置类，从application.yml读取阿里云SMS凭证并初始化SMSUtils。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

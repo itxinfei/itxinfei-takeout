@@ -36,7 +36,7 @@ import java.util.Map;
 /**
  * Marketing Tool Service Implementation
  * 
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @Service

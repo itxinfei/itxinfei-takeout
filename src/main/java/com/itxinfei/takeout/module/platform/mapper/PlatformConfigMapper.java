@@ -7,7 +7,7 @@ import org.apache.ibatis.annotations.Mapper;
 /**
  * 外卖平台接入配置 Mapper
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 @Mapper

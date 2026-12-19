@@ -6,7 +6,7 @@ import lombok.extern.slf4j.Slf4j;
  * 基础上下文工具类
  * 使用ThreadLocal存储当前用户ID和租户ID
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

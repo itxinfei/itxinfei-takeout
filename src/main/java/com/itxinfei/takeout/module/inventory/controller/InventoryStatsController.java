@@ -18,7 +18,7 @@ import java.util.Map;
  * 提供进销存模块的数据统计、趋势分析、库存预警摘要等聚合接口
  * <p>域4 改造：所有聚合查询下沉到 InventoryStatsService，Controller 不再直接操作 Mapper</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-11
  */
 @RequireEmployee

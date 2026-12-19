@@ -29,7 +29,7 @@ import java.util.Map;
  * ②openid 日志脱敏尾 4 位；③微信 43101（用户未订阅）为常态，info 级不告警；
  * ④复用 eventListenerExecutor 异步消费（与 OrderCancelledNotifyListener 同口径）。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-25
  */
 @Slf4j

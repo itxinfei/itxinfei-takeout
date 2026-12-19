@@ -8,7 +8,7 @@ import com.itxinfei.takeout.module.shopping.model.ShoppingCart;
  * 购物车服务接口，提供购物车的增删改查及数量调整功能
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface ShoppingCartService extends IService<ShoppingCart> {

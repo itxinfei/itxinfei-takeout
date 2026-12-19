@@ -19,7 +19,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * 外卖平台接入配置 Service 集成测试
  * <p>覆盖：凭据加解密、新增加密、脱敏、查重、分页、更新保留原密文、启用停用、租户隔离。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

@@ -9,7 +9,7 @@ import java.math.BigDecimal;
  * 优惠券到期预警统计 VO
  * 按模板聚合即将到期的数量与优惠总额
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-22
  */
 @Data

@@ -12,7 +12,7 @@ import java.util.List;
  * <p>与流式 token 回调互补：文本增量经 StreamCallback 实时推送，
  * 本结构承载该轮的完整文本、工具调用请求与结束原因。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 @Data

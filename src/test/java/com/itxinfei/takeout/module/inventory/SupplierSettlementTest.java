@@ -23,7 +23,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * 供应商结算单元测试
  * <p>覆盖：创建结算单、付款（累加已付金额、满额自动置PAID）、分页查询。</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-09-01
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

@@ -13,7 +13,7 @@ import java.math.BigDecimal;
  * 3. 储值扣减（储值支付时调用）
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-14
  */
 public interface MemberRewardService {

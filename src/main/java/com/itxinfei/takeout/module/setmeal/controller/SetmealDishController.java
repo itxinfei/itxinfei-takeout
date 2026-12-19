@@ -32,7 +32,7 @@ import java.util.stream.Collectors;
 /**
  * 套餐菜品关联管理
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-14
  */
 @RestController

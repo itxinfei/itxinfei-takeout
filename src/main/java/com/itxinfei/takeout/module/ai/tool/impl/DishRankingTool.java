@@ -22,7 +22,7 @@ import static com.itxinfei.takeout.module.ai.tool.ToolSchemas.stringType;
  * 按订单明细聚合销量，口径：仅已完成订单（{@link AiMetricsCaliber} 统一基线），
  * 保证与营业额等工具在同一回答中数字可相互印证。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 @Component

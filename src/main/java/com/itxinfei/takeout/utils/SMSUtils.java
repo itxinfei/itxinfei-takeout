@@ -22,7 +22,7 @@ import java.util.Map;
  * 凭证从application.yml注入，不硬编码。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

@@ -13,7 +13,7 @@ import java.util.List;
  * 权限 Mapper 接口
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 @Mapper

@@ -26,7 +26,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
  * 支付渠道配置服务集成测试（H2）。
  * 覆盖加密落库、掩码、留空不改、查重、租户隔离、启停对 findActive 的影响。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

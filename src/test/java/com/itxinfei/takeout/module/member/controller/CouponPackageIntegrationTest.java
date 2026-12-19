@@ -43,7 +43,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * 付费券包（O-18）全链集成测试：管理端建包 → 顾客购买单 → 支付回调拆包发券 → 幂等与下架约束。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

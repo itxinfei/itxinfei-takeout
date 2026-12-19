@@ -22,7 +22,7 @@ import java.util.List;
  * 分类服务实现类
  * <p>修改点（7月14日）：修复缓存顺序(先写DB后清缓存)、排序自动分配与冲突处理、同类型名称唯一性校验</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

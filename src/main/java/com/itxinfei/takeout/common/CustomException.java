@@ -3,7 +3,7 @@ package com.itxinfei.takeout.common;
 /**
  * 自定义业务异常类
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 public class CustomException extends RuntimeException {

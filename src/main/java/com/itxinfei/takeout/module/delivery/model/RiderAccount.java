@@ -13,7 +13,7 @@ import java.time.LocalDateTime;
  * 骑手账户（与会员余额完全解耦）。
  * <p>每个骑手在每个租户下一条记录，记录可提现余额、冻结中金额、累计收入与累计已提现。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 @Data

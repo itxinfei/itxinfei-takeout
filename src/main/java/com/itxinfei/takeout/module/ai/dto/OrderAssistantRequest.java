@@ -9,7 +9,7 @@ import java.util.List;
 /**
  * 智能点餐助手请求DTO
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-23
  */
 @Data

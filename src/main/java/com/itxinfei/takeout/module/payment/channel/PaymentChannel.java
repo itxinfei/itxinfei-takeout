@@ -9,7 +9,7 @@ package com.itxinfei.takeout.module.payment.channel;
  * 或独立通知解析器（真实 APIv3 渠道），本接口只聚焦下单、查询、退款。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-09
  */
 public interface PaymentChannel {

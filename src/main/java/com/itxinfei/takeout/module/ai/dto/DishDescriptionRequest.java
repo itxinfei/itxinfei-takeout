@@ -9,7 +9,7 @@ import jakarta.validation.constraints.Size;
 /**
  * AI菜品描述生成请求DTO
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-23
  */
 @Data

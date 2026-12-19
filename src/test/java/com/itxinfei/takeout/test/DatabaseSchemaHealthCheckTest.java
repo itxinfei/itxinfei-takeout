@@ -33,7 +33,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
  * （application-test.yml），结构以该库现状为准；各 schema*.sql 仅作为 @Sql 的幂等
  * 建表兜底（均为 CREATE TABLE IF NOT EXISTS），表已存在时不重建。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-25
  */
 @SpringBootTest

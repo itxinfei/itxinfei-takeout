@@ -42,7 +42,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * 下单待付款 → POST /api/payment/pay{channel:BALANCE} 同步扣余额 → 订单进入待接单、支付单 SUCCESS。
  * <p>与收银台储值支付（payType=5 → MemberRewardService#deductStoredBalance）同一扣款内核。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

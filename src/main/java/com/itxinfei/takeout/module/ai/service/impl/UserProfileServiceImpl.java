@@ -36,7 +36,7 @@ import java.util.stream.Collectors;
  * AI用户画像服务实现
  * 聚合多源数据构建用户长期记忆
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

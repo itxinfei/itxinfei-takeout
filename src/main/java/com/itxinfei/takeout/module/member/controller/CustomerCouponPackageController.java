@@ -23,7 +23,7 @@ import java.util.List;
  * C端付费券包接口（O-18）：上架券包列表、创建购买单（支付走 /api/payment/coupon-package/pay）、
  * 我的购买记录。不挂 @RequireEmployee：从登录态取 userId，禁止前端传他人身份。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @Slf4j

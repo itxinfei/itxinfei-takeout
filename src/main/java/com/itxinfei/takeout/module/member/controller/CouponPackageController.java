@@ -27,7 +27,7 @@ import org.springframework.web.bind.annotation.RestController;
 /**
  * 付费券包管理端接口（O-18）：券包维护（一期口径：包内每模板限一张）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @RestController

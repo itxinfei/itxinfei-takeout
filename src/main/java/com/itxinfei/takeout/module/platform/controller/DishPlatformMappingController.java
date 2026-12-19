@@ -27,7 +27,7 @@ import java.util.*;
  * 与 {@link PlatformConfigController} 保持同一鉴权口径。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 @Slf4j

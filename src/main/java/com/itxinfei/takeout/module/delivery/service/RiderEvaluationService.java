@@ -10,7 +10,7 @@ import java.util.Map;
 /**
  * 骑手评价服务。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 public interface RiderEvaluationService extends IService<RiderEvaluation> {

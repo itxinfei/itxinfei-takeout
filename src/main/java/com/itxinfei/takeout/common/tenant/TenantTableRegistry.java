@@ -32,7 +32,7 @@ import java.util.Set;
  * 外化收益：新增无 tenant_id 列的表时，只需修改 yml 并重启，无需改 Java 代码重新编译。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-10-17
  */
 @Slf4j

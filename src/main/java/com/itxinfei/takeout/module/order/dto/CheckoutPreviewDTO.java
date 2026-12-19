@@ -11,7 +11,7 @@ import java.util.List;
  * 结算预览出网视图（C 端订单确认页单一数据源）。
  * <p>由只读取计算核心产出，与真实下单 {@code /order/submit} 同源，前端不得本地另算价格。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-24
  */
 @Data

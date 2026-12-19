@@ -10,7 +10,7 @@ import java.math.BigDecimal;
 /**
  * 扣减余额请求DTO
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

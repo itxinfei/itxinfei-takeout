@@ -9,7 +9,7 @@ import java.util.List;
  * 用于统一各平台订单数据结构，供平台无关逻辑使用。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 public class PlatformOrder {

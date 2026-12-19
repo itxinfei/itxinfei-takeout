@@ -11,7 +11,7 @@ import java.util.Map;
 /**
  * 骑手评价 Mapper。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 @Mapper

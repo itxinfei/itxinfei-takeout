@@ -22,7 +22,7 @@ import java.util.concurrent.Executor;
  * <p>复用 aiExecutor（其 TaskDecorator 已传播租户 ThreadLocal）；
  * embedding 不可用或失败时切块照常落库（embedding=NULL），检索自动降级，不标记 FAILED。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Slf4j

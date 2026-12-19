@@ -13,7 +13,7 @@ import java.time.LocalDateTime;
  * 拼团活动 Mapper 接口
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-01
  */
 @Mapper

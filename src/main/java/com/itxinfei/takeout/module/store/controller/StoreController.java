@@ -50,7 +50,7 @@ import java.util.Map;
  * 提供门店CRUD、数据隔离、商品同步等接口
  * 修改点：新增分页搜索、详情、编辑、批量操作、导出接口
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

@@ -31,7 +31,7 @@ import static org.mockito.Mockito.when;
  * {@link AiAttachmentServiceImpl} 单元测试：魔数判定真实类型（不信任扩展名）、
  * 大小/空文件校验、附件归属三元组（owner+actorType+tenant）隔离与 base64 data URL。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 class AiAttachmentServiceImplTest {

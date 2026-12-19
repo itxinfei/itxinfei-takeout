@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
 /**
  * New Customer Discount Entity
  * 
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @Data

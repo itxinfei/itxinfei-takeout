@@ -14,7 +14,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
  * {@link StoreAutoPauseTask#isInBusinessHours} 纯函数单测（O-23）：
  * 正常区间/跨午夜区间/边界/未配置/坏格式各分支。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 class StoreAutoPauseTaskTest {

@@ -6,7 +6,7 @@ package com.itxinfei.takeout.module.ai.adapter;
  * abortAction（断开上游 HttpURLConnection，打断阻塞中的 readLine）；
  * 适配器在读取循环中同时轮询 {@link #isAborted()}，尽快退出。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 public interface AbortableStreamCallback extends AiModelAdapter.StreamCallback {

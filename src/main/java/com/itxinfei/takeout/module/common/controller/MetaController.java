@@ -37,7 +37,7 @@ import java.util.Map;
  * 字典本身不含任何业务隐私数据，可安全公开。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-30
  */
 @RestController

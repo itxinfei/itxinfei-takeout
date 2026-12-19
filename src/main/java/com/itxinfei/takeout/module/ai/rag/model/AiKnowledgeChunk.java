@@ -14,7 +14,7 @@ import java.time.LocalDateTime;
  * <p>文档按 400 字/50 字重叠切分的最小检索单元；embedding 为向量 JSON（无 embedding 模型时为 NULL，
  * 检索自动降级 ngram FULLTEXT → LIKE）。重建索引时整组物理删除，不做逻辑删除。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Data

@@ -9,7 +9,7 @@ import java.util.Map;
  * 催单服务接口
  * 面向中小餐厅老板，提供订单催单倒计时管理能力
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-23
  */
 public interface UrgencyService {

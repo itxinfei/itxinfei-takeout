@@ -24,7 +24,7 @@ import org.springframework.web.bind.annotation.RestController;
  * <p>后台明细查询接口（C 端订单详情走 {@code /order/{id}}，不经过本控制器），
  * 仅员工会话可访问，防止顾客会话按 ID/订单号遍历本租户全部订单明细。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @RestController

@@ -34,7 +34,7 @@ import java.util.Set;
  * 不阻断主流程。AK 走 gitignored 的 profile 配置项，绝不写入被 Git 跟踪的文件。
  * 生产环境必须配置真实 AK（申请：https://lbsyun.baidu.com/apiconsole/center#/home）。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-31（2026-10-19 高德→百度改造 P3）
  */
 @Slf4j

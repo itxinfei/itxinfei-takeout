@@ -14,7 +14,7 @@ import java.util.Map;
  * 菜品管理服务接口，提供菜品的增删改查、口味管理及库存管理功能
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface DishService extends IService<Dish> {

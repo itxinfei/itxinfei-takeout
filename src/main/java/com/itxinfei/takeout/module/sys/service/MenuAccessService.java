@@ -9,7 +9,7 @@ import java.util.Set;
  * 权限加载逻辑与 {@code PermissionAspect} 共用同一实现（单一真源），
  * 避免菜单可见性与接口鉴权两套口径不一致导致"菜单能进、接口被拦"。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 public interface MenuAccessService {

@@ -25,7 +25,7 @@ import java.util.concurrent.ConcurrentLinkedDeque;
  * 基于 Redis 滑动窗口算法实现接口限流
  * 使用Lua脚本保证increment+expire的原子性
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

@@ -44,7 +44,7 @@ import java.util.Map;
  * 堂食桌台管理控制器
  * 提供桌台的增删改查、状态管理、二维码生成等接口
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

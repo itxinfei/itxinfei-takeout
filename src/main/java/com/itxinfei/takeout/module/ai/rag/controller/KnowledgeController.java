@@ -26,7 +26,7 @@ import java.util.Map;
 /**
  * AI 知识库管理控制器（后台管理，P5 RAG）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Slf4j

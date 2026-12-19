@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
 /**
  * 价格历史记录
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-01
  */
 @Data

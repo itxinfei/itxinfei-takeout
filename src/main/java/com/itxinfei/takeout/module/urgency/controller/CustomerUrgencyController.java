@@ -20,7 +20,7 @@ import java.util.Map;
  * C 端顾客催单控制器。
  * <p>与商家端 {@link UrgencyController} 区分：面向下单顾客，仅需登录态，不要求员工身份。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Slf4j

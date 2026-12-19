@@ -3,7 +3,7 @@ package com.itxinfei.takeout.module.ai.failover;
 /**
  * 一次候选尝试记录（用于全链路追踪、告警文案与状态展示）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-26
  */
 public class FailoverAttempt {

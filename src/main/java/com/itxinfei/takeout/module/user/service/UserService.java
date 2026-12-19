@@ -8,7 +8,7 @@ import com.itxinfei.takeout.module.user.model.User;
  * 用户服务接口，提供用户注册、登录及信息管理功能
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface UserService extends IService<User> {

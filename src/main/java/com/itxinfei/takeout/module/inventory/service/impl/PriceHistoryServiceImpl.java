@@ -25,7 +25,7 @@ import org.springframework.transaction.annotation.Transactional;
 /**
  * 价格历史服务实现
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-01
  */
 @Service

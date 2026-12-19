@@ -11,7 +11,7 @@ import java.util.List;
  * 批量补货请求 DTO
  * 勾选多个预警食材 → 一键生成采购单并自动入库
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-22
  */
 @Data

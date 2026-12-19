@@ -11,7 +11,7 @@ import java.util.Map;
  * 核心算法：加权日均消耗（近7天权重1.5）+ 安全库存 + 补货周期 - 当前库存
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-23
  */
 public interface ReplenishService {

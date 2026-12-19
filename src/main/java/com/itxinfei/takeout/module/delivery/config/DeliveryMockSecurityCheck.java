@@ -17,7 +17,7 @@ import jakarta.annotation.Resource;
  * 仅限隔离演示/单机自部署）时拒绝启动；其余环境 mock-mode=true 打显式告警。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-16
  */
 @Slf4j

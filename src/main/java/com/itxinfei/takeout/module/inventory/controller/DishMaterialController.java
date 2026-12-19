@@ -20,7 +20,7 @@ import java.util.List;
 /**
  * 菜品食材关联（BOM）Controller
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-22
  */
 @Slf4j

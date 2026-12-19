@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
 /**
  * 收银记录实体
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-10
  */
 @Data

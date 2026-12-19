@@ -8,7 +8,7 @@ import com.itxinfei.takeout.module.auth.model.Employee;
  * 员工管理服务接口，提供员工账号的增删改查及登录鉴权功能
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface EmployeeService extends IService<Employee> {

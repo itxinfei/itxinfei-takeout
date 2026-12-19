@@ -48,7 +48,7 @@ import org.springframework.web.bind.annotation.RequestParam;
  * 优惠券模板管理控制器
  * 提供优惠券模板的增删改查、领取等接口
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

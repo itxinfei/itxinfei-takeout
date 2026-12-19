@@ -8,7 +8,7 @@ import jakarta.validation.constraints.NotNull;
  * 同步分类请求 DTO
  * 白名单字段，防止 mass assignment 攻击
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-23
  */
 @Data

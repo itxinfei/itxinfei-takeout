@@ -14,7 +14,7 @@ import java.time.LocalDateTime;
  * <p>以 {@code order_id} 唯一，确保一笔配送订单在 {@code deliverRiderOrder} 中只入账一次，
  * 防止重试/并发导致重复结算。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 @Data

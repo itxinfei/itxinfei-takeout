@@ -27,7 +27,7 @@ import java.util.Map;
  * <p>门店 PC 打印代理执行的任务流水，支持按订单/类型/状态/时间筛选。
  * 总部超管可跨门店查看全部任务；门店员工仅查看本门店。</p>
  *
- * @author AI
+ * @author itxinfei
  * @since 2026-08-30
  */
 @Slf4j

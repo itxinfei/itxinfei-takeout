@@ -39,7 +39,7 @@ import java.util.stream.Collectors;
  * 用户偏好分析服务实现
  * 基于订单历史和浏览记录，自动分析并更新用户口味、品类、价格、时段偏好标签
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

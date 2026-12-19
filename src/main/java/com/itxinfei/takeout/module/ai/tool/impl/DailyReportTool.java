@@ -19,7 +19,7 @@ import static com.itxinfei.takeout.module.ai.tool.ToolSchemas.stringType;
  * 单日经营日报工具（薄封装 {@link ReportService#getDailyReport}）。
  * 营业额口径为「已完成订单(status=4)」，与后台报表-日报一致。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 @Component

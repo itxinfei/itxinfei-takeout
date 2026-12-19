@@ -33,7 +33,7 @@ import java.util.Map;
  *   <li><b>健康检查</b>：Redis连通性检测（dashboard:health-check）</li>
  * <ul>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @RestController

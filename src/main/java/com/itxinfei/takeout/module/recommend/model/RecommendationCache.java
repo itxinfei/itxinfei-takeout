@@ -15,7 +15,7 @@ import java.time.LocalDateTime;
  * 推荐结果缓存
  * 缓存用户个性化推荐结果，避免实时计算开销
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

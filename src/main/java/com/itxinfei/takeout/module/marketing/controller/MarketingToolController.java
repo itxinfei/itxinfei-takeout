@@ -31,7 +31,7 @@ import java.util.Map;
 /**
  * Marketing Tool Controller
  * 
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @RestController

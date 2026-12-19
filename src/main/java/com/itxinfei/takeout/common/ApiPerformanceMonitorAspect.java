@@ -30,7 +30,7 @@ import jakarta.servlet.http.HttpServletRequest;
  * 在高并发场景下（如堂食扫码点餐）产生不必要的 CPU 和 GC 开销。改为按需标注更合理。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

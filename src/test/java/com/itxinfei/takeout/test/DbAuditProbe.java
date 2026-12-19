@@ -47,7 +47,7 @@ import java.util.regex.Pattern;
  * 报告以 UTF-8 写入 {@code target/db-audit-<profile>.txt}
  * （Maven 控制台是 GBK，中文会乱码，看报告请读该文件）。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-27
  */
 public class DbAuditProbe {

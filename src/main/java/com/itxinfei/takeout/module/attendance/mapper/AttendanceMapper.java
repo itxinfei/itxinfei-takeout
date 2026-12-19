@@ -15,7 +15,7 @@ import java.util.Map;
  * 考勤记录 Mapper 接口
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-08-26
  */
 @Mapper

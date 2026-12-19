@@ -7,7 +7,7 @@ import org.apache.ibatis.annotations.Mapper;
 /**
  * 骑手记住登录令牌 Mapper（P2-2）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-29
  */
 @Mapper

@@ -34,7 +34,7 @@ import static org.mockito.Mockito.when;
  *   <li>payer.openid 正确透传给 SDK prepay 请求（appid/mchid 由构建配置注入）。</li>
  * </ol>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-22
  */
 class WechatJsapiChannelTest {

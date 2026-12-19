@@ -12,7 +12,7 @@ import java.util.Map;
  * 套餐管理服务接口，提供套餐的增删改查及菜品关联管理功能
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface SetmealService extends IService<Setmeal> {

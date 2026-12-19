@@ -39,7 +39,7 @@ import java.util.stream.Collectors;
  * <p>推送对象：该租户全部在职员工的壳层 SSE 通道（离线员工由导出中心同款管理器静默跳过；
  * 离线补看需员工站内信中心，登记未做）。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @Slf4j

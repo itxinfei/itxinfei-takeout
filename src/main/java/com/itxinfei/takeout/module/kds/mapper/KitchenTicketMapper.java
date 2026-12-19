@@ -7,7 +7,7 @@ import org.apache.ibatis.annotations.Mapper;
 /**
  * 后厨工单 Mapper。工单带 tenant_id，由多租户插件自动隔离，无需跨租户 SQL。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-13
  */
 @Mapper

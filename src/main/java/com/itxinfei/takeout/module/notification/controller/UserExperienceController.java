@@ -18,7 +18,7 @@ import java.util.Map;
 /**
  * User Experience Controller
  * 
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @RestController

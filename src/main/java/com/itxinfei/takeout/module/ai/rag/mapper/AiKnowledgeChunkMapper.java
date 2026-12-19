@@ -12,7 +12,7 @@ import java.util.List;
  * AI 知识库切块 Mapper（P5）
  * <p>FULLTEXT 检索依赖 MySQL 8.x 内置 ngram parser；tenant_id 条件由租户插件自动追加。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Mapper

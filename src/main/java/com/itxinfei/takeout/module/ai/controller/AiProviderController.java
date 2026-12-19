@@ -31,7 +31,7 @@ import java.util.Map;
  * AI供应商配置管理控制器（后台管理）
  * 管理员可在此配置/切换不同的大模型供应商
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

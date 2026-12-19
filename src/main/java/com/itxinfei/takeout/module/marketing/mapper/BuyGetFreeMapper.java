@@ -9,7 +9,7 @@ import org.apache.ibatis.annotations.Update;
 /**
  * Buy Get Free Mapper
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @Mapper

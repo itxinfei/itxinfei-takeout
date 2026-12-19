@@ -12,7 +12,7 @@ import java.util.List;
  * </p>
  * <p>管理供应商信息（名称、联系方式、合作状态等）</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface SupplierService extends IService<Supplier> {

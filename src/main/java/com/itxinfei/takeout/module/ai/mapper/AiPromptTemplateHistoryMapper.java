@@ -7,7 +7,7 @@ import org.apache.ibatis.annotations.Mapper;
 /**
  * AI 提示词模板历史版本 Mapper
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-30
  */
 @Mapper

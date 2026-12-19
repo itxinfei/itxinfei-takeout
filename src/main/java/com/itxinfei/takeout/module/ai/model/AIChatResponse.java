@@ -9,7 +9,7 @@ import java.util.Map;
 /**
  * AI聊天响应DTO
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Schema(description = "AI 聊天响应")

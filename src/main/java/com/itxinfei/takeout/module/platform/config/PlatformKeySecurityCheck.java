@@ -18,7 +18,7 @@ import java.util.Base64;
  * XINFEI_PLATFORM_KEY 缺失、非法或当前 JDK 不支持 AES-256 时拒绝启动。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-02
  */
 @Slf4j

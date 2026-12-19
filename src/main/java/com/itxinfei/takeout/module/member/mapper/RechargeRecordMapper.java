@@ -11,7 +11,7 @@ import org.apache.ibatis.annotations.Update;
  * 充值记录 Mapper 接口
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 @Mapper

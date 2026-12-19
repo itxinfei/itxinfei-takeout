@@ -10,7 +10,7 @@ import jakarta.validation.constraints.Pattern;
 /**
  * 排队取号请求DTO
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

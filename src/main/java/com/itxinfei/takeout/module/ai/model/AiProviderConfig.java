@@ -14,7 +14,7 @@ import java.time.LocalDateTime;
  * AI供应商配置
  * 管理员可在后台配置和切换不同的大模型供应商
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-10
  */
 @Data

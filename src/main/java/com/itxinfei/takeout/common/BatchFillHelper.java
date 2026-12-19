@@ -14,7 +14,7 @@ import java.util.stream.Collectors;
  * 解决多个 Service 中重复出现的"根据 ID 批量查询名称并回填"模式，
  * 如 fillSupplierName、fillMaterialName、fillLevelName 等。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-10
  */
 public final class BatchFillHelper {

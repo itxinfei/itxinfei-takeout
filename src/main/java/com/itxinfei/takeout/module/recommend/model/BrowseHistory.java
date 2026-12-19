@@ -14,7 +14,7 @@ import java.time.LocalDateTime;
  * 用户浏览历史记录
  * 追踪用户在前端浏览菜品/套餐的行为
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

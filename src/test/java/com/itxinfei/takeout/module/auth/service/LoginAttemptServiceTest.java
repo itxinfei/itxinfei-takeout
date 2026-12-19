@@ -25,7 +25,7 @@ import static org.mockito.Mockito.when;
  * LoginAttemptService 单测（P0-5）：锁定阈值、成功清零、Redis 正常走原子脚本、
  * Redis 异常降级本地计数仍锁定（fail-safe 而非 fail-open）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-16
  */
 class LoginAttemptServiceTest {

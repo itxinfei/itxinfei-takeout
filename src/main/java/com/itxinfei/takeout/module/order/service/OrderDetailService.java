@@ -10,7 +10,7 @@ import java.util.List;
  * 订单明细服务接口，提供订单明细数据的增删改查功能
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface OrderDetailService extends IService<OrderDetail> {

@@ -11,7 +11,7 @@ import jakarta.validation.constraints.Size;
  * 员工登录DTO
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 @Data

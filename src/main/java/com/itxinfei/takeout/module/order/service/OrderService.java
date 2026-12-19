@@ -16,7 +16,7 @@ import java.util.Map;
  * 订单管理服务接口，提供订单提交、查询、状态流转及幂等性保护功能
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface OrderService extends IService<Orders> {

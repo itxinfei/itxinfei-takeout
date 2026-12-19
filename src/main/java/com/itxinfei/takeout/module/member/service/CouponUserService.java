@@ -13,7 +13,7 @@ import java.util.List;
  * </p>
  * <p>管理用户已领取的优惠券记录</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface CouponUserService extends IService<CouponUser> {

@@ -13,7 +13,7 @@ import java.util.List;
  * 批量更新门店状态请求 DTO
  * 白名单字段，防止 mass assignment 攻击
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-23
  */
 @Data

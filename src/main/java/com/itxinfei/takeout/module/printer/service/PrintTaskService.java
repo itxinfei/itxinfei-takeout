@@ -10,7 +10,7 @@ import java.util.Map;
 /**
  * 打印任务服务（管理端任务查询 / 统计）
  *
- * @author AI
+ * @author itxinfei
  * @since 2026-08-30
  */
 public interface PrintTaskService extends IService<PrintTask> {

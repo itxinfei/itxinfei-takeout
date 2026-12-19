@@ -18,7 +18,7 @@ import java.util.Map;
  * 避免拦截器追加 tenant_id 条件与手写条件重复，造成语法冲突或重复 WHERE 子句。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-27
  */
 @Mapper

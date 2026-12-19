@@ -7,7 +7,7 @@ import org.apache.ibatis.annotations.Mapper;
 /**
  * Customer Service Message Mapper
  * 
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @Mapper

@@ -6,7 +6,7 @@ import com.itxinfei.takeout.module.delivery.model.RiderRememberToken;
 /**
  * 骑手记住登录令牌服务（P2-2）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-29
  */
 public interface RiderRememberTokenService extends IService<RiderRememberToken> {

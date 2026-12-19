@@ -11,7 +11,7 @@ import com.itxinfei.takeout.module.payment.channel.notify.RefundNotifyResult;
  * </p>
  * <p>仅真实渠道实现；mock 渠道无真实资金，对账任务在 mock-mode 下整体跳过。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-16
  */
 public interface RefundQueryCapable {

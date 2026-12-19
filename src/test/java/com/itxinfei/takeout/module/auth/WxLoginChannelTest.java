@@ -48,7 +48,7 @@ import static org.mockito.Mockito.when;
  * 真实 Redis（绑定凭据 / 验证码 / token）+ 真实 MySQL（user 档案）。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-22
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class,

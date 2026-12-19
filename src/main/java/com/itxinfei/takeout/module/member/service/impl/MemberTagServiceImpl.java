@@ -28,7 +28,7 @@ import java.util.stream.Collectors;
 /**
  * 会员标签服务实现类
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-10
  */
 @Slf4j

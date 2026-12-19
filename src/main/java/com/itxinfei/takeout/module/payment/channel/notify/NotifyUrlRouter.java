@@ -12,7 +12,7 @@ import jakarta.servlet.http.HttpServletRequest;
  * 即便被篡改，随后用错误租户密钥验签必然失败，回调会被拒绝。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 public final class NotifyUrlRouter {

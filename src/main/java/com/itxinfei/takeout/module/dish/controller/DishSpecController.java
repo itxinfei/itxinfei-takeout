@@ -28,7 +28,7 @@ import java.util.Map;
 /**
  * 菜品规格控制器
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @RestController

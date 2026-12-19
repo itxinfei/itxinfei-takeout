@@ -45,7 +45,7 @@ import java.util.Map;
  * Controller 的 {@code @Operation} / {@code @Parameter} 注解中；本类只做<b>兜底补全</b>与
  * <b>全局规范</b>，不覆盖已有注解内容。</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Configuration

@@ -29,7 +29,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * 骑手消息中心测试（P0-4）：派单/异常处理挂钩写入消息、骑手收件箱、未读数、
  * 标记已读与全部已读、归属校验、管理端公告广播。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

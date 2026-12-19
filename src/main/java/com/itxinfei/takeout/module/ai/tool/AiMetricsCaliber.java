@@ -13,7 +13,7 @@ import com.itxinfei.takeout.module.order.model.Orders;
  * 传入 {@link #BASELINE_STATUS}（仅已完成订单），保证 7 个工具在同一问题上
  * 数字可相互印证。后台报表页保持原口径不变。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-30
  */
 public final class AiMetricsCaliber {

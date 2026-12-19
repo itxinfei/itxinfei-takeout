@@ -10,7 +10,7 @@ import java.io.Serializable;
  * <p>用于顾客扫描桌上二维码后在浏览器中点餐页展示桌台信息，
  * 不暴露 tenantId、订单、最低消费等内部数据。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-17
  */
 @Data

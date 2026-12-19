@@ -22,7 +22,7 @@ import java.util.List;
  * 无 BOM 配方时静默跳过（log.debug），不阻断主流程；
  * 原料扣减失败时 log.error 但不抛异常，与菜品级库存回退的容错策略一致。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-12
  */
 @Service

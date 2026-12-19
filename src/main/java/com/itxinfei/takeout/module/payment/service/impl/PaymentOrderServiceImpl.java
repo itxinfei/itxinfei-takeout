@@ -45,7 +45,7 @@ import static com.itxinfei.takeout.module.payment.model.PaymentOrder.STATUS_SUCC
 /**
  * 支付订单服务实现
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

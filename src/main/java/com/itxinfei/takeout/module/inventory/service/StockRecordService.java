@@ -11,7 +11,7 @@ import java.math.BigDecimal;
  * </p>
  * <p>记录原料的出库、入库流水</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface StockRecordService extends IService<StockRecord> {

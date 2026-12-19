@@ -26,7 +26,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * 提现服务单元测试
  * <p>覆盖：提交申请、审批通过（扣余额）、拒绝、确认转账、状态机校验。</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-09-01
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

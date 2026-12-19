@@ -14,7 +14,7 @@ import static java.lang.annotation.RetentionPolicy.RUNTIME;
  * 校验字段值必须是指定枚举集合中的一个值
  * <p>用于校验菜品状态等 Integer 类型的枚举字段</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-15
  */
 @Target({FIELD, PARAMETER})

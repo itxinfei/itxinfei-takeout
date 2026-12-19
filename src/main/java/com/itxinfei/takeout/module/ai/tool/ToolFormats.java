@@ -6,7 +6,7 @@ import java.math.RoundingMode;
 /**
  * 工具摘要格式化（金额/比率统一两位小数，避免给前端状态条与模型喂入奇怪格式）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 public final class ToolFormats {

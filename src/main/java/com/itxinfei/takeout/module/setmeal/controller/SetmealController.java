@@ -46,7 +46,7 @@ import java.util.stream.Collectors;
 /**
  * 套餐管理
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 

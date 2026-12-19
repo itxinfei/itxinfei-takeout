@@ -28,7 +28,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
  * 时抛 MySQL 1406 Data too long，整个 {@code @Transactional} 下单回滚，顾客端只看到"下单失败"。
  * 本测试直连 Validator，不起 Spring、不连库。</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  */
 class EatInOrderRequestValidationTest {
 

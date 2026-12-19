@@ -8,7 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 /**
  * {@link AiUrlUtils} 单元测试：裸域名补 /v1、已带版本路径直拼、完整端点原样返回。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 class AiUrlUtilsTest {

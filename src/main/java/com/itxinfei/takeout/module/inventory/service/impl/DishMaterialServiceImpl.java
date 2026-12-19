@@ -22,7 +22,7 @@ import java.util.stream.Collectors;
 /**
  * 菜品食材关联 Service 实现
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-22
  */
 @Slf4j

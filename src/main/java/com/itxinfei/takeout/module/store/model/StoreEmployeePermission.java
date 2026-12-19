@@ -14,7 +14,7 @@ import java.time.LocalDateTime;
  * 门店员工权限关联
  * 记录员工在各门店的角色和权限分配
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

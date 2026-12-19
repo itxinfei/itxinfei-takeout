@@ -13,7 +13,7 @@ import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
  * 推送是增强能力，所有异常路径必须静默（不影响订单状态机）。
  * 真实微信调用不在此覆盖（需 appid/secret，属真机联调 P2-1）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-25
  */
 class WxSubscribePushServiceTest {

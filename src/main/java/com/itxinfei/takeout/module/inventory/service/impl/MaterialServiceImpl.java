@@ -41,7 +41,7 @@ import static com.itxinfei.takeout.module.inventory.model.Material.STATUS_NORMAL
 /**
  * 食材服务实现
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Service

@@ -7,7 +7,7 @@ import lombok.NoArgsConstructor;
 /**
  * 打印行信息类
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

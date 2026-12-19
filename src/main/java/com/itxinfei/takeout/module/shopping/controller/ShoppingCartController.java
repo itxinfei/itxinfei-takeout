@@ -30,7 +30,7 @@ import java.util.List;
 /**
  * 购物车管理
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

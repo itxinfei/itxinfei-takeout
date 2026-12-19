@@ -21,7 +21,7 @@ import org.springframework.transaction.annotation.Transactional;
 /**
  * 商品平台映射服务实现
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 @Slf4j

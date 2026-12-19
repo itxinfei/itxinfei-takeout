@@ -60,7 +60,7 @@ import com.itxinfei.takeout.common.utils.PageUtils;
 /**
  * 收银服务实现
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-10
  */
 @Slf4j

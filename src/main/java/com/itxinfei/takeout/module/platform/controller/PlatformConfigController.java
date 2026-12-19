@@ -29,7 +29,7 @@ import java.util.Map;
  * 后台管理接口，仅员工可访问；管理动作需 platform:manage 权限（超管自动放行）。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 @Slf4j

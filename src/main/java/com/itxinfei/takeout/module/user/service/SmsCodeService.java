@@ -32,7 +32,7 @@ import java.time.Duration;
  * 风格注入（Redis 未配置时为 null），本服务对 null 与异常统一按「session 兜底」处理。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-22
  */
 @Slf4j

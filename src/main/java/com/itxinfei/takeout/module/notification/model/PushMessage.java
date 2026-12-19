@@ -12,7 +12,7 @@ import java.util.Map;
  * 推送消息模型（结构化推送载荷）
  * 包含标题、内容、点击行为及扩展数据，供各推送平台统一使用
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

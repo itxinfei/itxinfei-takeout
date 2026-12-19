@@ -10,7 +10,7 @@ import java.math.BigDecimal;
 /**
  * AI推荐菜品
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

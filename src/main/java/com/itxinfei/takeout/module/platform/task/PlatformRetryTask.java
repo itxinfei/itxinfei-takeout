@@ -32,7 +32,7 @@ import java.util.List;
  * Redis 不可用时 fail-closed 跳过，避免多实例重复重试导致平台压流。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 @Slf4j

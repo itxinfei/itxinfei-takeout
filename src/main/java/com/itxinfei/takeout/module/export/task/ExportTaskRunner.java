@@ -12,7 +12,7 @@ import jakarta.annotation.Resource;
  * <p>独立 Bean 承载 @Async 代理（避免自调用代理失效）：提交线程的 BaseContext
  * （员工ID/租户ID）由 exportTaskExecutor 的 TaskDecorator 传递，执行完成后由其统一清理。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @Slf4j

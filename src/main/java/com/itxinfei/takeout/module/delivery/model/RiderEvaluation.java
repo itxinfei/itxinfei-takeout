@@ -19,7 +19,7 @@ import java.time.LocalDateTime;
  * 每个订单对骑手仅一次有效评价（UNIQUE(order_id, rider_id, is_deleted)），
  * 提交即自动通过并即时计入骑手评分（rider.rating / rider.rating_count）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 @Data

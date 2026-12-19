@@ -12,7 +12,7 @@ import static org.junit.jupiter.api.Assertions.assertNull;
  * 支付凭据加解密工具纯单测（不启动 Spring）。
  * 覆盖 round-trip、随机 IV、空值/非本格式原样、篡改密文失败。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 class PaymentCredentialEncryptorTest {

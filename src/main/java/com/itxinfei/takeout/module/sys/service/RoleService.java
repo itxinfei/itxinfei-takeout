@@ -12,7 +12,7 @@ import java.util.Map;
  * </p>
  * <p>提供角色CRUD、权限分配、角色选项查询等功能</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface RoleService extends IService<Role> {

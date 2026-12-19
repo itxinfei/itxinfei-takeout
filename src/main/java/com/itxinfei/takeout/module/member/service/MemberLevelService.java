@@ -9,7 +9,7 @@ import com.itxinfei.takeout.module.member.model.MemberLevel;
  * </p>
  * <p>管理会员等级体系（根据累计积分自动升级）</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface MemberLevelService extends IService<MemberLevel> {

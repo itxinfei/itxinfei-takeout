@@ -10,7 +10,7 @@ import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
  * 2. page/pageSize 未传参或传 0 时 {@code PageUtils.of(page, pageSize)} 产生异常分页。
  * </p>
  *
- * @author AI
+ * @author itxinfei
  * @since 2026-07-20
  */
 public final class PageUtils {

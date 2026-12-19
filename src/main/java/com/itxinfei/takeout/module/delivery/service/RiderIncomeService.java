@@ -13,7 +13,7 @@ import java.util.Map;
  * 可提现账户、结算单、提现转账等资金类能力不在本服务范围（见修复计划 P0-1 增量 2）。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 public interface RiderIncomeService {

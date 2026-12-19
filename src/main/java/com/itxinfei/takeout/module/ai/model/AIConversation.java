@@ -14,7 +14,7 @@ import java.time.LocalDateTime;
 /**
  * AI对话会话
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-10
  */
 @Data

@@ -21,7 +21,7 @@ import java.util.Map;
  * <p>面向下单顾客，仅需登录态：查询生效满减档位 + 权威凑单试算。
  * 试算结果与下单计费同源，前端进度条/凑单提示不得本地另算，避免展示与实扣不一致。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Slf4j

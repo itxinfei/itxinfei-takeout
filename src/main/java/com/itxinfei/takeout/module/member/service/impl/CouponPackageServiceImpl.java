@@ -36,7 +36,7 @@ import java.util.stream.Collectors;
 /**
  * 付费券包服务实现（O-18）
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @Slf4j

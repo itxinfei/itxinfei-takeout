@@ -40,7 +40,7 @@ import static org.mockito.Mockito.when;
  * getTableInfo 返回 null 会抛 NPE），故对这两个批量方法打桩并捕获入参校验；
  * 其余方法均走真实实现 + mock baseMapper。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 class AiPromptTemplateServiceImplTest {

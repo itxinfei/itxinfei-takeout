@@ -49,7 +49,7 @@ import tools.jackson.core.JacksonException;
  * 消息通知服务实现
  * 支持短信(阿里云)和APP推送(预留SDK接口)，具有完善的模板参数填充和失败处理
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

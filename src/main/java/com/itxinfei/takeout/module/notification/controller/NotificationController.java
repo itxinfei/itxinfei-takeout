@@ -49,7 +49,7 @@ import java.util.Map;
  * 提供通知模板管理、消息发送、发送记录查询等接口
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

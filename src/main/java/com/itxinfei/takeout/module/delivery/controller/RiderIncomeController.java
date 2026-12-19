@@ -21,7 +21,7 @@ import java.util.Map;
  * 骑手端收入控制器。
  * <p>提供「我的收入」汇总与明细接口；身份取自骑手会话，不信任请求体传参。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 @RestController

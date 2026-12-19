@@ -37,7 +37,7 @@ import static org.mockito.Mockito.when;
  * 前缀命中多源合并（quick > dish > mine > hot）、去重与总量封顶、
  * LIKE 通配符转义、单源查询异常不拖垮整体。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-30
  */
 class AiInputSuggestionServiceImplTest {

@@ -14,7 +14,7 @@ import java.util.List;
  * <p>P5 运营闭环：更新/重置/回滚前自动快照历史版本（{@link #listHistory(Long)} 可查、
  * {@link #rollback(Long, Long)} 可回滚）；生效模板带短 TTL 缓存，写操作即时失效。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 public interface AiPromptTemplateService extends IService<AiPromptTemplate> {

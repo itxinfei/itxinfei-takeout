@@ -51,7 +51,7 @@ import static org.junit.jupiter.api.Assertions.assertNull;
  * 真实 Redis（令牌与会话）+ 真实 MySQL（档案）。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-22
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class,

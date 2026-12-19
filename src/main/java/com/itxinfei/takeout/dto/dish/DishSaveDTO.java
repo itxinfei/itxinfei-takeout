@@ -17,7 +17,7 @@ import java.util.List;
  * 菜品新增/修改DTO
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 @Data

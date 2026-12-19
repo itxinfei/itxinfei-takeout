@@ -22,7 +22,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
  * <p>补货预测升级：日均消耗 = 加权基础速率 × 趋势因子（近7天/前7天日均比值，
  * 夹在 [0.3, 2.0]）。窗口无数据不参与趋势（返回 1），「零消耗」与「无数据」严格区分。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 class ReplenishForecastTest {

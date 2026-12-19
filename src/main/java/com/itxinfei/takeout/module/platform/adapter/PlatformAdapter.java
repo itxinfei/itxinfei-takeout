@@ -10,7 +10,7 @@ import java.util.List;
  * 各外卖平台（美团/饿了么/抖音等）实现此接口，隔离平台差异。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 public interface PlatformAdapter {

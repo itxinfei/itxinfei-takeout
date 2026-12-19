@@ -17,7 +17,7 @@ import java.time.LocalDateTime;
  * <p>后端构建打印内容入队（PENDING），门店 PC 打印代理心跳时拉取（PULLED）并调用
  * 本地打印机，执行后回执 SUCCESS/FAILED。用于替代"服务器直连打印机"旧模型。</p>
  *
- * @author AI
+ * @author itxinfei
  * @since 2026-08-30
  */
 @Data

@@ -9,7 +9,7 @@ import com.itxinfei.takeout.module.ai.model.UserProfile;
  * </p>
  * <p>基于历史对话、点单、反馈数据构建用户长期记忆</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface UserProfileService extends IService<UserProfile> {

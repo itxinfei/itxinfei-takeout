@@ -11,7 +11,7 @@ import java.time.LocalDateTime;
 /**
  * 预订记录信息类
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

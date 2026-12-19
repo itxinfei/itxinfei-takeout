@@ -30,7 +30,7 @@ import static org.mockito.Mockito.when;
  * 顾客站内消息（campaignId=0 系统消息 + SSE 推送）；平台单（userId=0）与
  * 订单不存在两种场景不落消息；异步线程租户上下文用后必须恢复。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @ExtendWith(MockitoExtension.class)

@@ -10,7 +10,7 @@ import java.util.UUID;
  * 通用返回结果，服务端响应的数据最终都会封装成此对象
  *
  * @param <T> 数据类型
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

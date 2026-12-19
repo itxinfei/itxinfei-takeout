@@ -40,7 +40,7 @@ import java.util.Map;
  * 业务接口通过 {@link RequireRider} 限定仅骑手可访问。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-23
  */
 @Slf4j

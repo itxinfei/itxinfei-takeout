@@ -25,7 +25,7 @@ import java.util.concurrent.CopyOnWriteArrayList;
  * 纯内存组件、不依赖请求上下文，定时任务线程也可安全调用。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-09-26
  */
 @Slf4j

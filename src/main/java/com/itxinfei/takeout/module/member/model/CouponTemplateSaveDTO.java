@@ -14,7 +14,7 @@ import java.math.BigDecimal;
  * <p>仅包含前端需要填写的业务字段，tenantId / id / isDeleted / 时间戳等敏感字段
  * 由服务端通过 BaseContext 自动填充，前端无法篡改租户归属。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-23
  */
 @Data

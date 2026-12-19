@@ -40,7 +40,7 @@ import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
  * 通过 {@link BaseContext#getCurrentId()} 绑定当前登录用户，避免请求方伪造 memberId。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-22
  */
 @Slf4j

@@ -7,7 +7,7 @@ import com.github.binarywang.wxpay.v3.auth.Signer;
  * 微信支付 SDK 客户端集合（WxJava 4.8.0）。
  * <p>一份商户配置构建一次，随真实渠道按「租户 + 渠道」缓存复用，避免重复构建与证书下载。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 public class WechatSdkClients {

@@ -43,7 +43,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * - 仅用 sessionAttr 注入：employee=1L、tenantId=1L 触发 LoginCheckFilter 设置 BaseContext
  * - 写操作（POST/PUT/DELETE）通过 withCsrfToken 注入有效的 CSRF token
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-28
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

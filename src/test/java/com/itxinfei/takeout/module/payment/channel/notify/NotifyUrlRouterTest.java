@@ -9,7 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertNull;
  * NotifyUrlRouter 租户路由参数拼接单测：支付/退款回调共用，
  * 验证 query 追加口径（?/&）与空值原样返回（P0-3a 退款回调漏拼租户路由的回归锚点）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-16
  */
 class NotifyUrlRouterTest {

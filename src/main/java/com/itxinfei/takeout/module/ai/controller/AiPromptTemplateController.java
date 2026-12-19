@@ -28,7 +28,7 @@ import java.util.Map;
 /**
  * AI 提示词模板管理控制器（后台管理，P3）
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Slf4j

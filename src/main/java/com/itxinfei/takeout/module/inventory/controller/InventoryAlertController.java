@@ -18,7 +18,7 @@ import jakarta.annotation.Resource;
  * <p>定时差分扫描（默认 5 分钟）为主，本控制器提供手动触发口：
  * 运维排查「为什么没推」与前端联调时立即执行一轮当前租户的差分扫描。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @Slf4j

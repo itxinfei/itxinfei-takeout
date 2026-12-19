@@ -7,7 +7,7 @@ import java.util.List;
 /**
  * 骑手任务查询服务：组装骑手端所需的订单 + 取餐门店 + 送餐地址 + 明细 + 时间戳。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-23
  */
 public interface RiderTaskQueryService {

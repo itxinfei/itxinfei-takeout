@@ -39,7 +39,7 @@ import java.util.UUID;
 /**
  * 优惠券模板服务实现
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Service

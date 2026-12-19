@@ -7,7 +7,7 @@ import java.util.List;
  * <p>走当前激活供应商的 OpenAI 兼容 /embeddings 接口；
  * 未配置 embedding 能力时 {@link #isEmbeddingAvailable()} 为 false，链路自动降级。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 public interface EmbeddingService {

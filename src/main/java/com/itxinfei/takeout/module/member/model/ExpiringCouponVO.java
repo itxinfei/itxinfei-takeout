@@ -10,7 +10,7 @@ import java.time.LocalDateTime;
  * 优惠券到期预警明细 VO
  * 用于展示即将到期/已过期优惠券的会员与模板信息
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-22
  */
 @Data

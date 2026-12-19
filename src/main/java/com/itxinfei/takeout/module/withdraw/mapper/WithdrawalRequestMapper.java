@@ -9,7 +9,7 @@ import org.apache.ibatis.annotations.Mapper;
  * 提现申请 Mapper 接口
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-01
  */
 @Mapper

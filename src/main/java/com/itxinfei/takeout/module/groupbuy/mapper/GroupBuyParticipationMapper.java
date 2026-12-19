@@ -11,7 +11,7 @@ import org.apache.ibatis.annotations.Select;
  * 拼团参与记录 Mapper 接口
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-01
  */
 @Mapper

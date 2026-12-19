@@ -11,7 +11,7 @@ import java.math.BigDecimal;
  * 供应商结算单服务接口
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-01
  */
 public interface SupplierSettlementService extends IService<SupplierSettlement> {

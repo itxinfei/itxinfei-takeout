@@ -16,7 +16,7 @@ import java.util.Map;
  * </p>
  * <p>提供优惠券领取、使用、过期清理等功能</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface CouponTemplateService extends IService<CouponTemplate> {

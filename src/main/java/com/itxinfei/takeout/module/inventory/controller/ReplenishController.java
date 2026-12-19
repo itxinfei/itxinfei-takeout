@@ -24,7 +24,7 @@ import java.util.Map;
  * 补货建议基于加权日均消耗算法（近7天权重1.5），Redis 缓存10分钟。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-23
  */
 @RestController

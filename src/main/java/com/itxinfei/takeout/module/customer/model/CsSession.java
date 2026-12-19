@@ -15,7 +15,7 @@ import java.time.LocalDateTime;
 /**
  * Customer Service Session Entity
  * 
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @Data

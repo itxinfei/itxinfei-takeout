@@ -11,7 +11,7 @@ import java.util.Map;
 /**
  * AI 聊天图片附件服务：上传校验落盘、归属读取、模型 base64 装配。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 public interface AiAttachmentService extends IService<AiAttachment> {

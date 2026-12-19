@@ -13,7 +13,7 @@ import java.util.concurrent.ThreadPoolExecutor;
  * 异步任务线程池配置
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

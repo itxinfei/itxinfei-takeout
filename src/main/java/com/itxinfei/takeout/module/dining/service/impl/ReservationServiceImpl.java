@@ -21,7 +21,7 @@ import java.util.Objects;
 /**
  * 预订服务实现
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

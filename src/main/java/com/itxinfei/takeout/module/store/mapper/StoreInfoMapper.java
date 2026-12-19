@@ -18,7 +18,7 @@ import java.util.Map;
  * 门店信息 Mapper 接口
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 @Mapper

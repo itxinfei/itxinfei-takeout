@@ -39,7 +39,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
  * OpenAI 兼容上游，覆盖 SSE 分片、vision 请求体、tool_calls 按 index 累积、
  * 整包 JSON 兼容、非 200 错误与用户中止链路。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 class OpenAICompatibleAdapterTest {

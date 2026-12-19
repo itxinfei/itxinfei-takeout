@@ -14,7 +14,7 @@ import com.itxinfei.takeout.module.ai.model.AiProviderConfig;
  * （会造成内容重复），只能终止。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-26
  */
 public class AiProviderException extends RuntimeException {

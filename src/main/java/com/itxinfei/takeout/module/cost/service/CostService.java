@@ -15,7 +15,7 @@ import java.util.Map;
 /**
  * 成本核算服务接口
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-10
  */
 public interface CostService extends IService<DishCost> {

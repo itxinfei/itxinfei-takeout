@@ -9,7 +9,7 @@ import java.util.Map;
  * <p>实现类注册为 Spring Bean 后由 {@link AiToolRegistry} 自动收集；
  * 工具全程只读经营数据，禁止任何写操作。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 public interface AiTool {

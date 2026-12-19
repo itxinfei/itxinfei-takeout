@@ -18,7 +18,7 @@ import java.time.LocalDateTime;
  * 凭据（appKey / appSecret / accessToken）加密存储，列表与详情接口返回时脱敏。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 @Data

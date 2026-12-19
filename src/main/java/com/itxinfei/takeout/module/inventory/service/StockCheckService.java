@@ -13,7 +13,7 @@ import java.util.Map;
  * </p>
  * <p>提供盘点单创建、盘点项设置、实盘录入、完成确认等功能</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface StockCheckService extends IService<StockCheck> {

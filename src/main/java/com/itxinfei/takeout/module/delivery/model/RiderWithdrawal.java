@@ -13,7 +13,7 @@ import java.time.LocalDateTime;
  * 骑手提现申请。
  * <p>状态：PENDING=待审批，APPROVED=已同意（已释放冻结，视为已打款），REJECTED=已拒绝（退回可提现）。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 @Data

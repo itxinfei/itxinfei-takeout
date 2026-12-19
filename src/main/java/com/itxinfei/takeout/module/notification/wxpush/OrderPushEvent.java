@@ -5,7 +5,7 @@ package com.itxinfei.takeout.module.notification.wxpush;
  * <p>与 {@link com.itxinfei.takeout.common.event.OrderDomainEvent} 分开建族：推送事件携带
  * 模板语义（哪个模板、哪些字段值），由 wxpush 监听器消费；避免把推送细节塞进领域事件。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-25
  */
 public abstract class OrderPushEvent {

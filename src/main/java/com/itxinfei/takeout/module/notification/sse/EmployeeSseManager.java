@@ -25,7 +25,7 @@ import java.util.concurrent.CopyOnWriteArrayList;
  * <p>语义与 C 端管理器一致：多连接并存、终态/超时/出错摘除、建链即发 connected、
  * 定时心跳防网关回收空闲连接；总开关复用 {@code xinfei.sse.enabled}。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @Slf4j

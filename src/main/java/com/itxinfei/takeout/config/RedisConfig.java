@@ -35,7 +35,7 @@ import java.lang.reflect.Array;
  * Redis配置类，自定义RedisTemplate泛型类型并配置Spring Cache的RedisCacheManager。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Configuration

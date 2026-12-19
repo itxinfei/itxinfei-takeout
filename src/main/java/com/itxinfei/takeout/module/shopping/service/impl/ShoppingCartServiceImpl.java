@@ -12,7 +12,7 @@ import org.springframework.transaction.annotation.Transactional;
 /**
  * 购物车服务实现类
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Service

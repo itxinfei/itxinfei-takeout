@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
 /**
  * 付费券包购买单（O-18）：支付成功（bizType=COUPON_PACKAGE 支付单回调）后自动拆包发券。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @Data

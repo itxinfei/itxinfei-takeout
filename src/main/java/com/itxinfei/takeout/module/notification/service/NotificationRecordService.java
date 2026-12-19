@@ -12,7 +12,7 @@ import java.util.Map;
  * 通知发送记录服务接口
  * <p>域4 改造：从 NotificationController 下沉，Controller 不再直接操作 Mapper</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-22
  */
 public interface NotificationRecordService extends IService<NotificationRecord> {

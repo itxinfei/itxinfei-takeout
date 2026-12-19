@@ -10,7 +10,7 @@ import java.util.Map;
  * </p>
  * <p>统一管理短信发送与APP推送</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface NotificationService {

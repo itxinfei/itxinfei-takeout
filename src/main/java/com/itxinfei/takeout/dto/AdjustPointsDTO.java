@@ -9,7 +9,7 @@ import jakarta.validation.constraints.NotNull;
  * 积分调整请求DTO
  * <p>运营后台手动调整会员积分：正数发放、负数扣减</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-30
  */
 @Data

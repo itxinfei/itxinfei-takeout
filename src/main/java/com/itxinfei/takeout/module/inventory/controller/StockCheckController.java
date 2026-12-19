@@ -47,7 +47,7 @@ import com.itxinfei.takeout.module.inventory.model.StockCheckDetail;
  * 盘点管理控制器
  * 提供库存盘点单的创建、完成等接口
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @RequireEmployee

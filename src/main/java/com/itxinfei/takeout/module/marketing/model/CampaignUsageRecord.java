@@ -15,7 +15,7 @@ import java.time.LocalDateTime;
 /**
  * 营销活动使用记录实体
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @Data

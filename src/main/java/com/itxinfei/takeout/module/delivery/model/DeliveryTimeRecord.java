@@ -15,7 +15,7 @@ import java.time.LocalDateTime;
 /**
  * Delivery Time Record Entity
  * 
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @Data

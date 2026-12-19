@@ -9,7 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 /**
  * {@link ToolFormats} 单元测试：任意数字形态统一两位小数，坏值回落 0.00。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 class ToolFormatsTest {

@@ -26,7 +26,7 @@ import java.util.concurrent.TimeUnit;
  * 权限服务实现
  * 支持Redis缓存，权限变更时自动清除缓存
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

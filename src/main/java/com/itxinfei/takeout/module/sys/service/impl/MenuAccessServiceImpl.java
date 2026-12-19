@@ -21,7 +21,7 @@ import java.util.Set;
 /**
  * 菜单访问服务实现：权限加载逻辑与 PermissionAspect 同源（单一真源）。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 @Slf4j

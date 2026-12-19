@@ -26,7 +26,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * 平台订单落库（幂等去重）集成测试
  * <p>覆盖：字段映射、租户隔离、重复拉单去重、明细落库。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

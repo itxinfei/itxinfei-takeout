@@ -28,7 +28,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
  * @RequestParam 端点由 CashierServiceImpl 统一构建口守卫）、AI 供应商配置（AiProviderConfig，
  * /add /update 直收实体 + @Validated）。本测试直连 Validator，不起 Spring、不连库。</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  */
 class RemarkLengthGuardValidationTest {
 

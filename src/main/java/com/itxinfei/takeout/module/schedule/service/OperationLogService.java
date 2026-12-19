@@ -13,7 +13,7 @@ import java.util.List;
  * </p>
  * <p>记录系统操作日志，支持分页查询和过期清理</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface OperationLogService extends IService<OperationLog> {

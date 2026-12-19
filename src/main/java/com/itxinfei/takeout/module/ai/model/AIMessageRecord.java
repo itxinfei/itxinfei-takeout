@@ -12,7 +12,7 @@ import java.time.LocalDateTime;
 /**
  * AI消息记录
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-10
  */
 @Data

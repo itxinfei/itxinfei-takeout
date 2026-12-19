@@ -21,7 +21,7 @@ import org.springframework.web.bind.annotation.RestController;
  * 由 {@code LoginCheckFilter} 的 {@code LOGIN_EXCLUDE_URLS} 放行匿名访问。
  * 仅返回名称 / 座位数 / 状态 / 区域等非敏感展示字段，不暴露 tenantId / 订单等内部数据。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-17
  */
 @Slf4j

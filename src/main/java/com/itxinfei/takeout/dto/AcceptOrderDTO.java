@@ -8,7 +8,7 @@ import jakarta.validation.constraints.NotBlank;
 /**
  * 外卖订单接单请求DTO
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Data

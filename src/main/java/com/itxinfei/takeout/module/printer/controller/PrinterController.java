@@ -20,7 +20,7 @@ import org.springframework.web.bind.annotation.RestController;
  * <p>渲染订单小票纯文本并落一条打印记录（print_task），文本返回前端，
  * 由浏览器调用本地系统打印机打印。门店无需安装打印代理。</p>
  *
- * @author AI
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Slf4j

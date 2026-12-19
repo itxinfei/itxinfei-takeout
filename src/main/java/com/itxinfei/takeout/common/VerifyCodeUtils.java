@@ -16,7 +16,7 @@ import java.util.concurrent.TimeUnit;
  * 验证码工具类
  * 支持 Redis（优先，集群部署）和 本地内存（降级，单机部署）
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

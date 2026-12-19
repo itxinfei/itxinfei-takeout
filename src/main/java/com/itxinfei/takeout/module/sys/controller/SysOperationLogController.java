@@ -38,7 +38,7 @@ import java.util.Set;
  * （不会导致 SQL 注入），但攻击者可构造任意表名（如 information_schema.tables）进行数据探测。
  * 现添加表名白名单校验，仅允许已知的业务表名。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

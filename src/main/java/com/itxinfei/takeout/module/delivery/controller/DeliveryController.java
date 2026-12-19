@@ -57,7 +57,7 @@ import java.util.Objects;
  * 外卖平台对接控制器
  * 提供外卖订单管理、菜品同步、库存同步、状态流转、筛选选项、统计等接口
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @RestController

@@ -15,7 +15,7 @@ import java.util.Map;
  * AI聊天服务接口
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface AIChatService extends IService<AIConversation> {

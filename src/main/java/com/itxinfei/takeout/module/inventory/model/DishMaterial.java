@@ -12,7 +12,7 @@ import java.util.Date;
  * 菜品食材关联（BOM）
  * 记录菜品与食材的配方关系，用于成本核算和库存联动出库。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-22
  */
 @Data

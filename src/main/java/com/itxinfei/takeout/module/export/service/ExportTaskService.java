@@ -10,7 +10,7 @@ import java.util.Map;
  * <p>提交即落库排队（PENDING），由 {@code ExportTaskRunner} 经 exportTaskExecutor
  * 异步执行 {@link #execute(Long)}；任务中心轮询 page、按任务下载、删除。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 public interface ExportTaskService {

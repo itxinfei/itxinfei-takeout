@@ -37,7 +37,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * 员工提成（O-17 收银提成口径）集成测试：收银成功 → 按比例快照生成提成 → 汇总/明细接口。
  * <p>口径：基数 = 实收 - 找零；比例为空/0 不生成；0 元单不计提；比例快照不随后续修改变化。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

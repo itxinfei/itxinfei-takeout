@@ -9,7 +9,7 @@ import java.util.List;
 /**
  * 付费券包服务（O-18）：券包维护、顾客购买单、支付到账拆包发券。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 public interface CouponPackageService {

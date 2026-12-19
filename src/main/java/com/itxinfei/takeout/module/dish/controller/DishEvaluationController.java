@@ -33,7 +33,7 @@ import java.util.Map;
 /**
  * 菜品评价管理控制器
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

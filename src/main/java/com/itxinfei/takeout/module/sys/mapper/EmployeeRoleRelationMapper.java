@@ -11,7 +11,7 @@ import org.apache.ibatis.annotations.Mapper;
  * <p>查询统一使用 MP {@code LambdaQueryWrapper}，tenant_id 列由 TenantLineInnerInterceptor
  * 自动追加租户条件，无需手写 SQL。</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-09-01
  */
 @Mapper

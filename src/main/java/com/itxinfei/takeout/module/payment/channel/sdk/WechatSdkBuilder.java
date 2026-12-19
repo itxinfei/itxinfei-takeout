@@ -17,7 +17,7 @@ import lombok.extern.slf4j.Slf4j;
  * 由 {@code PaymentChannelFactory} 按「租户 + 渠道」保证只构建一次。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Slf4j

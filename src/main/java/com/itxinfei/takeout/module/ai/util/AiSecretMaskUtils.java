@@ -13,7 +13,7 @@ package com.itxinfei.takeout.module.ai.util;
  * 参数值一律替换为 {@code ***}。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-18
  */
 public final class AiSecretMaskUtils {

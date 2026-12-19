@@ -19,7 +19,7 @@ import java.util.concurrent.atomic.AtomicLong;
  *       {@link #recordFailure}），供多厂家故障转移执行器逐个候选协作</li>
  * </ul>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-20
  */
 @Slf4j

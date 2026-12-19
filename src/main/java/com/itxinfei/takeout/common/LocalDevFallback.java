@@ -14,7 +14,7 @@ import org.springframework.context.ApplicationContext;
  * </ul>
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-02
  */
 public final class LocalDevFallback {

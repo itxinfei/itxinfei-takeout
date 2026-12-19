@@ -13,7 +13,7 @@ import java.math.BigDecimal;
  * {@code delivery_time_record} 按时间窗口（今日/本周/本月）聚合得到，仅做展示，不涉及记账。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 @Data

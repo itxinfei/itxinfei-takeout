@@ -19,7 +19,7 @@ import java.util.List;
  * 每 5 分钟扫描一次，对等待超过 30 分钟的排队记录自动标记为已取消。
  * 避免顾客离场不取消导致队列永远卡住，影响排队管理和统计准确性。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-18
  */
 @Slf4j

@@ -19,7 +19,7 @@ package com.itxinfei.takeout.common;
  * </ul>
  * </p>
  *
- * @author AI
+ * @author itxinfei
  * @since 2026-08-22
  */
 public final class AuthConstants {

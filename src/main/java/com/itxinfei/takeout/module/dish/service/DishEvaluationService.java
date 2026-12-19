@@ -12,7 +12,7 @@ import java.util.Map;
  * 菜品评价服务接口，提供评价的增删改查、评分统计等功能
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface DishEvaluationService extends IService<DishEvaluation> {

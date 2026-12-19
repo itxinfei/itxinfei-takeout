@@ -14,7 +14,7 @@ import java.util.Map;
  * 不包含模型调用/消息持久化逻辑，仅处理对话元数据与权限校验。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-17
  */
 public interface AIConversationManagementService {

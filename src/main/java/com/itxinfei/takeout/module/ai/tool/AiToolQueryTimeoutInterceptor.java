@@ -22,7 +22,7 @@ import java.sql.Statement;
  * <p>非工具线程（报表导出、后台长查询等）不设标记，完全不受影响；个别驱动或
  * 连接池包装不支持 setQueryTimeout 时静默跳过，退回仅靠 future 超时兜底。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-30
  */
 @Component

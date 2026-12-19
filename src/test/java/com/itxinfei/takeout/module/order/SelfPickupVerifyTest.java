@@ -28,7 +28,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * <p>Orders.source 映射 dining_type 列（{@code @TableField("dining_type")}），
  * 故自提订单 dining_type='SELF_PICKUP'。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-29
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

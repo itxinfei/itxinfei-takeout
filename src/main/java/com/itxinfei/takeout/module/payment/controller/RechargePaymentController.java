@@ -35,7 +35,7 @@ import java.math.BigDecimal;
  * {@code PaymentOrderServiceImpl.handlePaymentSuccess} 按 bizType 联动
  * {@code RechargeRecordService.handleRechargePaid} 入账（本金+赠送）。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-29
  */
 @Slf4j

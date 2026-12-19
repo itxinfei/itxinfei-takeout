@@ -10,7 +10,7 @@ import java.lang.annotation.Target;
  * 限流注解
  * 基于 Redis 的滑动窗口算法实现接口限流
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Target(ElementType.METHOD)

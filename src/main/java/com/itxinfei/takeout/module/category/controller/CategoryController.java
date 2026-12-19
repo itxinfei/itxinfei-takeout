@@ -38,7 +38,7 @@ import java.util.Set;
  * 分类管理
  * <p>修改点（7月14日）：移除冗余的手动租户过滤(MP拦截器自动处理)；save清除id防注入；新增统计接口</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @RestController

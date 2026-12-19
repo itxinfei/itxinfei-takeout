@@ -39,7 +39,7 @@ import java.io.IOException;
  * 供后续业务层和 AOP 权限拦截器使用。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 // 注册方式（2026-10-02 P0 修复）：原 @WebFilter + @Order(3) 经 ServletComponentScan 注册时

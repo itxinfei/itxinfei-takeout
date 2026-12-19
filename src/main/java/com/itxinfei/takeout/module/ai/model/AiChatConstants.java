@@ -3,7 +3,7 @@ package com.itxinfei.takeout.module.ai.model;
 /**
  * AI 聊天模块常量：会话归属身份与消息状态。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 public final class AiChatConstants {

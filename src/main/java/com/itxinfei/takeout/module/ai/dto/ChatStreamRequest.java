@@ -12,7 +12,7 @@ import java.util.Map;
  * <p>POST 化目的：携带 clientMsgId 幂等键、附件、context 等大 payload，
  * 并支持前端 AbortController 主动停止生成。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 @Data

@@ -31,7 +31,7 @@ import java.util.concurrent.ConcurrentHashMap;
  *   <li>上下文重建：从摘要 + 滑动窗口重建完整上下文</li>
  * </ul>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-20
  */
 @Slf4j

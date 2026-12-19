@@ -13,7 +13,7 @@ import java.time.LocalDateTime;
 /**
  * C 端顾客到店预订请求
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-29
  */
 @Data

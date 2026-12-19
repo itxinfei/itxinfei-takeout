@@ -5,7 +5,7 @@ import org.springframework.context.annotation.Configuration;
 /**
  * WebSocket Configuration (Simplified - using polling instead)
  * 
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @Configuration

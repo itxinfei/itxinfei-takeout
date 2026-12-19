@@ -13,7 +13,7 @@ import java.io.Serializable;
  * 不接受前端传入 tenantId，防止越权修改他店；status/phone/passwordType 等敏感字段
  * 不在本白名单，仍走超管租户管理接口。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-30
  */
 @Data

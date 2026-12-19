@@ -15,7 +15,7 @@ import java.time.LocalDateTime;
  * <p>承载各场景的系统提示词（SYSTEM）、欢迎语（WELCOME）、快捷问题（QUICK），
  * 内置模板 builtin=1 不可删、可重置默认；系统级表（同 ai_provider_config，无 tenant_id）。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Data

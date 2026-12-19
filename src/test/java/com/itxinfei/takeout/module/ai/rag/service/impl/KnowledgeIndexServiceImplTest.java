@@ -31,7 +31,7 @@ import static org.mockito.Mockito.when;
  * 同步执行器驱动索引主流程，覆盖向量落库、embedding 不可用/失败降级 READY、
  * 空内容与落库异常 FAILED、并发重建去重。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 class KnowledgeIndexServiceImplTest {

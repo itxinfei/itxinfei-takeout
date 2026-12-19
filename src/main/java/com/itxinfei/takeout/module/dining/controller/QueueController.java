@@ -36,7 +36,7 @@ import jakarta.validation.constraints.Max;
  * 排队管理控制器
  * 提供顾客取号、叫号、取消排队等接口
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

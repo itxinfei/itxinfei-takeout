@@ -34,7 +34,7 @@ import java.util.Map;
  * 通过遍历活跃租户列表，为每个租户设置 ThreadLocal 上下文后执行业务逻辑。
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

@@ -10,7 +10,7 @@ import java.time.LocalDateTime;
  * 自定义元数据对象处理器，实现 MyBatis-Plus 自动填充功能
  * 自动填充字段：createTime、updateTime、createUser、updateUser、tenantId
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Component

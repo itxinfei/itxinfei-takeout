@@ -9,7 +9,7 @@ import java.util.List;
 /**
  * 菜品规格关联 Mapper 接口
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @Mapper

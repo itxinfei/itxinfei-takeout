@@ -14,7 +14,7 @@ import java.time.LocalDateTime;
 /**
  * Customer Service Message Entity
  * 
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @Data

@@ -6,7 +6,7 @@ package com.itxinfei.takeout.module.printer.service;
  * <p>浏览器本地打印场景：渲染订单小票纯文本，在 {@code print_task} 落一条打印记录（SUCCESS），
  * 文本返回前端，由浏览器调用本地系统打印机打印（window.print）。门店无需安装打印代理。</p>
  *
- * @author AI
+ * @author itxinfei
  * @since 2026-09-21
  */
 public interface PrinterService {

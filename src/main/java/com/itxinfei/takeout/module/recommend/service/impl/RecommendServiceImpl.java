@@ -61,7 +61,7 @@ import tools.jackson.core.JacksonException;
  * 4. 热门排行：基于门店近期销量排序
  * 5. 冷启动：新用户使用热门排行，有数据后逐步切换到个性化推荐
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

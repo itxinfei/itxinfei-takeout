@@ -20,7 +20,7 @@ import java.util.Map;
 /**
  * 拼团活动管理控制器
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-01
  */
 @RequireEmployee

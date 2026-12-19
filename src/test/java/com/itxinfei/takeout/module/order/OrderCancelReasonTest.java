@@ -31,7 +31,7 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
  * 与本测试的行级更新存在偶发死锁（DeadlockLoserDataAccessException），
  * 故对写操作做有界重试，避免用例间歇性失败。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

@@ -12,7 +12,7 @@ import java.util.List;
  * </p>
  * <p>提供采购订单的创建、明细添加、收货确认、取消等功能</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface PurchaseOrderService extends IService<PurchaseOrder> {

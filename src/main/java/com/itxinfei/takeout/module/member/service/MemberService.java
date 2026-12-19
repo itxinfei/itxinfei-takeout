@@ -12,7 +12,7 @@ import java.util.Map;
  * </p>
  * <p>提供会员注册、余额扣减、积分增加、折扣计算等功能</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface MemberService extends IService<Member> {

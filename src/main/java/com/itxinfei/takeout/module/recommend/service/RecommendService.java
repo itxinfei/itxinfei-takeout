@@ -10,7 +10,7 @@ import java.util.Map;
  * </p>
  * <p>基于协同过滤、内容推荐、热门排行等多算法融合的菜品推荐引擎</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface RecommendService {

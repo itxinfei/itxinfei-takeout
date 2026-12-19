@@ -38,7 +38,7 @@ import java.util.List;
  * 各副作用失败仅日志，由补偿任务/对账人工兜底，避免渠道已退款而本地无限重试。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Slf4j

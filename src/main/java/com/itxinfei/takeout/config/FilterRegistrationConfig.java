@@ -41,7 +41,7 @@ import java.util.Arrays;
  * Environment（HSTS 的 dev 判断），显式注入以避免依赖 GenericFilterBean 的运行期兜底解析。
  * </p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-02
  */
 @Slf4j

@@ -11,7 +11,7 @@ import java.util.Map;
  * </p>
  * <p>提供第三方平台订单对接、菜单同步、库存同步、状态流转、筛选选项、统计等功能</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface DeliveryService {

@@ -32,7 +32,7 @@ import static org.mockito.Mockito.when;
  * C 端从不注册设备（user_device 为空）时，消息仍应无条件落入消息中心并经 SSE 实时推送、
  * 计为成功；非法用户则不落库、计失败。
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-09-26
  */
 @ExtendWith(MockitoExtension.class)

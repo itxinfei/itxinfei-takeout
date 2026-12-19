@@ -15,7 +15,7 @@ import java.util.Arrays;
  * 跨域配置类
  * </p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Configuration

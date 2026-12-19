@@ -30,7 +30,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  *
  * <p>使用 {@code @WebMvcTest} 仅加载 Web 切片 + 显式导入切面，避免依赖 MySQL/Redis。</p>
  *
- * @author SoftwareArchitect
+ * @author itxinfei
  * @since 2026-08-13
  */
 @WebMvcTest(controllers = {

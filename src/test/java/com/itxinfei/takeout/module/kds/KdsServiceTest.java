@@ -28,7 +28,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * <p>覆盖：从已下单订单幂等拉单 → 待制作/制作中/待取餐/完成全流转 → 非法流转拒绝 →
  * 取消与加急 → 大屏分栏与统计。依赖主 schema.sql 的 orders/order_detail。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-13
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)

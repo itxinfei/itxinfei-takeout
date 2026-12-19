@@ -13,7 +13,7 @@ import java.util.Map;
  * </p>
  * <p>管理营销活动的创建、推送、消息管理及自动发券</p>
  *
- * @author 心飞为你飞
+ * @author itxinfei
  * @since 2024-01-01
  */
 public interface MarketingCampaignService extends IService<MarketingCampaign> {

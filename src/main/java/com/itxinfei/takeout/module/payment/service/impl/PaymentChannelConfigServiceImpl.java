@@ -21,7 +21,7 @@ import java.time.LocalDateTime;
 /**
  * 支付渠道配置服务实现
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-21
  */
 @Slf4j

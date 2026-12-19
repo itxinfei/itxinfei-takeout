@@ -34,7 +34,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * 骑手结算与提现测试：幂等入账、提现冻结、余额不足、审核通过/驳回、防双扣，
  * 并通过 HTTP 覆盖骑手端余额/提现与管理端审核端点。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-28
  */
 @SpringBootTest(classes = XinfeiApplication.class)

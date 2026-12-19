@@ -37,7 +37,7 @@ import java.util.concurrent.TimeUnit;
  * "CAS 改状态 + 开台建单"原子性，单独标注 @Transactional；其余方法均为单条
  * 语句（本身原子），不再需要事务包裹。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-07-09
  */
 @Slf4j

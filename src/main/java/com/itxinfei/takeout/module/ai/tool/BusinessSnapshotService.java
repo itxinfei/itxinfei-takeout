@@ -20,7 +20,7 @@ import java.util.concurrent.ConcurrentHashMap;
  * <p>按租户内存缓存 {@value #CACHE_TTL_SECONDS} 秒（仪表盘趋势本身另有 Redis 30 分钟缓存）；
  * 任何异常静默返回 null，绝不阻断聊天主链路。</p>
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 @Slf4j

@@ -7,7 +7,7 @@ import org.apache.ibatis.annotations.Mapper;
 /**
  * 菜品规格选项 Mapper 接口
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @Mapper

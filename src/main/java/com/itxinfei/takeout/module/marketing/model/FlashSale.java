@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
 /**
  * Flash Sale Entity
  * 
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-11
  */
 @Data

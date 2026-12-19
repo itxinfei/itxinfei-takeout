@@ -31,7 +31,7 @@ import org.springframework.transaction.annotation.Transactional;
 /**
  * 外卖平台接入配置服务实现
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-08-24
  */
 @Slf4j

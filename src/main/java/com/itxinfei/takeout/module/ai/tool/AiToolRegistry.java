@@ -15,7 +15,7 @@ import java.util.Map;
  * AI 工具注册表：Spring 自动收集所有 {@link AiTool} Bean，按 name 索引，
  * 并输出协议无关的 {@link ToolDefinition} 列表供编排层发送给模型。
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-09-20
  */
 @Slf4j

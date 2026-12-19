@@ -24,7 +24,7 @@ import java.util.Map;
 /**
  * 员工提成接口（收银提成口径，O-17）
  *
- * @author xinfei
+ * @author itxinfei
  * @since 2026-10-24
  */
 @RestController
