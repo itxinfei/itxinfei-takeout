@@ -203,6 +203,11 @@ npm install
 - 工程规范：[CONTRIBUTING.md](CONTRIBUTING.md)、[agents.md](agents.md)、[CLAUDE.md](CLAUDE.md)、[SECURITY.md](SECURITY.md)、[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)、[DESIGN.md](DESIGN.md)、[CHANGELOG.md](CHANGELOG.md)、[GEMINI.md](GEMINI.md)。
 - 仓库：[Gitee](https://gitee.com/itxinfei/itxinfei-takeout) · [GitHub](https://github.com/itxinfei/itxinfei-takeout) · [Releases](https://gitee.com/itxinfei/itxinfei-takeout/releases)。
 
+- [模块与接口.md](docs/模块与接口.md)
+- [api.html](docs/api.html)
+- [doc.html](docs/doc.html)
+- [02-部署与运维.md](docs/wiki/02-部署与运维.md)
+
 ## 边界与限制
 
 - **教学 / 演示定位**：本仓用于学习餐饮全栈架构与二次开发，`docs/demo/` 为静态 mock，不连接真实后端；项目不提供餐饮经营资质、外卖平台入驻代理或运营服务。
