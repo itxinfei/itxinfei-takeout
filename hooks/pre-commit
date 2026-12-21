@@ -1,10 +1,11 @@
 #!/bin/sh
-# UI 规范门禁：提交前跑 lint-ui-conventions，ERROR 级别阻断提交。
-# 安装（一次性）：bash hooks/install.sh
-# 绕过（紧急修复）：git commit --no-verify
+# 1) 密钥扫描（共享源：C:/Users/itxinfei/.githooks/secret-scan.sh）
+sh "C:/Users/itxinfei/.githooks/secret-scan.sh"
+[ $? -ne 0 ] && exit 1
+
+# 2) UI 规范门禁：ERROR 级别阻断提交。绕过：git commit --no-verify
 if ! command -v node >/dev/null 2>&1; then
-  echo "⚠️  未检测到 Node.js，跳过 UI 规范检查（仅影响前端页面改动；安装 Node 后自动恢复）。"
+  echo "未检测到 Node.js，跳过 UI 规范检查。"
   exit 0
 fi
-
 node scripts/lint-ui-conventions.js --quiet
