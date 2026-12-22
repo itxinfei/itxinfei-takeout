@@ -21,10 +21,10 @@
     "node": ">=24.16.0"
   },
   "devDependencies": {
-    "stylelint-declaration-strict-value": "^1.13.0",
-    "stylelint": "^16.26.1",
-    "postcss-html": "^2.0.1",
-    "postcss-less": "^9.0.0",
-    "postcss-scss": "^4.0.9"
+    "stylelint-declaration-strict-value": "1.13.0",
+    "stylelint": "16.26.1",
+    "postcss-html": "2.0.1",
+    "postcss-less": "9.0.0",
+    "postcss-scss": "4.0.9"
   }
 }
