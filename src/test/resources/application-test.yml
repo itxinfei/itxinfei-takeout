@@ -1,4 +1,4 @@
-# 测试环境配置：连接本地 MySQL 开发库 xinfei（开发 / 测试共用单库）。
+# 测试环境配置：连接 88 开发库 takeout（开发 / 测试共用单库）。
 # 测试数据与演示数据通过「租户 + 命名空间」隔离，绝不互相清删：
 #  - 演示数据挂在租户 1（页面默认展示），测试永不触碰；
 #  - 自动化测试数据挂在租户 999（TenantTestExecutionListener 全局注入），
@@ -21,7 +21,7 @@ spring:
   flyway:
     enabled: false
   datasource:
-    url: jdbc:mysql://192.168.20.88:3306/xinfei?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&useSSL=false&allowPublicKeyRetrieval=true
+    url: jdbc:mysql://192.168.20.88:3306/takeout?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&useSSL=false&allowPublicKeyRetrieval=true
     username: root
     password: 123456
     driver-class-name: com.mysql.cj.jdbc.Driver
