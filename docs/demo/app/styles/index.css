@@ -131,7 +131,7 @@
   --font-family-base: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Microsoft Yahei", sans-serif;
   --font-family-title: "PingFangSC", "PingFangSC-Semibold", -apple-system, "PingFang SC", "Microsoft Yahei", sans-serif;
   --font-family-body: "PingFangSC", "PingFangSC-Regular", -apple-system, "PingFang SC", "Microsoft Yahei", sans-serif;
-  --font-family-number: DIN, DIN-Medium;
+  --font-family-number: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
 
   /* ---- 字号 ---- */
   --font-size-xs: 10rem;
@@ -579,20 +579,6 @@ select {
 }
 .cend-navbar.is-brand .cend-navbar__title,
 .cend-navbar.is-brand .cend-navbar__btn { color: var(--color-text-primary); }
-
-@font-face {
-  font-family: "DIN-Medium";
-  src: url("../fonts/DIN-Medium.otf");
-  font-weight: normal;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "DIN";
-  src: url("../fonts/DIN-Bold.otf");
-  font-weight: normal;
-  font-style: normal;
-}
 
 /* 修改点：移除 3 个 PingFangSC webfont @font-face（约 31MB）——
    这些字体为 CFF 轮廓、无法子集化，且 font-display:swap 下 Android 无系统 PingFangSC，

@@ -76,10 +76,10 @@ public class QRCodeUtil {
     private static final Color GRAY_COLOR = new Color(0x6b, 0x72, 0x80);
 
     /**
-     * 海报中文字体。Windows/Windows Server 自带微软雅黑；
-     * 若部署到无该字体的 Linux，AWT 会回退逻辑字体（可能中文显示为方框，需按服务器字库调整）。
+     * 海报中文字体：Noto Sans SC（SIL OFL，可免费商用）；
+     * Linux 服务器需安装该字体，否则 AWT 回退逻辑字体（可能中文显示为方框）。
      */
-    private static final String POSTER_FONT = "Microsoft YaHei";
+    private static final String POSTER_FONT = "Noto Sans SC";
 
     /**
      * 生成桌台点餐二维码
@@ -315,7 +315,7 @@ public class QRCodeUtil {
             g.setColor(Color.WHITE);
             g.fillRect(0, 0, logoSize, logoSize);
             g.setColor(Color.GRAY);
-            g.setFont(new Font("Arial", Font.BOLD, logoSize / 3));
+            g.setFont(new Font(Font.SANS_SERIF, Font.BOLD, logoSize / 3));
             FontMetrics fm = g.getFontMetrics();
             String text = "心飞";
             int logoX = (logoSize - fm.stringWidth(text)) / 2;
