@@ -23,7 +23,7 @@
       '<style>' +
       '@page{margin:0}' +
       'html,body{margin:0;padding:0;background:#fff}' +
-      'body{font-family:Consolas,"Courier New","SimSun",monospace}' +
+      'body{font-family:"Noto Sans SC", Consolas, "Courier New", "SimSun", monospace}' +
       'pre{margin:0;padding:2mm;white-space:pre-wrap;font-size:11px;' +
       'line-height:1.25;color:#000}' +
       '</style></head><body><pre>' + safe + '</pre></body></html>'

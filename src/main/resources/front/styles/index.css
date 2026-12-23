@@ -128,9 +128,9 @@
   --navbar-bg: #ffffff;
 
   /* ---- 字体 ---- */
-  --font-family-base: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Microsoft Yahei", sans-serif;
-  --font-family-title: "PingFangSC", "PingFangSC-Semibold", -apple-system, "PingFang SC", "Microsoft Yahei", sans-serif;
-  --font-family-body: "PingFangSC", "PingFangSC-Regular", -apple-system, "PingFang SC", "Microsoft Yahei", sans-serif;
+  --font-family-base: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Microsoft Yahei", sans-serif;
+  --font-family-title: 'Noto Sans SC', "PingFangSC", "PingFangSC-Semibold", -apple-system, "PingFang SC", "Microsoft Yahei", sans-serif;
+  --font-family-body: 'Noto Sans SC', "PingFangSC", "PingFangSC-Regular", -apple-system, "PingFang SC", "Microsoft Yahei", sans-serif;
   --font-family-number: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
 
   /* ---- 字号 ---- */
