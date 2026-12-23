@@ -1,22 +1,22 @@
 package com.itxinfei.takeout.module.export.util;
 
-import com.itextpdf.text.BaseColor;
-import com.itextpdf.text.Document;
-import com.itextpdf.text.Element;
-import com.itextpdf.text.PageSize;
-import com.itextpdf.text.Paragraph;
-import com.itextpdf.text.Phrase;
-import com.itextpdf.text.pdf.BaseFont;
-import com.itextpdf.text.pdf.PdfPCell;
-import com.itextpdf.text.pdf.PdfPTable;
-import com.itextpdf.text.pdf.PdfWriter;
+import com.lowagie.text.Document;
+import com.lowagie.text.DocumentException;
+import com.lowagie.text.Element;
+import com.lowagie.text.Font;
+import com.lowagie.text.PageSize;
+import com.lowagie.text.Paragraph;
+import com.lowagie.text.Phrase;
+import com.lowagie.text.pdf.BaseFont;
+import com.lowagie.text.pdf.PdfPCell;
+import com.lowagie.text.pdf.PdfPTable;
+import com.lowagie.text.pdf.PdfWriter;
 import lombok.extern.slf4j.Slf4j;
 import com.itxinfei.takeout.common.CustomException;
 import org.apache.poi.ss.usermodel.BorderStyle;
 import org.apache.poi.ss.usermodel.Cell;
 import org.apache.poi.ss.usermodel.CellStyle;
 import org.apache.poi.ss.usermodel.FillPatternType;
-import org.apache.poi.ss.usermodel.Font;
 import org.apache.poi.ss.usermodel.HorizontalAlignment;
 import org.apache.poi.ss.usermodel.IndexedColors;
 import org.apache.poi.ss.usermodel.Row;
@@ -26,8 +26,10 @@ import org.apache.poi.ss.usermodel.Workbook;
 import org.apache.poi.xssf.streaming.SXSSFWorkbook;
 
 import jakarta.servlet.http.HttpServletResponse;
+import java.awt.Color;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
+import java.io.InputStream;
 import java.io.OutputStream;
 import java.net.URLEncoder;
 import java.time.LocalDateTime;
@@ -175,7 +177,7 @@ public final class ExportUtil {
         style.setBorderRight(BorderStyle.THIN);
         style.setBorderTop(BorderStyle.THIN);
 
-        Font font = workbook.createFont();
+        org.apache.poi.ss.usermodel.Font font = workbook.createFont();
         font.setColor(IndexedColors.WHITE.getIndex());
         font.setBold(true);
         font.setFontHeightInPoints((short) 11);
@@ -196,7 +198,7 @@ public final class ExportUtil {
         style.setBorderTop(BorderStyle.THIN);
         style.setWrapText(true);
 
-        Font font = workbook.createFont();
+        org.apache.poi.ss.usermodel.Font font = workbook.createFont();
         font.setFontHeightInPoints((short) 10);
         style.setFont(font);
 
@@ -279,10 +281,10 @@ public final class ExportUtil {
             PdfWriter.getInstance(document, bos);
 
             BaseFont baseFont = loadChineseBaseFont();
-            com.itextpdf.text.Font titleFont = new com.itextpdf.text.Font(baseFont, 18, com.itextpdf.text.Font.BOLD);
-            com.itextpdf.text.Font headerFont = new com.itextpdf.text.Font(baseFont, 10, com.itextpdf.text.Font.BOLD);
-            com.itextpdf.text.Font dataFont = new com.itextpdf.text.Font(baseFont, 9, com.itextpdf.text.Font.NORMAL);
-            com.itextpdf.text.Font summaryFont = new com.itextpdf.text.Font(baseFont, 10, com.itextpdf.text.Font.BOLD);
+            Font titleFont = new Font(baseFont, 18, Font.BOLD);
+            Font headerFont = new Font(baseFont, 10, Font.BOLD);
+            Font dataFont = new Font(baseFont, 9, Font.NORMAL);
+            Font summaryFont = new Font(baseFont, 10, Font.BOLD);
 
             document.open();
 
@@ -339,8 +341,8 @@ public final class ExportUtil {
      */
     private static PdfPTable buildPdfTable(LinkedHashMap<String, String> columns,
                                            List<Map<String, Object>> dataList,
-                                           BaseFont baseFont, com.itextpdf.text.Font headerFont,
-                                           com.itextpdf.text.Font dataFont) throws com.itextpdf.text.DocumentException {
+                                           BaseFont baseFont, Font headerFont,
+                                           Font dataFont) throws DocumentException {
         List<String> headers = new ArrayList<>(columns.keySet());
         List<String> headerNames = new ArrayList<>(columns.values());
         int colCount = headers.size();
@@ -358,12 +360,12 @@ public final class ExportUtil {
         // 表头
         for (String headerName : headerNames) {
             PdfPCell headerCell = new PdfPCell(new Phrase(headerName, headerFont));
-            headerCell.setBackgroundColor(new BaseColor(65, 105, 225)); // 皇家蓝
+            headerCell.setBackgroundColor(new Color(65, 105, 225)); // 皇家蓝
             headerCell.setHorizontalAlignment(Element.ALIGN_CENTER);
             headerCell.setVerticalAlignment(Element.ALIGN_MIDDLE);
             headerCell.setPadding(5);
             headerCell.setPhrase(new Phrase(headerName,
-                    new com.itextpdf.text.Font(baseFont, 10, com.itextpdf.text.Font.BOLD, BaseColor.WHITE)));
+                    new Font(baseFont, 10, Font.BOLD, Color.WHITE)));
             table.addCell(headerCell);
         }
 
@@ -378,7 +380,7 @@ public final class ExportUtil {
                 dataCell.setVerticalAlignment(Element.ALIGN_MIDDLE);
                 // 交替行颜色
                 if (rowIdx % 2 == 1) {
-                    dataCell.setBackgroundColor(new BaseColor(245, 245, 250));
+                    dataCell.setBackgroundColor(new Color(245, 245, 250));
                 }
                 table.addCell(dataCell);
             }
@@ -433,14 +435,30 @@ public final class ExportUtil {
         return value.toString();
     }
 
+    /** 随包内置的中文字体（SIL OFL，思源黑体 Noto Sans SC），classpath 相对路径 */
+    private static final String BUNDLED_CJK_FONT = "/fonts/NotoSansSC-Regular.ttf";
+
     /**
-     * 加载PDF中文字体，多级fallback
-     * 依次尝试常见中文字体，解决非中文环境无指定字体的问题
-     *
-     * 尝试顺序: STSong-Light → SimSun → SimHei → STSong → 系统默认Helvetica
+     * 加载 PDF 中文字体。
+     * 优先使用随包内置的思源黑体（字节嵌入），保证 Windows/Linux/Docker 表现一致；
+     * 内置字体缺失或损坏时回退到 JDK/Adobe CJK 字体探测，最后回退 Helvetica（不崩，但中文不显示）。
      */
     private static BaseFont loadChineseBaseFont() {
-        // 候选字体列表: (字体名, 编码)
+        // 1) 内置思源黑体：name 必须带扩展名，BaseFont 靠 name 后缀判定字体类型
+        try (InputStream is = ExportUtil.class.getResourceAsStream(BUNDLED_CJK_FONT)) {
+            if (is != null) {
+                byte[] fontBytes = is.readAllBytes();
+                BaseFont font = BaseFont.createFont("NotoSansSC-Regular.ttf",
+                        BaseFont.IDENTITY_H, BaseFont.EMBEDDED, true, fontBytes, null);
+                log.info("PDF中文字体加载成功: 内置 {}", BUNDLED_CJK_FONT);
+                return font;
+            }
+            log.warn("未在 classpath 找到内置中文字体 {}，回退系统字体探测", BUNDLED_CJK_FONT);
+        } catch (Exception e) {
+            log.warn("内置中文字体加载失败，回退系统字体探测", e);
+        }
+
+        // 2) 系统/Adobe CJK 字体探测（原逻辑保留为兜底）
         String[][] fontCandidates = {
                 {"STSong-Light", "UniGB-UCS2-H"},
                 {"SimSun", "UniGB-UCS2-H"},
@@ -448,7 +466,6 @@ public final class ExportUtil {
                 {"STSong", "UniGB-UCS2-H"},
                 {"SimSun", "GBK"},
         };
-
         for (String[] candidate : fontCandidates) {
             try {
                 BaseFont font = BaseFont.createFont(candidate[0], candidate[1], BaseFont.NOT_EMBEDDED);
@@ -459,7 +476,7 @@ public final class ExportUtil {
             }
         }
 
-        // 最终fallback：使用Helvetica（不支持中文，但至少不会崩溃）
+        // 3) 最终 fallback：Helvetica（不支持中文，但至少不会崩溃）
         try {
             log.warn("未找到任何中文字体，PDF中文内容可能无法正常显示");
             return BaseFont.createFont("Helvetica", BaseFont.WINANSI, BaseFont.NOT_EMBEDDED);

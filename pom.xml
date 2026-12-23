@@ -290,16 +290,12 @@
             <version>6.0.0</version>
         </dependency>
 
-        <!-- 修改点：iText - PDF文件生成 -->
+        <!-- PDF 文件生成：OpenPDF（iText 5 的开源继承版，MPL/LGPL 双授权）
+             中文字体改为随包内置 fonts/NotoSansSC-Regular.ttf（SIL OFL），不再依赖 itext-asian 与容器字体 -->
         <dependency>
-            <groupId>com.itextpdf</groupId>
-            <artifactId>itextpdf</artifactId>
-            <version>5.5.13.6</version>
-        </dependency>
-        <dependency>
-            <groupId>com.itextpdf</groupId>
-            <artifactId>itext-asian</artifactId>
-            <version>5.2.0</version>
+            <groupId>com.github.librepdf</groupId>
+            <artifactId>openpdf</artifactId>
+            <version>2.2.2</version>
         </dependency>
         <!-- Apache Commons Text for XSS escaping -->
         <dependency>
