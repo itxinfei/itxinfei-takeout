@@ -1,3 +1,9 @@
 packages:
   - 'apps/*'
   - 'packages/*'
+
+# pnpm 12 起依赖构建脚本需在 workspace 显式批准（package.json 的 pnpm 字段不再读取）
+allowBuilds:
+  core-js: true
+  core-js-pure: true
+  esbuild: true
