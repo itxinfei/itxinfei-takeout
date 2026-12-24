@@ -1,6 +1,6 @@
 # Xinfei 外卖系统 — 多阶段构建
-# 阶段一：JDK 8 + Maven 编译（enforcer 强制 [1.8,1.9)，必须用 JDK 8 镜像）
-# 阶段二：JRE 8 运行时
+# 阶段一：Maven 3.9 + JDK 25 编译（pom java.version=25 / maven.compiler.release=25）
+# 阶段二：eclipse-temurin 25 JRE 运行时
 FROM maven:3.9-eclipse-temurin-25 AS build
 WORKDIR /build
 
