@@ -9,11 +9,11 @@
 
 <p align="center">
   <b>GitHub Pages</b>　
-  <a href="https://itxinfei.github.io/itxinfei-takeout/"><b>🌐 官网</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-takeout/demo/admin/"><b>🖥️ 后台演示</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-takeout/demo/app/"><b>📱 点餐 H5</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-takeout/demo/rider/login"><b>🛵 骑手端</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-takeout/demo/miniapp/"><b>🧩 微信点餐演示</b></a>
+  <a href="https://itxinfei-takeout.pages.dev/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei-takeout.pages.dev/demo/admin/"><b>🖥️ 后台演示</b></a> ·
+  <a href="https://itxinfei-takeout.pages.dev/demo/app/"><b>📱 点餐 H5</b></a> ·
+  <a href="https://itxinfei-takeout.pages.dev/demo/rider/login"><b>🛵 骑手端</b></a> ·
+  <a href="https://itxinfei-takeout.pages.dev/demo/miniapp/"><b>🧩 微信点餐演示</b></a>
 </p>
 
 <p align="center">
@@ -110,10 +110,10 @@
 
 在线静态演示（访问码 `itxinfei`，`admin / 123456`）：
 
-- [后台演示（GitHub Pages）](https://itxinfei.github.io/itxinfei-takeout/demo/admin/) · [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/demo/admin/)
-- [点餐 H5（GitHub Pages）](https://itxinfei.github.io/itxinfei-takeout/demo/app/) · [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/demo/app/)
-- [骑手端（GitHub Pages）](https://itxinfei.github.io/itxinfei-takeout/demo/rider/login) · [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/demo/rider/login)
-- [微信点餐演示（GitHub Pages）](https://itxinfei.github.io/itxinfei-takeout/demo/miniapp/) · [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/demo/miniapp/)
+- [后台演示（GitHub Pages）](https://itxinfei-takeout.pages.dev/demo/admin/) · [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/demo/admin/)
+- [点餐 H5（GitHub Pages）](https://itxinfei-takeout.pages.dev/demo/app/) · [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/demo/app/)
+- [骑手端（GitHub Pages）](https://itxinfei-takeout.pages.dev/demo/rider/login) · [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/demo/rider/login)
+- [微信点餐演示（GitHub Pages）](https://itxinfei-takeout.pages.dev/demo/miniapp/) · [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/demo/miniapp/)
 
 > 在线演示为静态 mock，不连接真实后端、支付或 AI 服务；完整功能以本地启动的 Jar 与前端资源为准。
 
@@ -201,11 +201,11 @@ npm install
 
 ### 5. 在线演示
 
-访问 [GitHub Pages 演示站](https://itxinfei.github.io/itxinfei-takeout/) 或 [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/)，输入访问码 `itxinfei`，使用 `admin / 123456` 查看后台、点餐 H5、骑手端与微信点餐静态演示；在线页面不连接真实后端、支付或 AI 服务。
+访问 [GitHub Pages 演示站](https://itxinfei-takeout.pages.dev/) 或 [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/)，输入访问码 `itxinfei`，使用 `admin / 123456` 查看后台、点餐 H5、骑手端与微信点餐静态演示；在线页面不连接真实后端、支付或 AI 服务。
 
 ## 文档与资源
 
-- [项目官网（GitHub Pages）](https://itxinfei.github.io/itxinfei-takeout/) · [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/)
+- [项目官网（GitHub Pages）](https://itxinfei-takeout.pages.dev/) · [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/)
 - [docs/demo/](docs/demo/)：admin / app / miniapp / rider / overlay / shared 静态演示；[docs/screenshots/](docs/screenshots/)：32 张界面截图。
 - [docs/paid/商业交付方案-takeout.md](docs/paid/商业交付方案-takeout.md) · [Word 版](docs/paid/商业交付方案-takeout.docx)。
 - [docs/FLYWAY_MIGRATION.md](docs/FLYWAY_MIGRATION.md)：Flyway 迁移约定与漂移清单。
@@ -267,7 +267,7 @@ npm install
 当前为教学骨架，不接真实资金、不提供清算或资金池；生产收款 / 提现须接入持牌支付机构，配置真实密钥与签名校验（回调 fail-closed），并完善幂等、对账、退款、风控与加密。
 
 **7. 在线演示怎么进？**
-访问 [GitHub Pages](https://itxinfei.github.io/itxinfei-takeout/) 或 [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/)，输入访问码 `itxinfei`，使用 `admin / 123456` 查看后台、点餐 H5、骑手端与微信点餐静态演示；在线页面不连接真实后端。
+访问 [GitHub Pages](https://itxinfei-takeout.pages.dev/) 或 [Cloudflare 镜像](https://itxinfei-takeout.pages.dev/)，输入访问码 `itxinfei`，使用 `admin / 123456` 查看后台、点餐 H5、骑手端与微信点餐静态演示；在线页面不连接真实后端。
 
 **8. 如何编译验证？测试有多少？**
 在仓库根目录执行 `mvn -DskipTests compile`，2026-12-19 本机 JDK 25 环境验证 EXIT=0；项目文档称包含千余个自动化测试（旧 README 约 1160 个 `@Test`，配置注释另提约 1019 个，口径随版本变化），本轮未执行测试，实际以 `mvn test` 与 `tests/` 为准。
