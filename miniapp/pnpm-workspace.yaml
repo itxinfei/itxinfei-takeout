@@ -7,3 +7,6 @@ allowBuilds:
   core-js: true
   core-js-pure: true
   esbuild: true
+
+patchedDependencies:
+  '@dcloudio/uni-mp-vite@3.0.0-alpha-5040120261221001': patches/@dcloudio__uni-mp-vite@3.0.0-alpha-5040120261221001.patch
