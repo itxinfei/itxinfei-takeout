@@ -1,6 +1,6 @@
 # 贡献指南 · Contributing
 
-首先，感谢你对心飞外卖（Xinfei Takeout）的关注！欢迎通过各种方式参与贡献。本项目基于 **Apache License 2.0** 开源。
+首先，感谢你对心飞外卖（Xinfei Takeout）的关注！欢迎通过各种方式参与贡献。本项目基于 **GNU Affero General Public License v3.0（AGPL-3.0）** 开源，另提供商业双许可（见 LICENSE-COMMERCIAL.md）。
 
 ## 一、你可以这样贡献
 
