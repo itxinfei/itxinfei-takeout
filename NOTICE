@@ -7,4 +7,8 @@ Copyright 2026 itxinfei（心飞为你飞）
 
 本项目包含源自 瑞吉外卖 的代码 / 设计元素。该部分原始著作权归原作者所有，许可以其上游发布时附带的许可证为准（原始许可尚待核实）；本仓 LICENSE 仅覆盖我方改写与新增部分，不构成对上游代码的再许可。
 
+内置前端库副本：
+
+src/main/resources/backend/plugins/** 内置以下第三方前端库的构建产物，供后台页面离线加载；各库版权归原权利人，许可以各库自带声明为准：Vue v3.5.44（MIT）、Vant v4.10.2（MIT）、Element Plus v2.14.7（MIT）、Axios v0.21.1（MIT）、Apache ECharts（Apache-2.0）、Remix Icon v4.6.0（Apache-2.0）。本仓未改写这些构建产物，其原有许可与版权声明不因本仓 LICENSE 而改变。
+
 本 NOTICE 仅出于归属声明目的而提供，不替代、也不修改任何第三方的许可条款。
