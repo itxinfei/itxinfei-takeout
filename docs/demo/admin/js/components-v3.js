@@ -29,7 +29,7 @@ document.write('<script src="/demo/shared/js/img-path.js?v=20260924"><\/script>'
  *   - $listeners 已移除（合并进 $attrs）
  *   - el-upload 的 v-model 语义从 value/input 改为 modelValue/update:modelValue
  *
- * @author itxinfei（心飞为你飞）
+ * @author Xinfei Team
  * @since 2025-07-11
  */
 

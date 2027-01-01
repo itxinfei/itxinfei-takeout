@@ -19,7 +19,7 @@
  *   2. 引入组件：<script src="../../js/chart-panel-v3.js"></script>
  *   3. 页面用 createXinfeiApp({ ... }) 启动，模板里直接写 <chart-panel> 等标签
  *
- * @author itxinfei（心飞为你飞）
+ * @author Xinfei Team
  * @since 2026-10-21
  */
 

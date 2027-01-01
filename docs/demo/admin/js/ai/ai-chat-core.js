@@ -15,7 +15,7 @@
  *   done         {status, stopped, conversationId, messageId}
  *   error        {message}
  *
- * @author itxinfei（心飞为你飞）
+ * @author xinfei
  * @since 2026-09-20
  */
 (function (window) {
