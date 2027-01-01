@@ -15,7 +15,7 @@ import java.util.Map;
  * <p>同时携带出网视图、真实下单所需的花钱/赠品明细、各项营销命中，
  * 供 {@code submit} 落库与 C 端预览共用同一计算核心。</p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-24
  */
 @Data

@@ -8,7 +8,7 @@ import com.itxinfei.takeout.module.kds.vo.KitchenBoardVO;
 /**
  * 后厨出餐（KDS）服务。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-13
  */
 public interface KitchenTicketService extends IService<KitchenTicket> {

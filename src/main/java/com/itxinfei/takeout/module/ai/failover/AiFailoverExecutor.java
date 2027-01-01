@@ -22,7 +22,7 @@ import java.util.List;
  * <p>首选正常时第一次循环即返回，请求长期黏在首选；首选冷却恢复探测成功后，
  * 下一个新请求自然回到首选（自动回切无需定时器）。</p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-26
  */
 @Slf4j

@@ -9,7 +9,7 @@ import java.util.Map;
  * </p>
  * <p>处理总部向分店同步菜品、分类、套餐、配置等数据</p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2024-01-01
  */
 public interface StoreSyncService {

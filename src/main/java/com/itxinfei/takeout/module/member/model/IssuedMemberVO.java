@@ -9,7 +9,7 @@ import java.time.LocalDateTime;
  * 优惠券发放会员明细 VO
  * 用于展示某模板已发放会员的列表及其用券状态
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-22
  */
 @Data

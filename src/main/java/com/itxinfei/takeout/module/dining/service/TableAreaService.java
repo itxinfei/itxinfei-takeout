@@ -10,7 +10,7 @@ import com.itxinfei.takeout.module.dining.model.TableArea;
  * </p>
  * <p>管理堂食区域信息（如大厅、包间等）</p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2024-01-01
  */
 public interface TableAreaService extends IService<TableArea> {

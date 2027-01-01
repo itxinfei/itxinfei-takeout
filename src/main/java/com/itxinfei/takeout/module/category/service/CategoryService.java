@@ -10,7 +10,7 @@ import java.util.List;
  * 分类管理服务接口，提供菜品分类和套餐分类的增删改查功能
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2024-01-01
  */
 public interface CategoryService extends IService<Category> {

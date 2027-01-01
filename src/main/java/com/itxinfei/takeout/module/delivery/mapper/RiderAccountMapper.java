@@ -13,7 +13,7 @@ import java.math.BigDecimal;
 /**
  * 骑手账户 Mapper。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-28
  */
 @Mapper

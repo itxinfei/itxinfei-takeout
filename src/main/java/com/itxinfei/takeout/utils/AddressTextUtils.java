@@ -9,7 +9,7 @@ package com.itxinfei.takeout.utils;
  *    拼接前从 detail 头部反复剥离省/市/区词（仅当剩余长度大于该词，避免整串被剥空）。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-27
  */
 public final class AddressTextUtils {

@@ -11,7 +11,7 @@ import java.time.LocalDateTime;
  * 库存预警响应 VO
  * 包装 Material 核心字段 + 预警阈值比例 + 严重度分级
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-22
  */
 @Data

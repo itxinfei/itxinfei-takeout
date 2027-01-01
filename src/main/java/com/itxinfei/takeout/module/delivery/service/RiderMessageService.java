@@ -6,7 +6,7 @@ import com.itxinfei.takeout.module.delivery.model.RiderMessage;
 /**
  * 骑手消息服务：消息写入（派单/催单/异常处理/公告）、骑手收件箱、未读数与已读标记。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-28
  */
 public interface RiderMessageService {

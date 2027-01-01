@@ -65,7 +65,7 @@ import java.util.concurrent.TimeoutException;
  * 新增：流式响应(SSE)、对话管理、反馈记录
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @Slf4j

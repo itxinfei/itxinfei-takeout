@@ -15,7 +15,7 @@ import java.lang.annotation.Target;
  * 等场景下兜底写入 {@code BaseContext}，保证 Controller 能取到当前用户与其租户。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-28
  */
 @Target({ElementType.METHOD, ElementType.TYPE})

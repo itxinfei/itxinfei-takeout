@@ -74,7 +74,7 @@ import org.springframework.transaction.annotation.Transactional;
  * Redis 缓存：Key=inventory:replenish:suggest:{tenantId}:days={days}:cycle={replenishCycle}，TTL=10分钟
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-23
  */
 @Slf4j

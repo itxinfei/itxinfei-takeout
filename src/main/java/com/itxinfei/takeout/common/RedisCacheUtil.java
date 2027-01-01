@@ -36,7 +36,7 @@ import java.util.concurrent.TimeUnit;
  *   redisCacheUtil.doubleDeleteAllEntries("dishes");
  * }</pre>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Slf4j
 @Component

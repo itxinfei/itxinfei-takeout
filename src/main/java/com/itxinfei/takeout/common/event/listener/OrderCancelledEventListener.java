@@ -19,7 +19,7 @@ import org.springframework.stereotype.Component;
  * 监听器失败不会影响订单取消操作（事件已发布，只日志告警）。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-17
  */
 @Slf4j

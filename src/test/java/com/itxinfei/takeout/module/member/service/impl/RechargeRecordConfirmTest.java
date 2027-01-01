@@ -27,7 +27,7 @@ import static org.mockito.Mockito.when;
  * RechargeRecordServiceImpl#confirmRecharge 资金路径纯 Mockito 测试。
  * 用 spy 打桩 getByRechargeNo，聚焦 CAS 去重 → 原子入账 → 失败抛错的分支。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-21
  */
 @ExtendWith(MockitoExtension.class)

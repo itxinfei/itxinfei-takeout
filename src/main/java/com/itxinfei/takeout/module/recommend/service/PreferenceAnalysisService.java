@@ -6,7 +6,7 @@ package com.itxinfei.takeout.module.recommend.service;
  * </p>
  * <p>基于订单历史和浏览记录分析用户口味/品类偏好</p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2024-01-01
  */
 public interface PreferenceAnalysisService {

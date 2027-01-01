@@ -8,7 +8,7 @@ import java.util.Map;
 /**
  * 暴露给大模型的工具定义（function calling 协议无关形态，由适配器翻译为各家 schema）。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-20
  */
 @Data

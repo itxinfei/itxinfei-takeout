@@ -3,7 +3,7 @@ package com.itxinfei.takeout.module.ai.service;
 /**
  * AI 对话服务测试占位文件
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-11
  *
  * 注意：AIChatServiceImpl 使用了大量 @Resource 依赖和 MyBatis-Plus Lambda 查询，

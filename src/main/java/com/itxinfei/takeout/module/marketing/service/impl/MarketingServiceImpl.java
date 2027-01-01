@@ -29,7 +29,7 @@ import java.util.stream.Collectors;
 /**
  * 营销活动服务实现
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-11
  */
 @Service

@@ -9,7 +9,7 @@ import lombok.extern.slf4j.Slf4j;
  * CSRF Token 生成器
  * 不依赖 Spring Security，轻量级实现
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @Slf4j

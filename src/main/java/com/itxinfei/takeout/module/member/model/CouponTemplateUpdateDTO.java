@@ -14,7 +14,7 @@ import java.math.BigDecimal;
  * <p>前端仅提交 id + 业务字段。tenantId 由服务端通过 BaseContext 校验归属，
  * 不允许前端指定。</p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-23
  */
 @Data

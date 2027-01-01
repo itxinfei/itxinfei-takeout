@@ -13,7 +13,7 @@ package com.itxinfei.takeout.module.ai.util;
  * </ol>
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-18
  */
 public final class AiUrlUtils {

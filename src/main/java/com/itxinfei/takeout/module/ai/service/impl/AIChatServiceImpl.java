@@ -73,7 +73,7 @@ import java.util.stream.Collectors;
  * AI聊天服务实现
  * 核心逻辑：构建Prompt → 调用AI Provider → 解析结果 → 持久化消息
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @Slf4j

@@ -51,7 +51,7 @@ import java.util.Set;
  * 三者共用 {@code /marketing} 前缀但方法路径互不重叠。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-11
  */
 @Slf4j

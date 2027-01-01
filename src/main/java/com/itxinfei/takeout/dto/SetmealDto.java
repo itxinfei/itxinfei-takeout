@@ -11,7 +11,7 @@ import jakarta.validation.constraints.Size;
 /**
  * 套餐数据传输对象
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @Data

@@ -30,7 +30,7 @@ import static org.mockito.Mockito.when;
  * 核心安全契约：scene-config 只面向终端用户下发开场白/快捷问题/能力开关，
  * <b>绝不读取或下发 system prompt</b>；并验证员工/顾客的场景回落规则与模板异常兜底。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-21
  */
 class SceneConfigTest {

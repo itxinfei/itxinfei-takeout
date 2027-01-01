@@ -12,7 +12,7 @@ import java.io.Serializable;
  * 顾客入座后，将桌台状态从空闲改为占用，并绑定订单。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-24
  */
 @Data

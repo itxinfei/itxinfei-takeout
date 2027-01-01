@@ -8,7 +8,7 @@ import java.util.stream.Collectors;
 /**
  * 控制器工具类
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-15
  */
 public final class ControllerUtils {

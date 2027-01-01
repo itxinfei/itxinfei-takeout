@@ -18,7 +18,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
  * {@link AiToolExecutor} 单元测试：成功/异常/超时收敛为 {@link ToolExecResult}，
  * worker 内租户 ThreadLocal 传播且执行后清理，结果信封超长截断。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-21
  */
 class AiToolExecutorTest {

@@ -15,7 +15,7 @@ import java.util.Map;
  * 用户浏览历史 Mapper 接口
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2024-01-01
  */
 @Mapper

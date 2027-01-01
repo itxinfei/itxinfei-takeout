@@ -11,7 +11,7 @@ import static org.mockito.Mockito.*;
  * <p>
  * 纯 Mockito 单测：不加载 Spring 容器，直接构造 aspect 验证限流启用/禁用逻辑。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @SuppressWarnings("unchecked")
 class RateLimitAspectTest {

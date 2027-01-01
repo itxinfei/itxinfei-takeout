@@ -23,7 +23,7 @@ package com.itxinfei.takeout.common.tenant;
  * strict 模式为渐进启用能力，建议在测试环境验证后再上生产。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-10-17
  */
 public class TenantViolationException extends RuntimeException {

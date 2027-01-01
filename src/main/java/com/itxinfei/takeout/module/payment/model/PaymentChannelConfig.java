@@ -20,7 +20,7 @@ import java.time.LocalDateTime;
  * 其余 AppID / 商户号 / 证书序列号 / 公钥 / 回调地址明文保存。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-21
  */
 @Data

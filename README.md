@@ -182,8 +182,10 @@ itxinfei-takeout/
 
 ```bash
 mvn -f pom.xml -DskipTests compile
-mvn -f pom.xml spring-boot:run
+mvn -f pom.xml spring-boot:run -Dspring-boot.run.profiles=dev
 ```
+
+> **默认 profile = prod**（2026-12-28 起）：`application.yml` 的 `spring.profiles.active` 改为 `prod`，不带参数启动会按生产配置校验数据源与第三方密钥，缺环境变量将启动失败（有意快速失败）。本地开发必须显式指定 dev profile，即上面命令中的 `-Dspring-boot.run.profiles=dev`；IDEA 运行配置同理填 `--spring.profiles.active=dev`。
 
 2026-12-19 本机 JDK 25 环境全量编译 **EXIT=0**。启动后服务监听 **8080**：
 
@@ -222,7 +224,7 @@ npm install
 
 本项目并非从零原创，包含源自以下公开项目的代码或设计元素（上游名称依据本地提交记录、包结构与代码特征核对）：
 
-- **瑞吉外卖**：二次开发。该部分原始著作权归原作者所有，许可以其上游发布时附带的许可证为准（原始许可尚待核实，需人工确认后方可再许可）。
+- **瑞吉外卖**：瑞吉外卖系统二次开发（多租户改造等）。该部分原始著作权归原作者所有，许可以其上游发布时附带的许可证为准（原始许可尚待核实，需人工确认后方可再许可）。
 
 本仓 LICENSE 仅覆盖我方改写与新增的部分，不构成对上游代码的再许可。如需将上游部分用于闭源商用，请自行联系原作者取得授权；来源说明另见根目录 NOTICE。
 

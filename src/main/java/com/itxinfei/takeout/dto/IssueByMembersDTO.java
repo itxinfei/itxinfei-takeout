@@ -11,7 +11,7 @@ import java.util.List;
 /**
  * 批量定向发券请求DTO（按会员ID列表发放）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-22
  */
 @Data

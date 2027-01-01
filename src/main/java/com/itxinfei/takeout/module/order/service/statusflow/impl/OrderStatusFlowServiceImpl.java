@@ -50,7 +50,7 @@ import java.util.Objects;
  *
  * 库存扣减（下单路径）仍保留在 OrderServiceImpl 中，本服务仅处理回退路径。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-22
  */
 @Service

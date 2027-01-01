@@ -18,7 +18,7 @@ import jakarta.validation.Valid;
 /**
  * C 端结算预览（只读）：订单确认页单一数据源，与真实下单同源核价。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-24
  */
 @Slf4j

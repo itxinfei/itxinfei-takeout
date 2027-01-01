@@ -24,7 +24,7 @@ import java.util.Map;
 /**
  * AI 知识库管理服务实现（P5 RAG）。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-21
  */
 @Slf4j

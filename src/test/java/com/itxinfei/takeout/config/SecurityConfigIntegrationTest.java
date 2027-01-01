@@ -13,7 +13,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * 安全配置集成测试
  * 验证安全相关组件的配置正确性
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @SpringBootTest(classes = com.itxinfei.takeout.XinfeiApplication.class)
 @ActiveProfiles("test")

@@ -15,7 +15,7 @@ import java.time.LocalDateTime;
 /**
  * 菜品成本实体
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-10
  */
 @Data

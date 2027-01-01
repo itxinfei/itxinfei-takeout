@@ -9,7 +9,7 @@ import java.math.BigDecimal;
  * 优惠券模板投放效果 VO
  * 用于展示某模板的发放总数、使用分布、使用率、活跃率等聚合指标
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-22
  */
 @Data

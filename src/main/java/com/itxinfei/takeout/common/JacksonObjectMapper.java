@@ -24,7 +24,7 @@ import java.time.format.DateTimeFormatter;
  * <p>Jackson 3 的 mapper 不可变，原先「{@code extends ObjectMapper} + 构造器内 mutate」的写法
  * 已不成立，改为 builder 工厂 {@link #create()}。</p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 public final class JacksonObjectMapper {

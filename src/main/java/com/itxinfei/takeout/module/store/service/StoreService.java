@@ -15,7 +15,7 @@ import java.util.Map;
  * </p>
  * <p>提供总部-分店模式下的门店全生命周期管理</p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2024-01-01
  */
 public interface StoreService {

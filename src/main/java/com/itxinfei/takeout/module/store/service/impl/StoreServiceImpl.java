@@ -49,7 +49,7 @@ import java.util.Map;
  * 提供总部-分店模式下的门店全生命周期管理和数据隔离
  * 修改点：新增分页搜索、编辑、批量操作、导出方法
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @Slf4j

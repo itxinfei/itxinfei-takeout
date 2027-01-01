@@ -7,7 +7,7 @@ import org.apache.ibatis.annotations.Mapper;
 /**
  * 配送费阶梯规则 Mapper 接口
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-11
  */
 @Mapper

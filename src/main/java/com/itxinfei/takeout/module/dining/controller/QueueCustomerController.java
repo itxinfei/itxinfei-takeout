@@ -30,7 +30,7 @@ import java.util.Map;
  * 与员工端 {@link QueueController}（/api/dining/queue，@RequireEmployee）分离：
  * 本控制器只暴露取号 / 查本人排队 / 本人取消，归属校验在 Service 兜底。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-29
  */
 @Slf4j

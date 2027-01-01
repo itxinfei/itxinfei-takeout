@@ -7,7 +7,7 @@ import org.apache.ibatis.annotations.Mapper;
 /**
  * 收银交班台账 Mapper（O-29）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-10-24
  */
 @Mapper

@@ -30,7 +30,7 @@ import java.util.Objects;
 /**
  * AI 聊天图片附件：上传（魔数+限流+归属落库）、鉴权读取。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-20
  */
 @Slf4j

@@ -13,7 +13,7 @@ import java.time.LocalDateTime;
  * AI聊天图片附件
  * <p>归属（tenant + actor + owner）校验后，模型入参用 base64 data URL 拼装。</p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-20
  */
 @Data

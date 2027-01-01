@@ -30,7 +30,7 @@ import java.util.Map;
  * 经营报表控制器
  * 提供日报、菜品排行、时段分析、支付分析、报表导出等接口
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @RestController

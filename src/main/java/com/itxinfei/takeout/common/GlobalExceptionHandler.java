@@ -41,7 +41,7 @@ import java.util.stream.Collectors;
  * G3: ConstraintViolationException/MethodArgumentNotValidException 返回 400 而非 200
  * 客户端可据此区分校验失败与业务失败，避免所有错误返回 HTTP 200 的安全隐患。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2024-01-01
  */
 @ControllerAdvice(annotations = {RestController.class, Controller.class})

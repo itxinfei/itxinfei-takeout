@@ -15,7 +15,7 @@ import java.time.LocalDateTime;
 /**
  * 付费券包明细（包内券模板，一期每模板限一张）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-10-24
  */
 @Data

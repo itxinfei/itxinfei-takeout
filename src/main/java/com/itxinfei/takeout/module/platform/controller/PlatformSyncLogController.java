@@ -23,7 +23,7 @@ import java.util.Map;
 /**
  * 平台同步日志控制器
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-24
  */
 @Slf4j

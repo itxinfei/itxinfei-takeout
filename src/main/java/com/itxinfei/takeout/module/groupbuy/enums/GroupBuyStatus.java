@@ -8,7 +8,7 @@ import lombok.Getter;
  * 用于消除 {@code GroupBuyServiceImpl} 中的字符串魔法值。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-27
  */
 @Getter

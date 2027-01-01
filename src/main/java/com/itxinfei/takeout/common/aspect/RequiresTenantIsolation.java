@@ -15,7 +15,7 @@ import java.lang.annotation.Target;
  * 冗余租户过滤条件（因为 TenantLineInnerInterceptor 已在 MyBatis 层自动追加 {@code WHERE tenant_id}）。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-22
  */
 @Retention(RetentionPolicy.RUNTIME)

@@ -12,7 +12,7 @@ import java.util.List;
 /**
  * 加菜请求 DTO（为已有堂食订单追加菜品）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-18
  */
 @Data

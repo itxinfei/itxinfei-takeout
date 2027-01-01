@@ -8,7 +8,7 @@ import java.io.Serializable;
 /**
  * 排队统计 VO
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-22
  */
 @Data

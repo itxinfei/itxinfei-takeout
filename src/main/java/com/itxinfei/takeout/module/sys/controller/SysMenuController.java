@@ -23,7 +23,7 @@ import java.util.Map;
  * 两者共用 {@link MenuAccessService} 作为权限数据源，避免口径不一致。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-28
  */
 @Slf4j

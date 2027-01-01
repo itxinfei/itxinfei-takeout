@@ -8,7 +8,7 @@ import java.util.Map;
  * 数据概览仪表盘服务接口，聚合系统核心指标，通过Redis缓存降低数据库查询压力
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2024-01-01
  */
 public interface DashboardService {

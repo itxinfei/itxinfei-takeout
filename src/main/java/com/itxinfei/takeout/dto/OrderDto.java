@@ -13,7 +13,7 @@ import jakarta.validation.constraints.Size;
  * 订单数据传输对象
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2024-01-01
  */
 @Data

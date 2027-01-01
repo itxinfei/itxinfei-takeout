@@ -14,7 +14,7 @@ import java.time.temporal.ChronoUnit;
  *   <li>开始日晚于结束日时回退为结束日当天。</li>
  * </ul>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-20
  */
 public final class AiToolDates {

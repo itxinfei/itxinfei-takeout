@@ -3,7 +3,7 @@ package com.itxinfei.takeout.module.notification.wxpush;
 /**
  * 商家已接单推送事件（P0-1）：confirmOrder 后发布。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-10-25
  */
 public class OrderConfirmedPushEvent extends OrderPushEvent {

@@ -8,7 +8,7 @@ import jakarta.validation.constraints.NotNull;
 /**
  * 店长派单请求：将待接单订单指派给指定骑手。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-23
  */
 @Data

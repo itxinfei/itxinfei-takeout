@@ -26,7 +26,7 @@ import jakarta.servlet.http.HttpSession;
  * 需要超级管理员或具体权限的接口，请改用 {@code @RequiresAdmin} / {@code @RequiresPermission}。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-20
  */
 @Slf4j

@@ -7,7 +7,7 @@ import java.util.Arrays;
  * 订单状态枚举（与 {@link com.itxinfei.takeout.entity.Orders} 常量对齐）
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 public enum OrderStatus {

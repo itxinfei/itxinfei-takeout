@@ -24,7 +24,7 @@ import java.util.Map;
 /**
  * Embedding 服务实现（P5 RAG）：走激活供应商 OpenAI 兼容 /embeddings。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-21
  */
 @Slf4j

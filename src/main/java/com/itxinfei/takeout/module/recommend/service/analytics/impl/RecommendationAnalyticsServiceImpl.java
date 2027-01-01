@@ -58,7 +58,7 @@ import org.springframework.transaction.annotation.Transactional;
  * </p>
  * <p>从 RecommendServiceImpl 拆分出的概览页统计逻辑（域4 结构优化）</p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-22
  */
 @Slf4j

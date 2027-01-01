@@ -7,7 +7,7 @@ import lombok.Data;
  * <p>{@code data} 序列化为 JSON 回灌模型；{@code summary} 是一句人话摘要，
  * 仅用于聊天气泡上的工具状态条展示，不发给模型。</p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-20
  */
 @Data

@@ -10,7 +10,7 @@ import jakarta.validation.constraints.NotNull;
 /**
  * C 端顾客排队取号请求
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-29
  */
 @Data

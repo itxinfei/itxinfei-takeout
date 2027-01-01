@@ -8,7 +8,7 @@ import java.io.Serializable;
 /**
  * 买赠活动命中结果（内部核价对象）。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-24
  */
 @Data

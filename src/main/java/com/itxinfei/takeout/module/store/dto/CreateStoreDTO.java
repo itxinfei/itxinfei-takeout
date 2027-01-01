@@ -10,7 +10,7 @@ import jakarta.validation.constraints.Size;
  * 创建门店请求 DTO
  * 白名单字段，防止 mass assignment 攻击
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-23
  */
 @Data

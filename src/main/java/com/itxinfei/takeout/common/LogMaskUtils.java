@@ -3,7 +3,7 @@ package com.itxinfei.takeout.common;
 /**
  * 日志脱敏工具类
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 public class LogMaskUtils {

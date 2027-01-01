@@ -12,7 +12,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 /**
  * {@link AiToolDates} 单元测试：默认近 7 天、坏参回落、未来日期与超长跨度钳制。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-21
  */
 class AiToolDatesTest {

@@ -12,7 +12,7 @@ import java.util.List;
  * 模拟推送Provider，无需接入第三方SDK即可使用，用于演示、测试或无推送平台环境。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @Slf4j

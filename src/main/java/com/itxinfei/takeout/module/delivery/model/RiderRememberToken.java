@@ -11,7 +11,7 @@ import java.time.LocalDateTime;
 /**
  * 骑手记住登录令牌（P2-2）。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-29
  */
 @Data

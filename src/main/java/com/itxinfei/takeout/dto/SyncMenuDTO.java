@@ -11,7 +11,7 @@ import java.util.Map;
 /**
  * 同步菜品到外卖平台请求DTO
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @Data

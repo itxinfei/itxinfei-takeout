@@ -31,7 +31,7 @@ import java.time.LocalTime;
  * 出入库记录控制器
  * 提供食材的入库、出库、记录查询等接口
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @RequireEmployee

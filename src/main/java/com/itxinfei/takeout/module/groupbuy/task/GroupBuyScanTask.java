@@ -25,7 +25,7 @@ import java.util.concurrent.TimeUnit;
  * 若 Redis 不可用，fail-closed 跳过本次执行，避免多实例重复发起退款。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-03
  */
 @Slf4j

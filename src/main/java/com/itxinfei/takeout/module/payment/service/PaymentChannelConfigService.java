@@ -7,7 +7,7 @@ import com.itxinfei.takeout.module.payment.model.PaymentChannelConfig;
 /**
  * 支付渠道配置服务
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-21
  */
 public interface PaymentChannelConfigService extends IService<PaymentChannelConfig> {

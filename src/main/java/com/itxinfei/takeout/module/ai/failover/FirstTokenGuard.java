@@ -16,7 +16,7 @@ import com.itxinfei.takeout.module.ai.adapter.AiModelAdapter.StreamCallback;
  * 被包装者是普通 StreamCallback 时，{@link #isAborted()} 恒为 false，
  * 从而避免适配器因 instanceof 判断产生注册链路分叉。</p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-26
  */
 public class FirstTokenGuard implements AbortableStreamCallback {

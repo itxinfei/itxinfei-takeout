@@ -7,7 +7,7 @@ package com.itxinfei.takeout.module.ai.failover;
  * 会自动切换下一个候选供应商；{@link #BAD_REQUEST} 属请求本身错误，换厂家无意义，不切换。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-26
  */
 public enum AiFailureType {

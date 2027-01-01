@@ -13,7 +13,7 @@ import java.time.LocalDateTime;
  * 拼团活动 Mapper 接口
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-01
  */
 @Mapper

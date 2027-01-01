@@ -33,7 +33,7 @@ import java.util.stream.Collectors;
  * 门店数据同步服务实现
  * 处理总部向分店的一键同步功能
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @Service

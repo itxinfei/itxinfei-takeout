@@ -19,7 +19,7 @@ import java.time.LocalDateTime;
  * <p>类型枚举：{@code 1 派单提醒, 2 催单提醒, 3 异常处理, 4 系统公告, 5 其他}；
  * 已读：{@code 0 未读, 1 已读}。</p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-28
  */
 @Data

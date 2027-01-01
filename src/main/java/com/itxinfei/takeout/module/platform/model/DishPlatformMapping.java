@@ -18,7 +18,7 @@ import java.time.LocalDateTime;
  * 记录本系统菜品与平台菜品的映射关系，支持上架/下架/改价同步。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-24
  */
 @Data

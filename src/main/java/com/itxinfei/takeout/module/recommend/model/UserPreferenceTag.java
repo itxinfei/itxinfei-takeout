@@ -15,7 +15,7 @@ import java.time.LocalDateTime;
  * 用户偏好标签
  * 基于用户历史订单、浏览记录分析得出的口味/品类/价格偏好
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @Data

@@ -29,7 +29,7 @@ import static org.mockito.Mockito.when;
  * CouponTemplateServiceImpl#exchangeWithPoints 积分兑换纯 Mockito 测试（P1-5）。
  * 覆盖：未开会员、券下架/不支持积分兑换、积分不足、成功兑换、发券失败等分支。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-29
  */
 @ExtendWith(MockitoExtension.class)

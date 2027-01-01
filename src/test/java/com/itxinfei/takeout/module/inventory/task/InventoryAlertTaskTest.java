@@ -13,7 +13,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 /**
  * {@link InventoryAlertTask} 纯函数单测（O-26）：差分/序列化/反序列化各分支。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-10-24
  */
 class InventoryAlertTaskTest {

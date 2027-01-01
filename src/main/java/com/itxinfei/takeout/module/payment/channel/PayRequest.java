@@ -8,7 +8,7 @@ import java.math.BigDecimal;
  * 支付请求参数封装类。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @Data

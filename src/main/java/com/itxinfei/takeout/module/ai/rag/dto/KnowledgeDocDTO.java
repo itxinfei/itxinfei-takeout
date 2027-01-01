@@ -5,7 +5,7 @@ import lombok.Data;
 /**
  * 知识库文档新增/编辑请求（P5）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-21
  */
 @Data

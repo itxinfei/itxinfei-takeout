@@ -12,7 +12,7 @@ import java.math.BigDecimal;
  * 提现服务接口
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-01
  */
 public interface WithdrawalService extends IService<WithdrawalRequest> {

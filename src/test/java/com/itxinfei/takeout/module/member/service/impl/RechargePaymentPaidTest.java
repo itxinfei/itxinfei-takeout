@@ -28,7 +28,7 @@ import static org.mockito.Mockito.when;
  * 记录缺失(false)、rechargeId 为空(false)、加余额失败仅告警不抛(true=人工补录非退款)、
  * 渠道号缺失兜底内部交易号。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-29
  */
 @ExtendWith(MockitoExtension.class)

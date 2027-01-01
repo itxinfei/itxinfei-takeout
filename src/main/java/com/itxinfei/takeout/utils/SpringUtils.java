@@ -21,7 +21,7 @@ import java.util.Map;
  * Uses Hutool BeanUtil for property copy (supports type conversion).
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2024-01-01
  */
 @Slf4j

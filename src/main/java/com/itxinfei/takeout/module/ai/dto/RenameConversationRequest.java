@@ -9,7 +9,7 @@ import jakarta.validation.constraints.Size;
 /**
  * 对话重命名请求 DTO。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-20
  */
 @Data

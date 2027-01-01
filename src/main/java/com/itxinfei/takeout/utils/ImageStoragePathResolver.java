@@ -24,7 +24,7 @@ import java.util.Set;
  * 详见 docs/superpowers/specs/2026-09-24-image-storage-unification-design.md。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-24
  */
 public final class ImageStoragePathResolver {

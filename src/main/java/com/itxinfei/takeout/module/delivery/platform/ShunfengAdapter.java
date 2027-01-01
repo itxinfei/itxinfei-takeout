@@ -13,7 +13,7 @@ import java.util.Map;
  * 顺丰配送平台适配器（mock 模式，仅打印日志）。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-01
  */
 @Slf4j

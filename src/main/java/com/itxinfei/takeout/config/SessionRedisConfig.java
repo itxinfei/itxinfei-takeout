@@ -38,7 +38,7 @@ import org.springframework.data.redis.serializer.RedisSerializer;
  * java.lang.），防止反序列化漏洞。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-10-17
  */
 @Slf4j

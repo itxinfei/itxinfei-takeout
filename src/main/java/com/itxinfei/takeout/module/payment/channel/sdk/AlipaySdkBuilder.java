@@ -14,7 +14,7 @@ import lombok.extern.slf4j.Slf4j;
  * 初始化 {@link AlipayClient}，签名算法固定 RSA2。客户端线程安全，由工厂按「租户 + 渠道」缓存复用。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-21
  */
 @Slf4j

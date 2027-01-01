@@ -17,7 +17,7 @@ import jakarta.validation.constraints.Pattern;
 /**
  * 会员
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @Data

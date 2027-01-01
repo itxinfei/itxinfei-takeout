@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * 骑手结算与提现服务（与会员余额解耦）。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-28
  */
 public interface RiderSettlementService {

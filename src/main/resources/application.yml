@@ -25,7 +25,7 @@ spring:
   main:
     allow-circular-references: true
   profiles:
-    active: dev  # 默认开发环境
+    active: prod  # 默认生产环境；本地开发请显式指定 --spring.profiles.active=dev（dev 专用 Actuator 增强仅在该 profile 生效）
   devtools:
     restart:
       enabled: false

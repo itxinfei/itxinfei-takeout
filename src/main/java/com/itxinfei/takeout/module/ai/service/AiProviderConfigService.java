@@ -11,7 +11,7 @@ import java.util.List;
  * </p>
  * <p>管理员可在后台配置/切换不同的大模型供应商</p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2024-01-01
  */
 public interface AiProviderConfigService extends IService<AiProviderConfig> {

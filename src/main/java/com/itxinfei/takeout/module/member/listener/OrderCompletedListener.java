@@ -21,7 +21,7 @@ import java.util.concurrent.TimeUnit;
  * 偏安全默认：失败不再仅 log.error，而是同时把订单 ID 写入 Redis 待对账集合
  * {@code member:reward:pending}，供后续对账/补偿任务拾起重放，避免权益发放失败被日志淹没。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-14
  */
 @Slf4j

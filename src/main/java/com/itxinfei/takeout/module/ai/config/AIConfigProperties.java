@@ -9,7 +9,7 @@ import org.springframework.stereotype.Component;
  * AI模块配置属性，从application.yml读取AI服务配置，支持OpenAI兼容API。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @Data

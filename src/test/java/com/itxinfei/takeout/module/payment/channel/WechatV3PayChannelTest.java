@@ -28,7 +28,7 @@ import static org.mockito.Mockito.when;
  * {@link WechatV3PayChannel} 单元测试：用 Mockito 模拟 {@link WxPayService}，
  * 验证 NATIVE 下单二维码、查询状态映射、退款反查原单总额与状态映射（不启动 Spring、不发真实网络）。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-21
  */
 class WechatV3PayChannelTest {

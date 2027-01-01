@@ -8,7 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 /**
  * {@link AiSecretMaskUtils} 单元测试：URL 查询参数值一律脱敏，参数名保留。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-21
  */
 class AiSecretMaskUtilsTest {

@@ -46,7 +46,7 @@ import java.util.stream.Collectors;
  * 预订管理控制器
  * 提供桌台预订的创建、确认、取消、到店等接口
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @Slf4j

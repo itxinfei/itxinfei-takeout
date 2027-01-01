@@ -14,7 +14,7 @@ import java.time.LocalDateTime;
  * 营销消息推送记录
  * 记录每次营销消息的推送、阅读和使用情况
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @Data

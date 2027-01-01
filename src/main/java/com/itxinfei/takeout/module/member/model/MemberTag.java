@@ -13,7 +13,7 @@ import java.time.LocalDateTime;
 /**
  * 会员标签实体类
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-10
  */
 @Data

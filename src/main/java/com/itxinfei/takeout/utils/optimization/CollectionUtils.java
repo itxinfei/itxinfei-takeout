@@ -15,7 +15,7 @@ import java.util.stream.Collectors;
  * 保留但标记 {@code @Deprecated}，防止被误引入。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  * @deprecated 零引用死代码，域4 清理
  */

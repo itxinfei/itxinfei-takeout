@@ -10,7 +10,7 @@ import java.time.LocalDateTime;
 /**
  * 会员可用优惠券展示对象（收银台选券场景）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-14
  */
 @Data

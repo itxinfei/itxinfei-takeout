@@ -17,7 +17,7 @@ import java.time.LocalDateTime;
 /**
  * 菜品评价实体类
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @Data

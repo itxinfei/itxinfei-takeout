@@ -17,7 +17,7 @@ import java.util.List;
 /**
  * 知识库检索实现（P5 RAG）：向量余弦 → FULLTEXT → LIKE 三级降级。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-21
  */
 @Slf4j

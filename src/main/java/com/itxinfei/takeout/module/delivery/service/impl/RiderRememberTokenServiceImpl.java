@@ -13,7 +13,7 @@ import java.util.UUID;
 /**
  * 骑手记住登录令牌服务实现（P2-2）。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-29
  */
 @Service

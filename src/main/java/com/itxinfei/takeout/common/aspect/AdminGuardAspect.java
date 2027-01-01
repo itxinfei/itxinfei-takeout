@@ -19,7 +19,7 @@ import jakarta.servlet.http.HttpSession;
  * 仅允许超级管理员（roleKey=SUPER_ADMIN）访问，其余角色一律拒绝，防止系统管理类接口越权。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-20
  */
 @Slf4j

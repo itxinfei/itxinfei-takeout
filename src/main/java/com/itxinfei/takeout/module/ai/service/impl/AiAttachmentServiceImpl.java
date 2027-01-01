@@ -34,7 +34,7 @@ import java.util.UUID;
  * <p>存储根目录复用 {@code xinfei.path}（与通用上传一致），AI 图片独立子目录 images/ai/。
  * 模型入参统一转 base64 data URL，不向第三方暴露本站附件 URL。</p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-20
  */
 @Slf4j

@@ -7,7 +7,7 @@ import static org.junit.jupiter.api.Assertions.*;
 /**
  * CSRF Token 工具类测试
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 class CsrfTokenUtilTest {
 

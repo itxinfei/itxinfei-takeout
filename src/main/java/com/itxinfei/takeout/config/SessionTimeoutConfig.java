@@ -14,7 +14,7 @@ import jakarta.servlet.SessionTrackingMode;
  * Session安全配置类，配置Session超时时间和追踪模式。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @Configuration

@@ -9,7 +9,7 @@ import org.apache.ibatis.annotations.Mapper;
  * 排班记录 Mapper 接口
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-26
  */
 @Mapper

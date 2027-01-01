@@ -3,7 +3,7 @@ package com.itxinfei.takeout.module.notification.wxpush;
 /**
  * 订单送达/完成推送事件（P0-1）：deliverRiderOrder 与 completeOrder（堂食/自提路径）后发布。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-10-25
  */
 public class OrderDeliveredPushEvent extends OrderPushEvent {

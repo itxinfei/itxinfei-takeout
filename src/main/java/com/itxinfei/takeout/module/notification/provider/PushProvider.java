@@ -10,7 +10,7 @@ import java.util.List;
  * 推送服务提供商统一接口（策略模式），所有推送平台需实现此接口。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 public interface PushProvider {

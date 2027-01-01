@@ -27,7 +27,7 @@ import java.util.Map;
  * buildSign 亦未被调用；正式对接前必须入驻并按文档重写协议层。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-24
  */
 @Slf4j

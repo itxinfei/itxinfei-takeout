@@ -21,7 +21,7 @@ import static com.itxinfei.takeout.module.ai.tool.ToolSchemas.stringType;
  * 口径：仅已完成订单（{@link AiMetricsCaliber} 统一基线）。
  * 用于回答“热菜/凉菜哪个品类卖得多、分类占比”。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-20
  */
 @Component

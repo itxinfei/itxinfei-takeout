@@ -48,7 +48,7 @@ import com.itxinfei.takeout.common.tenant.TenantViolationException;
  * - 不存在需要"跨租户查询"的特殊场景（如管理员全局视角）。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-22
  */
 @Slf4j

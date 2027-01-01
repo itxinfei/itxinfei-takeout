@@ -37,7 +37,7 @@ import java.util.Map;
  * 食材管理控制器
  * 提供食材的增删改查、库存预警等接口
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @RequireEmployee

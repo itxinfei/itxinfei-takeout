@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
 /**
  * 满减活动规则实体
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-11
  */
 @Data

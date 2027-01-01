@@ -6,7 +6,7 @@ import com.itxinfei.takeout.module.ai.model.AiProviderConfig;
  * 针对单个候选供应商的调用动作。
  *
  * @param <T> 返回类型
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-26
  */
 @FunctionalInterface

@@ -10,7 +10,7 @@ import java.math.BigDecimal;
  * </p>
  * <p>管理会员余额充值记录</p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2024-01-01
  */
 public interface RechargeRecordService extends IService<RechargeRecord> {

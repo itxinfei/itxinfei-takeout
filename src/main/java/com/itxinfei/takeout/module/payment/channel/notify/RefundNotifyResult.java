@@ -5,7 +5,7 @@ import lombok.Data;
 /**
  * 退款回调解析结果。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-21
  */
 @Data

@@ -5,7 +5,7 @@ import java.security.SecureRandom;
 /**
  * 安全相关常量
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 public final class SecurityConstants {

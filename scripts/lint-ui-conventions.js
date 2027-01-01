@@ -23,7 +23,7 @@
  *   W005  缺少 ds-page 类（页面内边距不统一）
  *   W006  aria-label="页面主要内容" 应改用 aria-labelledby="page-title"
  *
- * @author Xinfei Team
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-22
  */
 

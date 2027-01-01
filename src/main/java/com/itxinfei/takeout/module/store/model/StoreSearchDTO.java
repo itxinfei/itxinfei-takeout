@@ -10,7 +10,7 @@ import jakarta.validation.constraints.Size;
  * 门店搜索请求参数 DTO
  * 支持多条件筛选、分页、排序
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-11
  */
 @Data

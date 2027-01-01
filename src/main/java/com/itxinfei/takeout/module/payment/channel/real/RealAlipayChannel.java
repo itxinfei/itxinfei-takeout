@@ -45,7 +45,7 @@ import java.util.Map;
  * 实例由 {@code PaymentChannelFactory} 在非 mock 模式下按「租户 + 渠道」创建并缓存，非 Spring Bean。
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-21
  */
 @Slf4j

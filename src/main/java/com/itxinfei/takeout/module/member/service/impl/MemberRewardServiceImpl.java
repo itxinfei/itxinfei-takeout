@@ -25,7 +25,7 @@ import java.math.RoundingMode;
  * 会员权益结算服务实现
  * <p>订单成交后统一发放积分、核销优惠券、扣减储值。</p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-14
  */
 @Slf4j

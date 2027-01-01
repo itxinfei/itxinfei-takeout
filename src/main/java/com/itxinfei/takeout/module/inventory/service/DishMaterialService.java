@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * 菜品食材关联 Service
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-22
  */
 public interface DishMaterialService extends IService<DishMaterial> {

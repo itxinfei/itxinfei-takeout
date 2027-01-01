@@ -8,7 +8,7 @@ import java.util.List;
 /**
  * 商品平台映射服务接口
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-08-24
  */
 public interface DishPlatformMappingService extends IService<DishPlatformMapping> {

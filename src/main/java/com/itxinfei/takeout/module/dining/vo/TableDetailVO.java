@@ -12,7 +12,7 @@ import java.util.List;
 /**
  * 桌台明细 VO（收银台按桌查看订单 + 菜品明细）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-18
  */
 @Data

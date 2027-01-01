@@ -18,7 +18,7 @@ import java.time.LocalDateTime;
  * <p>注意：类名刻意取 EmployeeRoleRelation，避免与 {@code com.itxinfei.takeout.enums.EmployeeRole}
  * （ADMIN/STAFF 单值枚举）命名冲突。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-09-01
  */
 @Data

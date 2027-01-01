@@ -18,7 +18,7 @@ import java.time.LocalDateTime;
  * 门店扩展信息
  * 在Tenant表基础上补充门店运营信息，实现总部-分店数据隔离
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2026-07-09
  */
 @Data
